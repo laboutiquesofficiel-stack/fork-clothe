@@ -188,6 +188,848 @@
         { src: "assets/products/fada-de-toi/fada-de-toi-dos.jpg", alt: "Dos du sweat Fada de toi : grand cœur FORK et TOULON" },
       ],
     },
+    // --- Chaussettes à paillettes (une taille, 10 € la paire) ---
+    {
+      "id": "mon-soleil-bordeaux",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-mon-soleil-bordeaux",
+      "name": "Mon Soleil",
+      "color": "Bordeaux pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "soleil",
+        "amour",
+        "bordeaux"
+      ],
+      "description": "« Mon soleil », c'est comme ça qu'on appelle ceux qu'on aime dans le Sud. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/mon-soleil-bordeaux-1.jpg",
+          "alt": "Paire de chaussettes à paillettes bordeaux « Mon Soleil »"
+        },
+        {
+          "src": "assets/products/chaussettes/mon-soleil-bordeaux-2.jpg",
+          "alt": "Chaussette « Mon Soleil » pliée, bordeaux à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "boulegue-bordeaux",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-boulegue-bordeaux",
+      "name": "Boulègue",
+      "color": "Bordeaux pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "boulegue",
+        "bouge",
+        "bordeaux"
+      ],
+      "description": "« Boulègue ! », ça veut dire bouge-toi, et ça bouge. Pour ceux qui ne tiennent pas en place. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/boulegue-bordeaux-1.jpg",
+          "alt": "Paire de chaussettes à paillettes bordeaux « Boulègue »"
+        },
+        {
+          "src": "assets/products/chaussettes/boulegue-bordeaux-2.jpg",
+          "alt": "Chaussette « Boulègue » pliée, bordeaux à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "83-beige",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-83-beige",
+      "name": "83 ♥",
+      "color": "Beige pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "83",
+        "var",
+        "coeur",
+        "beige"
+      ],
+      "description": "Le 83, c'est le Var. Le numéro qu'on porte sur le cœur. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/83-beige-1.jpg",
+          "alt": "Paire de chaussettes à paillettes beige « 83 ♥ »"
+        },
+        {
+          "src": "assets/products/chaussettes/83-beige-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « 83 ♥ » portées"
+        }
+      ]
+    },
+    {
+      "id": "logo-fork-bleu-roi",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-logo-fork-bleu-roi",
+      "name": "Logo FORK",
+      "color": "Bleu roi pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "logo",
+        "fork",
+        "bleu roi"
+      ],
+      "description": "Juste le logo FORK, la fourche de vélo d'où tout est parti. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/logo-fork-bleu-roi-1.jpg",
+          "alt": "Paire de chaussettes à paillettes bleu roi « Logo FORK »"
+        },
+        {
+          "src": "assets/products/chaussettes/logo-fork-bleu-roi-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Logo FORK » portées"
+        },
+        {
+          "src": "assets/products/chaussettes/logo-fork-bleu-roi-2.jpg",
+          "alt": "Chaussette « Logo FORK » pliée, bleu roi à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "peuchere-bleu-roi",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-peuchere-bleu-roi",
+      "name": "Peuchère",
+      "color": "Bleu roi pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "peuchere",
+        "bleu roi"
+      ],
+      "description": "« Peuchère ! », le mot qu'on lâche dix fois par jour à Toulon, pour plaindre, pour rire ou pour s'étonner. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/peuchere-bleu-roi-1.jpg",
+          "alt": "Paire de chaussettes à paillettes bleu roi « Peuchère »"
+        },
+        {
+          "src": "assets/products/chaussettes/peuchere-bleu-roi-2.jpg",
+          "alt": "Chaussette « Peuchère » pliée, bleu roi à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "la-mer-et-toi-bleu-ciel",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-la-mer-et-toi-bleu-ciel",
+      "name": "La mer et toi",
+      "color": "Bleu ciel pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "mer",
+        "amour",
+        "bleu ciel"
+      ],
+      "description": "La mer et toi : les deux choses dont on ne se lasse jamais. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/la-mer-et-toi-bleu-ciel-1.jpg",
+          "alt": "Paire de chaussettes à paillettes bleu ciel « La mer et toi »"
+        },
+        {
+          "src": "assets/products/chaussettes/la-mer-et-toi-bleu-ciel-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « La mer et toi » portées"
+        },
+        {
+          "src": "assets/products/chaussettes/la-mer-et-toi-bleu-ciel-2.jpg",
+          "alt": "Chaussette « La mer et toi » pliée, bleu ciel à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "toulon-bleu-ciel",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-toulon-bleu-ciel",
+      "name": "Toulon ♥",
+      "color": "Bleu ciel pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "toulon",
+        "coeur",
+        "bleu ciel"
+      ],
+      "description": "Toulon et un cœur. Pas besoin d'en dire plus. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/toulon-bleu-ciel-1.jpg",
+          "alt": "Paire de chaussettes à paillettes bleu ciel « Toulon ♥ »"
+        },
+        {
+          "src": "assets/products/chaussettes/toulon-bleu-ciel-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Toulon ♥ » portées"
+        },
+        {
+          "src": "assets/products/chaussettes/toulon-bleu-ciel-2.jpg",
+          "alt": "Chaussette « Toulon ♥ » pliée, bleu ciel à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "tarpin-belle-argent",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-tarpin-belle-argent",
+      "name": "Tarpin belle",
+      "color": "Argent pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "tarpin",
+        "belle",
+        "argent"
+      ],
+      "description": "« Tarpin belle » : vraiment, très belle. Le compliment version Sud. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/tarpin-belle-argent-1.jpg",
+          "alt": "Paire de chaussettes à paillettes argent « Tarpin belle »"
+        },
+        {
+          "src": "assets/products/chaussettes/tarpin-belle-argent-2.jpg",
+          "alt": "Chaussette « Tarpin belle » pliée, argent à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "pitchoune-rose-pale",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-pitchoune-rose-pale",
+      "name": "Pitchoune",
+      "color": "Rose pâle pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "pitchoune",
+        "pitchoun",
+        "rose pâle"
+      ],
+      "description": "« Pitchoune », la petite, la chérie. Le mot doux de chez nous. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/pitchoune-rose-pale-1.jpg",
+          "alt": "Paire de chaussettes à paillettes rose pâle « Pitchoune »"
+        },
+        {
+          "src": "assets/products/chaussettes/pitchoune-rose-pale-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Pitchoune » portées"
+        },
+        {
+          "src": "assets/products/chaussettes/pitchoune-rose-pale-2.jpg",
+          "alt": "Chaussette « Pitchoune » pliée, rose pâle à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "fada-rose-pale",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-fada-rose-pale",
+      "name": "Fada",
+      "color": "Rose pâle pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "fada",
+        "fou",
+        "rose pâle"
+      ],
+      "description": "« Fada » : un peu fou, beaucoup attachant. Comme nous. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/fada-rose-pale-1.jpg",
+          "alt": "Paire de chaussettes à paillettes rose pâle « Fada »"
+        },
+        {
+          "src": "assets/products/chaussettes/fada-rose-pale-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Fada » portées"
+        },
+        {
+          "src": "assets/products/chaussettes/fada-rose-pale-2.jpg",
+          "alt": "Chaussette « Fada » pliée, rose pâle à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "frate-vert",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-frate-vert",
+      "name": "Fraté",
+      "color": "Vert pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "frate",
+        "frere",
+        "vert"
+      ],
+      "description": "« Fraté », le frère, le pote de toujours. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/frate-vert-1.jpg",
+          "alt": "Paire de chaussettes à paillettes vert « Fraté »"
+        },
+        {
+          "src": "assets/products/chaussettes/frate-vert-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Fraté » portées"
+        },
+        {
+          "src": "assets/products/chaussettes/frate-vert-2.jpg",
+          "alt": "Chaussette « Fraté » pliée, vert à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "ici-cest-le-sud-vert",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-ici-cest-le-sud-vert",
+      "name": "Ici c'est le sud",
+      "color": "Vert pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "sud",
+        "ici",
+        "vert"
+      ],
+      "description": "Ici c'est le Sud : le soleil, l'accent et le reste. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/ici-cest-le-sud-vert-1.jpg",
+          "alt": "Paire de chaussettes à paillettes vert « Ici c'est le sud »"
+        },
+        {
+          "src": "assets/products/chaussettes/ici-cest-le-sud-vert-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Ici c'est le sud » portées"
+        },
+        {
+          "src": "assets/products/chaussettes/ici-cest-le-sud-vert-2.jpg",
+          "alt": "Chaussette « Ici c'est le sud » pliée, vert à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "pitchoune-lilas",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-pitchoune-lilas",
+      "name": "Pitchoune",
+      "color": "Lilas pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "pitchoune",
+        "pitchoun",
+        "lilas"
+      ],
+      "description": "« Pitchoune », la petite, la chérie. Le mot doux de chez nous. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/pitchoune-lilas-1.jpg",
+          "alt": "Paire de chaussettes à paillettes lilas « Pitchoune »"
+        },
+        {
+          "src": "assets/products/chaussettes/pitchoune-lilas-2.jpg",
+          "alt": "Chaussette « Pitchoune » pliée, lilas à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "mon-soleil-lilas",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-mon-soleil-lilas",
+      "name": "Mon Soleil",
+      "color": "Lilas pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "soleil",
+        "amour",
+        "lilas"
+      ],
+      "description": "« Mon soleil », c'est comme ça qu'on appelle ceux qu'on aime dans le Sud. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/mon-soleil-lilas-1.jpg",
+          "alt": "Paire de chaussettes à paillettes lilas « Mon Soleil »"
+        },
+        {
+          "src": "assets/products/chaussettes/mon-soleil-lilas-2.jpg",
+          "alt": "Chaussette « Mon Soleil » pliée, lilas à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "peuchere-noir",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-peuchere-noir",
+      "name": "Peuchère",
+      "color": "Noir pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "peuchere",
+        "noir"
+      ],
+      "description": "« Peuchère ! », le mot qu'on lâche dix fois par jour à Toulon, pour plaindre, pour rire ou pour s'étonner. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/peuchere-noir-1.jpg",
+          "alt": "Paire de chaussettes à paillettes noir « Peuchère »"
+        },
+        {
+          "src": "assets/products/chaussettes/peuchere-noir-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Peuchère » portées"
+        },
+        {
+          "src": "assets/products/chaussettes/peuchere-noir-2.jpg",
+          "alt": "Chaussette « Peuchère » pliée, noir à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "degun-noir",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-degun-noir",
+      "name": "Dégun",
+      "color": "Noir pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "degun",
+        "noir"
+      ],
+      "description": "« Dégun », personne. Comme dans « on craint dégun ». Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/degun-noir-1.jpg",
+          "alt": "Paire de chaussettes à paillettes noir « Dégun »"
+        },
+        {
+          "src": "assets/products/chaussettes/degun-noir-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Dégun » portées"
+        },
+        {
+          "src": "assets/products/chaussettes/degun-noir-2.jpg",
+          "alt": "Chaussette « Dégun » pliée, noir à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "83-gris",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-83-gris",
+      "name": "83 ♥",
+      "color": "Gris pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "83",
+        "var",
+        "coeur",
+        "gris"
+      ],
+      "description": "Le 83, c'est le Var. Le numéro qu'on porte sur le cœur. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/83-gris-1.jpg",
+          "alt": "Paire de chaussettes à paillettes gris « 83 ♥ »"
+        },
+        {
+          "src": "assets/products/chaussettes/83-gris-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « 83 ♥ » portées"
+        },
+        {
+          "src": "assets/products/chaussettes/83-gris-2.jpg",
+          "alt": "Chaussette « 83 ♥ » pliée, gris à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "on-craint-degun-gris",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-on-craint-degun-gris",
+      "name": "On craint dégun",
+      "color": "Gris pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "degun",
+        "craint",
+        "gris"
+      ],
+      "description": "« On craint dégun » : on ne craint personne. La devise toulonnaise. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/on-craint-degun-gris-1.jpg",
+          "alt": "Paire de chaussettes à paillettes gris « On craint dégun »"
+        },
+        {
+          "src": "assets/products/chaussettes/on-craint-degun-gris-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « On craint dégun » portées"
+        },
+        {
+          "src": "assets/products/chaussettes/on-craint-degun-gris-2.jpg",
+          "alt": "Chaussette « On craint dégun » pliée, gris à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "toulon-fuchsia",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-toulon-fuchsia",
+      "name": "Toulon ♥",
+      "color": "Fuchsia pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "toulon",
+        "coeur",
+        "fuchsia"
+      ],
+      "description": "Toulon et un cœur. Pas besoin d'en dire plus. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/toulon-fuchsia-1.jpg",
+          "alt": "Paire de chaussettes à paillettes fuchsia « Toulon ♥ »"
+        },
+        {
+          "src": "assets/products/chaussettes/toulon-fuchsia-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Toulon ♥ » portées"
+        },
+        {
+          "src": "assets/products/chaussettes/toulon-fuchsia-2.jpg",
+          "alt": "Chaussette « Toulon ♥ » pliée, fuchsia à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "fada-fuchsia",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-fada-fuchsia",
+      "name": "Fada",
+      "color": "Fuchsia pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "fada",
+        "fou",
+        "fuchsia"
+      ],
+      "description": "« Fada » : un peu fou, beaucoup attachant. Comme nous. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/fada-fuchsia-1.jpg",
+          "alt": "Paire de chaussettes à paillettes fuchsia « Fada »"
+        },
+        {
+          "src": "assets/products/chaussettes/fada-fuchsia-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Fada » portées"
+        },
+        {
+          "src": "assets/products/chaussettes/fada-fuchsia-2.jpg",
+          "alt": "Chaussette « Fada » pliée, fuchsia à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "toulon-mon-amour-camel",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-toulon-mon-amour-camel",
+      "name": "Toulon mon amour",
+      "color": "Camel pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "toulon",
+        "amour",
+        "camel"
+      ],
+      "description": "Toulon mon amour : une déclaration à porter tous les jours. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/toulon-mon-amour-camel-1.jpg",
+          "alt": "Paire de chaussettes à paillettes camel « Toulon mon amour »"
+        },
+        {
+          "src": "assets/products/chaussettes/toulon-mon-amour-camel-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Toulon mon amour » portées"
+        },
+        {
+          "src": "assets/products/chaussettes/toulon-mon-amour-camel-2.jpg",
+          "alt": "Chaussette « Toulon mon amour » pliée, camel à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "frate-camel",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-frate-camel",
+      "name": "Fraté",
+      "color": "Camel pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "frate",
+        "frere",
+        "camel"
+      ],
+      "description": "« Fraté », le frère, le pote de toujours. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/frate-camel-1.jpg",
+          "alt": "Paire de chaussettes à paillettes camel « Fraté »"
+        },
+        {
+          "src": "assets/products/chaussettes/frate-camel-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Fraté » portées"
+        },
+        {
+          "src": "assets/products/chaussettes/frate-camel-2.jpg",
+          "alt": "Chaussette « Fraté » pliée, camel à paillettes"
+        }
+      ]
+    },
+    {
+      "id": "toulon-mon-amour-beige",
+      "type": "Chaussettes",
+      "sku": "fork-chaussettes-toulon-mon-amour-beige",
+      "name": "Toulon mon amour",
+      "color": "Beige pailleté",
+      "category": "mixte",
+      "priceCents": 1000,
+      "sizes": [
+        "Unique"
+      ],
+      "available": true,
+      "isNew": true,
+      "keywords": [
+        "chaussettes",
+        "chaussette",
+        "paillettes",
+        "paillete",
+        "toulon",
+        "amour",
+        "beige"
+      ],
+      "description": "Toulon mon amour : une déclaration à porter tous les jours. Chaussettes à paillettes FORK, mot floqué au-dessus de la cheville avec le logo FORK. Vendues par paire.",
+      "images": [
+        {
+          "src": "assets/products/chaussettes/toulon-mon-amour-beige-1.jpg",
+          "alt": "Paire de chaussettes à paillettes beige « Toulon mon amour »"
+        },
+        {
+          "src": "assets/products/chaussettes/toulon-mon-amour-beige-2.jpg",
+          "alt": "Chaussette « Toulon mon amour » pliée, beige à paillettes"
+        }
+      ]
+    },
   ];
   const bySku = new Map(PRODUCTS.filter((p) => p.sku).map((p) => [p.sku, p]));
   // Page dédiée d'un t-shirt (/t-shirt/<id>/) : la fiche s'affiche dans la page au lieu du tiroir.
@@ -198,9 +1040,13 @@
   // Type d'article : t-shirt (par défaut) ou sweat à capuche (pages /sweat/<id>/).
   const kindOf = (p) => (p && p.type) || "T-shirt";
   const isSweat = (p) => kindOf(p) === "Sweat";
+  // Chaussettes à paillettes : taille unique, vendues par paire (pages /chaussette/<id>/).
+  const isSocks = (p) => kindOf(p) === "Chaussettes";
+  // Articles hors pack et hors codes promo (prix fixe) : sweats et chaussettes.
+  const isExtra = (p) => isSweat(p) || isSocks(p);
   const fullName = (p) => `${kindOf(p)} ${p.name}`;
   const genderLabel = (p) => (p.category === "femme" ? "Femme" : p.category === "mixte" ? "Mixte" : "Homme");
-  const productPath = (id) => `/${isSweat(byId.get(id)) ? "sweat" : "t-shirt"}/${encodeURIComponent(id)}/`;
+  const productPath = (id) => `/${isSweat(byId.get(id)) ? "sweat" : isSocks(byId.get(id)) ? "chaussette" : "t-shirt"}/${encodeURIComponent(id)}/`;
   const MAX_QTY = 20;
 
   // Carte cadeau : vendue en ligne, envoyée par e-mail (pas de stock, pas de livraison).
@@ -366,7 +1212,7 @@
   // Pages /homme/ et /femme/ : le filtre est fixé par la page (data-grid-filter sur <body>).
   const norm = (v) => String(v ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const searchText = (p) => norm([p.name, p.color, p.category === "femme" ? "femme" : p.category === "mixte" ? "homme femme mixte" : "homme", p.description, ...(p.keywords ?? [])].join(" "));
-  let filter = ["homme", "femme", "sweat"].includes(document.body.dataset.gridFilter) ? document.body.dataset.gridFilter : "all";
+  let filter = ["homme", "femme", "sweat", "chaussettes"].includes(document.body.dataset.gridFilter) ? document.body.dataset.gridFilter : "all";
   function setFilter(next) {
     filter = next;
     $$("button.tab").forEach((t) => t.setAttribute("aria-selected", String(t.dataset.tab === next)));
@@ -386,6 +1232,8 @@
       // /sweats/ : uniquement les sweats. Accueil (grille limitée) : uniquement les t-shirts.
       // Collection, Homme, Femme : t-shirts + sweats ; un sweat « mixte » va dans Homme et dans Femme.
       if (filter === "sweat") return isSweat(p);
+      if (filter === "chaussettes") return isSocks(p);
+      if (isSocks(p)) return false;
       if (isSweat(p) && Number(grid.dataset.limit)) return false;
       if (filter === "out") return !p.available;
       if (filter === "homme" || filter === "femme") return p.category === filter || p.category === "mixte";
@@ -799,7 +1647,7 @@
     const p = byId.get(id);
     if (!p) return;
     const url = `${window.location.origin}${productPath(p.id)}`;
-    const data = { title: `${fullName(p)} · FORK`, text: `Le ${kindOf(p).toLowerCase()} ${p.name} de FORK, la vibe de Toulon 🔥`, url };
+    const data = { title: `${fullName(p)} · FORK`, text: `${isSocks(p) ? "Les chaussettes" : `Le ${kindOf(p).toLowerCase()}`} ${p.name} de FORK, la vibe de Toulon 🔥`, url };
     if (navigator.share) {
       try {
         await navigator.share(data);
@@ -869,7 +1717,8 @@
       return;
     }
     sheet.product = product;
-    sheet.size = null;
+    // Taille unique (chaussettes) : choisie d'office.
+    sheet.size = product.sizes.length === 1 ? product.sizes[0] : null;
     sheet.qty = 1;
     renderProduct();
     openDrawer("productDrawer");
@@ -877,6 +1726,12 @@
   }
   /** Encart pack + 3 lignes de réassurance sous le bouton d'achat. */
   function productPerks(p) {
+    if (isSocks(p))
+      return `<ul class="perks">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v8l5 5a3 3 0 0 1-4 4l-6-6V3Z"/></svg>Taille unique, vendues par paire</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>Expédiées depuis Toulon sous 48 h, Colissimo suivi</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v4h4"/></svg>Retour possible sous 14 jours</li>
+    </ul>`;
     if (isSweat(p))
       return `<ul class="perks">
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 3 4 6l2 4 2-1v12h8V9l2 1 2-4-4-3a4 4 0 0 1-8 0Z"/></svg>Exclu site internet, imprimé à Toulon</li>
@@ -917,7 +1772,7 @@
         <p class="muted">${esc(p.description)}</p>
         ${
           p.available
-            ? `<div class="field"><span class="up">Taille</span><div class="sizes">${p.sizes
+            ? `${isSocks(p) ? `<p class="pmeta">Taille unique · vendues par paire</p>${typeof stockOf(p.sku, p.sizes[0]) === "number" ? `<p class="low-stock">Plus que ${stockOf(p.sku, p.sizes[0])} paire${stockOf(p.sku, p.sizes[0]) > 1 ? "s" : ""} !</p>` : ""}` : `<div class="field"><span class="up">Taille</span><div class="sizes">${p.sizes
                 .map((s) =>
                   isOut(p.sku, s)
                     ? `<button type="button" class="size out" disabled aria-label="${esc(s)}, épuisée">${esc(s)}</button>`
@@ -929,7 +1784,7 @@
                   : p.sizes.some((s) => isOut(p.sku, s))
                     ? `<p class="hint">Les tailles barrées sont épuisées.</p>`
                     : ""
-              }</div>
+              }</div>`}
               <div class="field"><span class="up">Quantité</span><div class="qty"><button type="button" data-qty="-1" aria-label="Diminuer">−</button><span>${sheet.qty}</span><button type="button" data-qty="1" aria-label="Augmenter">+</button></div></div>
               <button type="button" class="btn full" id="addToCart" ${canBuy ? "" : "disabled"}>${sheet.size ? `Ajouter au panier · ${euros(p.priceCents * sheet.qty)}` : "Choisis ta taille"}</button>`
             : `<p class="notice">Ce modèle est épuisé pour le moment. Suis-nous sur Instagram pour être au courant de son retour.</p>`
@@ -937,8 +1792,8 @@
         ${p.available ? productPerks(p) : ""}
         <p class="hint">${shop.freeShippingMin > 0 ? `Livraison offerte dès ${shop.freeShippingMin} t-shirts ou à moins de 10 km de Toulon, sinon 7,64 €.` : "Livraison offerte à moins de 10 km de Toulon, 7,64 € au-delà."} Le montant exact est calculé avant le paiement.</p>
         <div class="pinfo">
-          ${isSweat(p) ? "" : `<details><summary>Matière</summary><p>100 % coton, 220 g/m².</p></details>`}
-          ${isSweat(p) ? `<details><summary>Guide des tailles</summary><p class="hint">Sweat à capuche, coupe classique : prends ta taille habituelle. Un doute ? Écris-nous sur WhatsApp au 07 66 75 18 40.</p></details>` : `<details><summary>Guide des tailles</summary>
+          ${isExtra(p) ? "" : `<details><summary>Matière</summary><p>100 % coton, 220 g/m².</p></details>`}
+          ${isSocks(p) ? `<details><summary>Taille</summary><p class="hint">Taille unique. Un doute ? Écris-nous sur WhatsApp au 07 66 75 18 40.</p></details>` : isSweat(p) ? `<details><summary>Guide des tailles</summary><p class="hint">Sweat à capuche, coupe classique : prends ta taille habituelle. Un doute ? Écris-nous sur WhatsApp au 07 66 75 18 40.</p></details>` : `<details><summary>Guide des tailles</summary>
             <p>Mesures du t-shirt posé à plat, en centimètres :</p>
             <div class="table-scroll"><table class="size-table"><thead><tr><th>Taille</th><th>Largeur</th><th>Longueur</th></tr></thead><tbody>${p.sizes
               .filter((sz) => SIZE_CHART[sz])
@@ -947,7 +1802,7 @@
             <p class="hint">Largeur : d'une aisselle à l'autre, juste sous les manches. Longueur : du haut de l'épaule, à côté du col, jusqu'en bas du t-shirt. Pour choisir, compare avec un t-shirt que tu aimes porter. Un doute ? Écris-nous sur WhatsApp au 07 66 75 18 40.</p>
           </details>`}
           <details><summary>Entretien</summary>
-            <p class="hint">Conseils généraux pour garder ton ${kindOf(p).toLowerCase()} et son impression plus longtemps :</p>
+            <p class="hint">Conseils généraux pour garder ${isSocks(p) ? "tes chaussettes et leur impression" : `ton ${kindOf(p).toLowerCase()} et son impression`} plus longtemps :</p>
             <ul><li>Lavage à l'envers, à 30 °C.</li><li>Avec des couleurs similaires.</li><li>Éviter le sèche-linge.</li><li>Ne pas repasser directement sur l'impression.</li><li>Pas de produits blanchissants.</li></ul>
           </details>
         </div>
@@ -978,7 +1833,7 @@
     );
     $("#addToCart")?.addEventListener("click", () => {
       if (!addToCart(p.sku, sheet.size, sheet.qty)) return;
-      toast(`${p.name} · ${sheet.size} ajouté au panier`);
+      toast(isSocks(p) ? `Chaussettes ${p.name} ajoutées au panier` : `${p.name} · ${sheet.size} ajouté au panier`);
       openCart();
     });
   }
@@ -1061,12 +1916,13 @@
       ? { name: "Ma création FORK Studio", meta: `${l.tierName || "Création"} · ${l.colorName || ""} · Taille ${l.size}`, img: l.thumb && /^data:image\/(png|jpeg);base64,/.test(l.thumb) ? l.thumb : "/studio/logo-fork.png" }
       : isGiftLine(l)
       ? { name: "Carte cadeau", meta: `${l.size} € · ${l.gift?.toEmail ? `pour ${l.gift.toName || l.gift.toEmail}` : "envoyée à ton e-mail"}`, img: GIFT_IMG }
-      : { name: bySku.get(l.sku).name, meta: `${bySku.get(l.sku).color} · Taille ${l.size}`, img: bySku.get(l.sku).images[0].src };
+      : { name: isSocks(bySku.get(l.sku)) ? `Chaussettes ${bySku.get(l.sku).name}` : bySku.get(l.sku).name, meta: isSocks(bySku.get(l.sku)) ? `${bySku.get(l.sku).color} · Taille unique` : `${bySku.get(l.sku).color} · Taille ${l.size}`, img: bySku.get(l.sku).images[0].src };
   const subtotalCents = () => cart.reduce((sum, l) => sum + unitCents(l) * l.qty, 0);
   // Sweats : hors pack et hors codes promo (réservés aux t-shirts).
-  const isSweatLine = (l) => isSweat(bySku.get(l.sku));
+  const isSweatLine = (l) => isExtra(bySku.get(l.sku));
   const tshirtCount = (lines = cart) => lines.filter((l) => !isGiftLine(l) && !isStudioLine(l) && !isSweatLine(l)).reduce((n, l) => n + l.qty, 0);
-  const parcelCount = (lines = cart) => lines.filter((l) => !isGiftLine(l)).reduce((n, l) => n + l.qty, 0);
+  // Les chaussettes ne comptent pas pour la livraison offerte (comme côté serveur).
+  const parcelCount = (lines = cart) => lines.filter((l) => !isGiftLine(l) && !isSocks(bySku.get(l.sku))).reduce((n, l) => n + l.qty, 0);
   const hasStudio = (lines = cart) => lines.some(isStudioLine);
   const hasPhysical = (lines = cart) => lines.some((l) => !isGiftLine(l));
   const packPercentFor = (count) =>
@@ -2087,6 +2943,7 @@
     else if (newsletter === "invalid") toast("Lien de désinscription invalide ou déjà utilisé.", true);
     if (PAGE_PRODUCT && byId.has(PAGE_PRODUCT)) {
       sheet.product = byId.get(PAGE_PRODUCT);
+      if (sheet.product.sizes.length === 1) sheet.size = sheet.product.sizes[0];
       renderProduct();
     }
     if (urlSrc) store.set(SRC_KEY, { v: urlSrc, t: Date.now() });

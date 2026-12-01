@@ -93,10 +93,11 @@ export function priceCart(
 ): Pricing {
   // Remises (pack, code) : t-shirts classiques uniquement, jamais les sweats, les créations du Studio ni les cartes cadeaux.
   // Les sweats (SKU fork-sweat-…) sont aussi exclus : prix fixe, hors pack.
-  const tshirts = items.filter((i) => !i.giftCard && !i.studio && !i.sku.startsWith("fork-sweat-"));
+  // Les chaussettes (fork-chaussettes-…) aussi : 10 € la paire, hors pack, et elles ne comptent pas pour la livraison offerte.
+  const tshirts = items.filter((i) => !i.giftCard && !i.studio && !i.sku.startsWith("fork-sweat-") && !i.sku.startsWith("fork-chaussettes-"));
   const tshirtCount = tshirts.reduce((n, i) => n + i.quantity, 0);
   // Livraison offerte : tout ce qui part par colis (t-shirts et créations du Studio).
-  const physicalCount = items.filter((i) => !i.giftCard).reduce((n, i) => n + i.quantity, 0);
+  const physicalCount = items.filter((i) => !i.giftCard && !i.sku.startsWith("fork-chaussettes-")).reduce((n, i) => n + i.quantity, 0);
   const tshirtCents = tshirts.reduce((n, i) => n + i.lineTotalCents, 0);
   const subtotalCents = items.reduce((n, i) => n + i.lineTotalCents, 0);
 
