@@ -288,6 +288,10 @@
         }
       ]
     },
+        {
+          "src": "assets/products/chaussettes/83-beige-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « 83 ♥ » portées"
+        },
     {
       "id": "logo-fork-bleu-roi",
       "type": "Chaussettes",
@@ -315,6 +319,10 @@
         {
           "src": "assets/products/chaussettes/logo-fork-bleu-roi-1.jpg",
           "alt": "Paire de chaussettes à paillettes bleu roi « Logo FORK »"
+        },
+        {
+          "src": "assets/products/chaussettes/logo-fork-bleu-roi-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Logo FORK » portées"
         },
         {
           "src": "assets/products/chaussettes/logo-fork-bleu-roi-2.jpg",
@@ -384,6 +392,10 @@
           "alt": "Paire de chaussettes à paillettes bleu ciel « La mer et toi »"
         },
         {
+          "src": "assets/products/chaussettes/la-mer-et-toi-bleu-ciel-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « La mer et toi » portées"
+        },
+        {
           "src": "assets/products/chaussettes/la-mer-et-toi-bleu-ciel-2.jpg",
           "alt": "Chaussette « La mer et toi » pliée, bleu ciel à paillettes"
         }
@@ -416,6 +428,10 @@
         {
           "src": "assets/products/chaussettes/toulon-bleu-ciel-1.jpg",
           "alt": "Paire de chaussettes à paillettes bleu ciel « Toulon ♥ »"
+        },
+        {
+          "src": "assets/products/chaussettes/toulon-bleu-ciel-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Toulon ♥ » portées"
         },
         {
           "src": "assets/products/chaussettes/toulon-bleu-ciel-2.jpg",
@@ -486,6 +502,10 @@
           "alt": "Paire de chaussettes à paillettes rose pâle « Pitchoune »"
         },
         {
+          "src": "assets/products/chaussettes/pitchoune-rose-pale-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Pitchoune » portées"
+        },
+        {
           "src": "assets/products/chaussettes/pitchoune-rose-pale-2.jpg",
           "alt": "Chaussette « Pitchoune » pliée, rose pâle à paillettes"
         }
@@ -518,6 +538,10 @@
         {
           "src": "assets/products/chaussettes/fada-rose-pale-1.jpg",
           "alt": "Paire de chaussettes à paillettes rose pâle « Fada »"
+        },
+        {
+          "src": "assets/products/chaussettes/fada-rose-pale-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Fada » portées"
         },
         {
           "src": "assets/products/chaussettes/fada-rose-pale-2.jpg",
@@ -554,6 +578,10 @@
           "alt": "Paire de chaussettes à paillettes vert « Fraté »"
         },
         {
+          "src": "assets/products/chaussettes/frate-vert-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Fraté » portées"
+        },
+        {
           "src": "assets/products/chaussettes/frate-vert-2.jpg",
           "alt": "Chaussette « Fraté » pliée, vert à paillettes"
         }
@@ -586,6 +614,10 @@
         {
           "src": "assets/products/chaussettes/ici-cest-le-sud-vert-1.jpg",
           "alt": "Paire de chaussettes à paillettes vert « Ici c'est le sud »"
+        },
+        {
+          "src": "assets/products/chaussettes/ici-cest-le-sud-vert-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Ici c'est le sud » portées"
         },
         {
           "src": "assets/products/chaussettes/ici-cest-le-sud-vert-2.jpg",
@@ -689,6 +721,10 @@
           "alt": "Paire de chaussettes à paillettes noir « Peuchère »"
         },
         {
+          "src": "assets/products/chaussettes/peuchere-noir-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Peuchère » portées"
+        },
+        {
           "src": "assets/products/chaussettes/peuchere-noir-2.jpg",
           "alt": "Chaussette « Peuchère » pliée, noir à paillettes"
         }
@@ -720,6 +756,10 @@
         {
           "src": "assets/products/chaussettes/degun-noir-1.jpg",
           "alt": "Paire de chaussettes à paillettes noir « Dégun »"
+        },
+        {
+          "src": "assets/products/chaussettes/degun-noir-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Dégun » portées"
         },
         {
           "src": "assets/products/chaussettes/degun-noir-2.jpg",
@@ -757,6 +797,10 @@
           "alt": "Paire de chaussettes à paillettes gris « 83 ♥ »"
         },
         {
+          "src": "assets/products/chaussettes/83-gris-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « 83 ♥ » portées"
+        },
+        {
           "src": "assets/products/chaussettes/83-gris-2.jpg",
           "alt": "Chaussette « 83 ♥ » pliée, gris à paillettes"
         }
@@ -789,6 +833,10 @@
         {
           "src": "assets/products/chaussettes/on-craint-degun-gris-1.jpg",
           "alt": "Paire de chaussettes à paillettes gris « On craint dégun »"
+        },
+        {
+          "src": "assets/products/chaussettes/on-craint-degun-gris-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « On craint dégun » portées"
         },
         {
           "src": "assets/products/chaussettes/on-craint-degun-gris-2.jpg",
@@ -825,6 +873,10 @@
           "alt": "Paire de chaussettes à paillettes fuchsia « Toulon ♥ »"
         },
         {
+          "src": "assets/products/chaussettes/toulon-fuchsia-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Toulon ♥ » portées"
+        },
+        {
           "src": "assets/products/chaussettes/toulon-fuchsia-2.jpg",
           "alt": "Chaussette « Toulon ♥ » pliée, fuchsia à paillettes"
         }
@@ -857,6 +909,10 @@
         {
           "src": "assets/products/chaussettes/fada-fuchsia-1.jpg",
           "alt": "Paire de chaussettes à paillettes fuchsia « Fada »"
+        },
+        {
+          "src": "assets/products/chaussettes/fada-fuchsia-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Fada » portées"
         },
         {
           "src": "assets/products/chaussettes/fada-fuchsia-2.jpg",
@@ -893,6 +949,10 @@
           "alt": "Paire de chaussettes à paillettes camel « Toulon mon amour »"
         },
         {
+          "src": "assets/products/chaussettes/toulon-mon-amour-camel-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Toulon mon amour » portées"
+        },
+        {
           "src": "assets/products/chaussettes/toulon-mon-amour-camel-2.jpg",
           "alt": "Chaussette « Toulon mon amour » pliée, camel à paillettes"
         }
@@ -925,6 +985,10 @@
         {
           "src": "assets/products/chaussettes/frate-camel-1.jpg",
           "alt": "Paire de chaussettes à paillettes camel « Fraté »"
+        },
+        {
+          "src": "assets/products/chaussettes/frate-camel-porte.jpg",
+          "alt": "Chaussettes à paillettes FORK « Fraté » portées"
         },
         {
           "src": "assets/products/chaussettes/frate-camel-2.jpg",
