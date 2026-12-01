@@ -24,7 +24,28 @@ const MAX_BATCHES_PER_RUN = 5;
 
 type Item = (typeof CATALOGUE)[number];
 
-function emailFor(items: Item[], unsubscribeUrl: string) {
+// Les chaussettes (une fiche par mot) sont annoncées en un seul bloc, vers la page /chaussettes/.
+function groupSocks(items: Item[]): (Item & { cta?: string })[] {
+  const socks = items.filter((i) => i.type === "Chaussettes");
+  if (socks.length < 2) return items;
+  return [
+    ...items.filter((i) => i.type !== "Chaussettes"),
+    {
+      ...socks[0],
+      sku: "fork-chaussettes",
+      id: "chaussettes",
+      type: "Chaussettes",
+      name: "à paillettes",
+      color: `${socks.length} modèles`,
+      image: "https://fork-clothe.com/assets/ambiance/chaussettes-etendoir.jpg",
+      url: "https://fork-clothe.com/chaussettes/",
+      cta: "les chaussettes",
+    },
+  ];
+}
+
+function emailFor(allItems: Item[], unsubscribeUrl: string) {
+  const items = groupSocks(allItems);
   const one = items.length === 1;
   const first = items[0];
   const label = (i: Item) => `${i.type} ${i.name}`;
@@ -36,7 +57,7 @@ function emailFor(items: Item[], unsubscribeUrl: string) {
   <p style="margin:12px 0 2px;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#6b6b6b">Nouveau · ${escapeHtml(i.type)}</p>
   <p style="margin:0;font-size:18px;font-weight:800;text-transform:uppercase">${escapeHtml(label(i))}</p>
   <p style="margin:4px 0 14px;font-size:14px;color:#444">${escapeHtml(i.color)} · ${formatEuros(i.priceCents)}</p>
-  <a href="${i.url}" style="display:inline-block;background:#111;color:#fff;text-decoration:none;padding:12px 22px;font-weight:700;font-size:13px;letter-spacing:1px;text-transform:uppercase">Découvrir ${one ? "la nouveauté" : escapeHtml(i.name)}</a>
+  <a href="${i.url}" style="display:inline-block;background:#111;color:#fff;text-decoration:none;padding:12px 22px;font-weight:700;font-size:13px;letter-spacing:1px;text-transform:uppercase">Découvrir ${"cta" in i && i.cta ? escapeHtml(i.cta) : one ? "la nouveauté" : escapeHtml(i.name)}</a>
 </td></tr>`,
     )
     .join("");

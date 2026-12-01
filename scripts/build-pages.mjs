@@ -26,7 +26,10 @@ const euros = (c) => `${(c / 100).toFixed(2).replace(".", ",")} €`;
 const abs = (src) => `${SITE}/${src.replace(/^\//, "")}`;
 const kindOf = (p) => p.type || "T-shirt";
 const isSweat = (p) => kindOf(p) === "Sweat";
-const dirOf = (p) => (isSweat(p) ? "sweat" : "t-shirt");
+const isSocks = (p) => kindOf(p) === "Chaussettes";
+const isExtra = (p) => isSweat(p) || isSocks(p);
+const dirOf = (p) => (isSweat(p) ? "sweat" : isSocks(p) ? "chaussette" : "t-shirt");
+const kindKey = (p) => (isSweat(p) ? "sweat" : isSocks(p) ? "socks" : "tee");
 const fullName = (p) => `${kindOf(p)} ${p.name}`;
 const genderLabel = (p) => (p.category === "femme" ? "Femme" : p.category === "mixte" ? "Mixte" : "Homme");
 const pageUrl = (p) => `${SITE}/${dirOf(p)}/${p.id}/`;
@@ -92,6 +95,7 @@ function card(p) {
 // --- Pages t-shirt --------------------------------------------------------
 rmSync(join(PUB, "t-shirt"), { recursive: true, force: true });
 rmSync(join(PUB, "sweat"), { recursive: true, force: true });
+rmSync(join(PUB, "chaussette"), { recursive: true, force: true });
 for (const p of forSale) {
   const title = `${fullName(p)} ${p.color.toLowerCase()} · FORK Toulon`;
   const description = `${plain(p.description)} ${euros(p.priceCents)}, tailles ${p.sizes.join(", ")}.`.slice(0, 300);
@@ -103,7 +107,7 @@ for (const p of forSale) {
     image: p.images.map((i) => abs(i.src)),
     sku: p.sku,
     color: p.color,
-    ...(isSweat(p) ? {} : { material: "100 % coton" }),
+    ...(isExtra(p) ? {} : { material: "100 % coton" }),
     brand: { "@type": "Brand", name: "FORK" },
     offers: {
       "@type": "Offer",
@@ -123,11 +127,13 @@ for (const p of forSale) {
     itemListElement: [
       isSweat(p)
         ? { "@type": "ListItem", position: 1, name: "Les sweats", item: `${SITE}/sweats/` }
-        : { "@type": "ListItem", position: 1, name: "Collection", item: `${SITE}/collection/` },
+        : isSocks(p)
+          ? { "@type": "ListItem", position: 1, name: "Les chaussettes", item: `${SITE}/chaussettes/` }
+          : { "@type": "ListItem", position: 1, name: "Collection", item: `${SITE}/collection/` },
       { "@type": "ListItem", position: 2, name: fullName(p), item: pageUrl(p) },
     ],
   };
-  const others = forSale.filter((o) => o.id !== p.id && isSweat(o) === isSweat(p));
+  const others = forSale.filter((o) => o.id !== p.id && kindKey(o) === kindKey(p));
   const html = `<!doctype html>
 <html lang="fr">
 <head>
@@ -151,7 +157,7 @@ ${SHARED_HEAD}
 </head>
 <body data-product-page="${esc(p.id)}">${header}  <main>
     <div class="wrap">
-      <nav class="crumbs" aria-label="Fil d'Ariane">${isSweat(p) ? '<a href="sweats/">Les sweats</a>' : '<a href="collection/">Collection</a>'}<span aria-hidden="true">›</span><span>${esc(fullName(p))}</span></nav>
+      <nav class="crumbs" aria-label="Fil d'Ariane">${isSweat(p) ? '<a href="sweats/">Les sweats</a>' : isSocks(p) ? '<a href="chaussettes/">Les chaussettes</a>' : '<a href="collection/">Collection</a>'}<span aria-hidden="true">›</span><span>${esc(fullName(p))}</span></nav>
       <div class="sheet page-sheet" id="pageSheet">
         <div class="gallery">${p.images.map((img, i) => `<img src="${esc(img.src)}" alt="${esc(img.alt)}"${i ? ' loading="lazy"' : ""}>`).join("")}</div>
         <div class="sheet-info page-static">
@@ -159,13 +165,13 @@ ${SHARED_HEAD}
           <p class="pmeta">${esc(p.color)} · ${genderLabel(p)}</p>
           <p class="price">${euros(p.priceCents)}</p>
           <p class="muted">${esc(p.description)}</p>
-          <p>Tailles : ${p.sizes.map(esc).join(", ")}.${isSweat(p) ? " Exclu site internet, imprimé à Toulon : expédié sous 3 jours ouvrés." : " 100 % coton, 220 g/m²."}</p>
+          <p>${isSocks(p) ? "Taille unique, vendues par paire. Expédiées sous 48 h." : `Tailles : ${p.sizes.map(esc).join(", ")}.${isSweat(p) ? " Exclu site internet, imprimé à Toulon : expédié sous 3 jours ouvrés." : " 100 % coton, 220 g/m²."}`}</p>
         </div>
       </div>
     </div>
 
     <section class="sec wrap" aria-labelledby="othersTitle">
-      <div class="sec-head"><h2 id="othersTitle">${isSweat(p) ? "Les autres sweats" : "Les autres t-shirts"}</h2>${isSweat(p) ? '<a class="link" href="sweats/">Tous les sweats</a>' : '<a class="link" href="collection/">Toute la collection</a>'}</div>
+      <div class="sec-head"><h2 id="othersTitle">${isSweat(p) ? "Les autres sweats" : isSocks(p) ? "Les autres chaussettes" : "Les autres t-shirts"}</h2>${isSweat(p) ? '<a class="link" href="sweats/">Tous les sweats</a>' : isSocks(p) ? '<a class="link" href="chaussettes/">Toutes les chaussettes</a>' : '<a class="link" href="collection/">Toute la collection</a>'}</div>
       <div class="others">
         ${others.map(card).join("\n        ")}
       </div>
@@ -198,7 +204,7 @@ ${SHARED_HEAD}
     </section>
     <section class="sec wrap" aria-label="T-shirts">
       <div class="others">
-        ${forSale.filter((p) => !isSweat(p)).map(card).join("\n        ")}
+        ${forSale.filter((p) => !isExtra(p)).map(card).join("\n        ")}
       </div>
     </section>
   </main>${tail}`,
@@ -247,6 +253,13 @@ const SECTION_PAGES = [
     title: "Les sweats FORK · Exclu site internet",
     description: "Les sweats à capuche FORK, imprimés à Toulon : Kiss me by the sea, So Spicy, Peuchère, Fada de toi. 45 €, exclu site internet.",
     body: part("sweats.html"),
+  },
+  {
+    slug: "chaussettes",
+    filter: "chaussettes",
+    title: "Les chaussettes FORK à paillettes · 10 € la paire",
+    description: "Les chaussettes à paillettes FORK : Fada, Fraté, Peuchère, Toulon mon amour… un mot du coin floqué sur chaque paire. 10 € la paire, taille unique.",
+    body: part("chaussettes.html"),
   },
   {
     slug: "jour-de-match",
@@ -302,7 +315,7 @@ ${pg.slug === "aide" || pg.slug === "a-propos" ? "" : `\n${newsBlock}\n`}  </mai
 // --- Plan du site ---------------------------------------------------------
 const urls = [
   { loc: `${SITE}/`, freq: "weekly", prio: "1.0" },
-  ...SECTION_PAGES.map((pg) => ({ loc: `${SITE}/${pg.slug}/`, freq: "weekly", prio: ["collection", "homme", "femme", "sweats"].includes(pg.slug) ? "0.9" : "0.6" })),
+  ...SECTION_PAGES.map((pg) => ({ loc: `${SITE}/${pg.slug}/`, freq: "weekly", prio: ["collection", "homme", "femme", "sweats", "chaussettes"].includes(pg.slug) ? "0.9" : "0.6" })),
   ...forSale.map((p) => ({ loc: pageUrl(p), freq: "weekly", prio: "0.9" })),
   { loc: `${SITE}/cgv.html`, freq: "yearly", prio: "0.3" },
   { loc: `${SITE}/mentions-legales.html`, freq: "yearly", prio: "0.2" },
@@ -321,7 +334,7 @@ ${urls.map((u) => `  <url><loc>${u.loc}</loc><changefreq>${u.freq}</changefreq><
 const x = (v) => String(v ?? "").replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
 // Les t-shirts présentés avec des visuels générés par IA restent hors du flux Google
 // Shopping (règles de Google sur les images de produits) jusqu'aux vraies photos.
-const items = forSale.filter((p) => !p.aiVisuals).flatMap((p) =>
+const items = forSale.filter((p) => !p.aiVisuals && !isSocks(p)).flatMap((p) =>
   p.sizes.map(
     (size) => `    <item>
       <g:id>${x(`${p.sku}-${size}`)}</g:id>

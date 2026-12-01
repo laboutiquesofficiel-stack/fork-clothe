@@ -7,6 +7,7 @@ import { available, decrementForOrder, loadStock } from "../../lib/stock.js";
 import { quoteDelivery, type DeliveryQuote } from "../../lib/delivery.js";
 import { checkCode, cleanCode, GIFT_CARD_AMOUNTS, GIFT_CARD_SKU, onOrderPaid, priceCart } from "../../lib/promos.js";
 import { loadSettings } from "../../lib/settings.js";
+import { CATALOGUE } from "../../lib/catalogue.generated.js";
 import { notifyOrderPaid } from "../../lib/notifications.js";
 import { cleanDesign, loadStudioSettings, priceOf, STUDIO_SKU, studioOpen, tierOf, TIER_NAMES, type StudioDesign } from "../../lib/studio.js";
 
@@ -54,6 +55,10 @@ const catalogue: Record<string, Product> = {
   "fork-sweat-so-spicy": { name: "So Spicy", color: "Vert sauge", sizes: ["S", "M", "L", "XL"], priceCents: 4500 },
   "fork-sweat-peuchere": { name: "Peuchère", color: "Noir · logo bleu électrique", sizes: ["S", "M", "L", "XL"], priceCents: 4500 },
   "fork-sweat-fada-de-toi": { name: "Fada de toi", color: "Crème", sizes: ["S", "M", "L", "XL"], priceCents: 4500 },
+  // Chaussettes à paillettes (taille unique, 10 € la paire) : reprises du catalogue généré depuis app.js.
+  ...Object.fromEntries(
+    CATALOGUE.filter((c) => c.type === "Chaussettes").map((c) => [c.sku, { name: c.name, color: c.color, sizes: c.sizes, priceCents: c.priceCents }]),
+  ),
 };
 
 function cleanText(value: unknown, maxLength: number): string {
@@ -401,7 +406,7 @@ export default async (request: Request) => {
 
       return {
         sku,
-        name: sku.startsWith("fork-sweat-") ? `Sweat ${product.name}` : product.name,
+        name: sku.startsWith("fork-sweat-") ? `Sweat ${product.name}` : sku.startsWith("fork-chaussettes-") ? `Chaussettes ${product.name}` : product.name,
         color: product.color,
         size,
         quantity,
@@ -419,7 +424,11 @@ export default async (request: Request) => {
       if (left !== null && (wanted.get(`${item.sku}|${item.size}`) ?? 0) > left) {
         return Response.json(
           {
-            error: left <= 0
+            error: item.sku.startsWith("fork-chaussettes-")
+              ? left <= 0
+                ? `La paire ${item.name} (${item.color.toLowerCase()}) vient d'être épuisée. Retire-la du panier pour continuer.`
+                : `Il ne reste que ${left} paire${left > 1 ? "s" : ""} ${item.name} (${item.color.toLowerCase()}). Ajuste la quantité dans ton panier.`
+              : left <= 0
               ? `${item.sku.startsWith("fork-sweat-") ? "Le" : "Le t-shirt"} ${item.name} en taille ${item.size} vient d'être épuisé. Retire-le du panier pour continuer.`
               : `Il ne reste que ${left} ${item.sku.startsWith("fork-sweat-") ? "exemplaire" : "t-shirt"}${left > 1 ? "s" : ""} ${item.name} en taille ${item.size}. Ajuste la quantité dans ton panier.`,
           },
