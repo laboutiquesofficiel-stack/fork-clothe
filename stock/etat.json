@@ -1,0 +1,523 @@
+{
+  "maj": "2026-12-06T11:01:49.602Z",
+  "etat": {
+    "fork-les-minots": {
+      "nom": "Les Minots",
+      "tailles": {
+        "S": 1,
+        "M": 0,
+        "L": 0,
+        "XL": 3,
+        "XXL": 0,
+        "3XL": 3
+      }
+    },
+    "fork-authentique": {
+      "nom": "L'Authentique",
+      "tailles": {
+        "S": 0,
+        "M": 2,
+        "L": 0,
+        "XL": 0,
+        "XXL": 2,
+        "3XL": 2
+      }
+    },
+    "fork-lou-faron": {
+      "nom": "Lou Faron",
+      "tailles": {
+        "XS": 4,
+        "S": 0,
+        "M": 0,
+        "L": 2
+      }
+    },
+    "fork-les-boutades": {
+      "nom": "Les Boutades",
+      "tailles": {
+        "S": 1,
+        "M": 0,
+        "L": 1,
+        "XL": 0,
+        "XXL": 2,
+        "3XL": 4
+      }
+    },
+    "fork-sweat-kiss-me": {
+      "nom": "Kiss me by the sea",
+      "tailles": {
+        "S": null,
+        "M": null,
+        "L": 0,
+        "XL": 0
+      }
+    },
+    "fork-sweat-so-spicy": {
+      "nom": "So Spicy",
+      "tailles": {
+        "S": 0,
+        "M": null,
+        "L": null,
+        "XL": 0
+      }
+    },
+    "fork-sweat-peuchere": {
+      "nom": "Peuchère",
+      "tailles": {
+        "S": 0,
+        "M": null,
+        "L": null,
+        "XL": 0
+      }
+    },
+    "fork-sweat-fada-de-toi": {
+      "nom": "Fada de toi",
+      "tailles": {
+        "S": null,
+        "M": null,
+        "L": 0,
+        "XL": 0
+      }
+    },
+    "fork-chaussettes-mon-soleil-bordeaux": {
+      "nom": "Mon Soleil",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-boulegue-bordeaux": {
+      "nom": "Boulègue",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-83-beige": {
+      "nom": "83 ♥",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-logo-fork-bleu-roi": {
+      "nom": "Logo FORK",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-peuchere-bleu-roi": {
+      "nom": "Peuchère",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-la-mer-et-toi-bleu-ciel": {
+      "nom": "La mer et toi",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-toulon-bleu-ciel": {
+      "nom": "Toulon ♥",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-tarpin-belle-argent": {
+      "nom": "Tarpin belle",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-pitchoune-rose-pale": {
+      "nom": "Pitchoune",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-fada-rose-pale": {
+      "nom": "Fada",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-frate-vert": {
+      "nom": "Fraté",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-ici-cest-le-sud-vert": {
+      "nom": "Ici c'est le sud",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-pitchoune-lilas": {
+      "nom": "Pitchoune",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-mon-soleil-lilas": {
+      "nom": "Mon Soleil",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-peuchere-noir": {
+      "nom": "Peuchère",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-degun-noir": {
+      "nom": "Dégun",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-83-gris": {
+      "nom": "83 ♥",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-on-craint-degun-gris": {
+      "nom": "On craint dégun",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-toulon-fuchsia": {
+      "nom": "Toulon ♥",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-fada-fuchsia": {
+      "nom": "Fada",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-toulon-mon-amour-camel": {
+      "nom": "Toulon mon amour",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-frate-camel": {
+      "nom": "Fraté",
+      "tailles": {
+        "Unique": null
+      }
+    },
+    "fork-chaussettes-toulon-mon-amour-beige": {
+      "nom": "Toulon mon amour",
+      "tailles": {
+        "Unique": null
+      }
+    }
+  },
+  "derniers_mouvements": [
+    {
+      "sku": "fork-les-boutades",
+      "size": "XXL",
+      "delta": -2,
+      "quantityAfter": 2,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-12-06T09:57:08.929Z"
+    },
+    {
+      "sku": "fork-les-boutades",
+      "size": "XL",
+      "delta": -3,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-12-06T09:57:08.895Z"
+    },
+    {
+      "sku": "fork-les-boutades",
+      "size": "L",
+      "delta": -3,
+      "quantityAfter": 1,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-12-06T09:57:08.856Z"
+    },
+    {
+      "sku": "fork-lou-faron",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": 2,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-12-06T09:57:08.798Z"
+    },
+    {
+      "sku": "fork-lou-faron",
+      "size": "S",
+      "delta": -1,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-12-06T09:57:08.755Z"
+    },
+    {
+      "sku": "fork-authentique",
+      "size": "XXL",
+      "delta": -2,
+      "quantityAfter": 2,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-12-06T09:57:08.692Z"
+    },
+    {
+      "sku": "fork-authentique",
+      "size": "XL",
+      "delta": -3,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-12-06T09:57:08.653Z"
+    },
+    {
+      "sku": "fork-authentique",
+      "size": "L",
+      "delta": -3,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-12-06T09:57:08.615Z"
+    },
+    {
+      "sku": "fork-authentique",
+      "size": "M",
+      "delta": -2,
+      "quantityAfter": 2,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-12-06T09:57:08.581Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "3XL",
+      "delta": -1,
+      "quantityAfter": 3,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-12-06T09:57:08.520Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "XL",
+      "delta": -4,
+      "quantityAfter": 3,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-12-06T09:57:08.465Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-12-06T09:57:08.411Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "M",
+      "delta": -1,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-12-06T09:57:08.306Z"
+    },
+    {
+      "sku": "fork-sweat-fada-de-toi",
+      "size": "M",
+      "delta": -1,
+      "quantityAfter": null,
+      "reason": "order",
+      "reference": "FORK-20261203-557380",
+      "note": null,
+      "createdAt": "2026-12-03T19:22:23.560Z"
+    },
+    {
+      "sku": "fork-les-boutades",
+      "size": "XL",
+      "delta": -1,
+      "quantityAfter": 3,
+      "reason": "adjust",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-12-02T12:15:16.387Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "XXL",
+      "delta": -1,
+      "quantityAfter": 0,
+      "reason": "adjust",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-11-30T15:58:03.231Z"
+    },
+    {
+      "sku": "fork-sweat-fada-de-toi",
+      "size": "XL",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-11-30T15:14:13.911Z"
+    },
+    {
+      "sku": "fork-sweat-fada-de-toi",
+      "size": "L",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-11-30T15:14:13.874Z"
+    },
+    {
+      "sku": "fork-sweat-peuchere",
+      "size": "XL",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-11-30T15:14:13.828Z"
+    },
+    {
+      "sku": "fork-sweat-peuchere",
+      "size": "S",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-11-30T15:14:13.785Z"
+    },
+    {
+      "sku": "fork-sweat-so-spicy",
+      "size": "XL",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-11-30T15:14:13.726Z"
+    },
+    {
+      "sku": "fork-sweat-so-spicy",
+      "size": "S",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-11-30T15:14:13.682Z"
+    },
+    {
+      "sku": "fork-sweat-kiss-me",
+      "size": "XL",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-11-30T15:14:13.589Z"
+    },
+    {
+      "sku": "fork-sweat-kiss-me",
+      "size": "L",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-11-30T15:14:13.543Z"
+    },
+    {
+      "sku": "fork-sweat-kiss-me",
+      "size": "M",
+      "delta": -1,
+      "quantityAfter": null,
+      "reason": "order",
+      "reference": "FORK-20261130-925CDD",
+      "note": null,
+      "createdAt": "2026-11-30T14:32:42.741Z"
+    },
+    {
+      "sku": "fork-lou-faron",
+      "size": "S",
+      "delta": -1,
+      "quantityAfter": 1,
+      "reason": "order",
+      "reference": "FORK-20261130-925CDD",
+      "note": null,
+      "createdAt": "2026-11-30T14:32:42.729Z"
+    },
+    {
+      "sku": "fork-authentique",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": 3,
+      "reason": "adjust",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-11-29T18:30:45.665Z"
+    },
+    {
+      "sku": "fork-lou-faron",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": 3,
+      "reason": "adjust",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-11-29T17:22:28.516Z"
+    },
+    {
+      "sku": "fork-lou-faron",
+      "size": "M",
+      "delta": -1,
+      "quantityAfter": 0,
+      "reason": "adjust",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-11-29T17:22:24.220Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "XL",
+      "delta": -1,
+      "quantityAfter": 7,
+      "reason": "adjust",
+      "reference": null,
+      "note": null,
+      "createdAt": "2026-11-29T17:22:20.714Z"
+    }
+  ]
+}
