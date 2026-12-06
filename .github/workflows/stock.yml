@@ -1,0 +1,33 @@
+name: Stock admin (journal du chalet)
+on:
+  push:
+    branches: [main]
+    paths: ["stock/journal/**"]
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: { group: stock, cancel-in-progress: false }
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Fichiers du journal ajoutés
+        id: files
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            FILES=$(git diff --name-only --diff-filter=A ${{ github.event.before }} ${{ github.sha }} -- stock/journal/ | tr '\n' ' ')
+          else FILES=""; fi
+          echo "list=$FILES" >> "$GITHUB_OUTPUT"
+      - name: Appliquer au stock de l'admin
+        env: { ADMIN_TOKEN: "${{ secrets.ADMIN_TOKEN }}" }
+        run: node scripts/apply-stock.mjs ${{ steps.files.outputs.list }}
+      - name: Enregistrer l'état du stock
+        run: |
+          git config user.name "fork-stock-bot"; git config user.email "stock-bot@users.noreply.github.com"
+          git add stock/etat.json
+          git diff --cached --quiet || git commit -m "Stock : état mis à jour [skip netlify]"
+          git push
