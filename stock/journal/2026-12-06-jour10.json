@@ -1,0 +1,8 @@
+{
+  "note": "Jour 10 – chalet (ventes dont le stock est connu)",
+  "ventes": [
+    { "sku": "fork-les-minots", "taille": "XL", "quantite": 1 },
+    { "sku": "fork-les-boutades", "taille": "L", "quantite": 1 },
+    { "sku": "fork-les-boutades", "taille": "3XL", "quantite": 2 }
+  ]
+}
