@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-07T09:36:32.759Z",
+  "maj": "2026-12-07T09:37:00.228Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -7,7 +7,7 @@
         "S": 1,
         "M": 0,
         "L": 0,
-        "XL": 3,
+        "XL": 2,
         "XXL": 0,
         "3XL": 3
       }
@@ -37,10 +37,10 @@
       "tailles": {
         "S": 1,
         "M": 0,
-        "L": 1,
+        "L": 0,
         "XL": 0,
         "XXL": 2,
-        "3XL": 4
+        "3XL": 2
       }
     },
     "fork-sweat-kiss-me": {
@@ -219,6 +219,36 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-les-boutades",
+      "size": "3XL",
+      "delta": -2,
+      "quantityAfter": 2,
+      "reason": "market",
+      "reference": "marché 07/12/2026",
+      "note": "Jour 10 – chalet (ventes dont le stock est connu)",
+      "createdAt": "2026-12-07T09:37:00.028Z"
+    },
+    {
+      "sku": "fork-les-boutades",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": 0,
+      "reason": "market",
+      "reference": "marché 07/12/2026",
+      "note": "Jour 10 – chalet (ventes dont le stock est connu)",
+      "createdAt": "2026-12-07T09:36:59.942Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "XL",
+      "delta": -1,
+      "quantityAfter": 2,
+      "reason": "market",
+      "reference": "marché 07/12/2026",
+      "note": "Jour 10 – chalet (ventes dont le stock est connu)",
+      "createdAt": "2026-12-07T09:36:59.843Z"
+    },
     {
       "sku": "fork-les-boutades",
       "size": "XXL",
@@ -488,36 +518,6 @@
       "reference": null,
       "note": null,
       "createdAt": "2026-11-29T18:30:45.665Z"
-    },
-    {
-      "sku": "fork-lou-faron",
-      "size": "L",
-      "delta": -1,
-      "quantityAfter": 3,
-      "reason": "adjust",
-      "reference": null,
-      "note": null,
-      "createdAt": "2026-11-29T17:22:28.516Z"
-    },
-    {
-      "sku": "fork-lou-faron",
-      "size": "M",
-      "delta": -1,
-      "quantityAfter": 0,
-      "reason": "adjust",
-      "reference": null,
-      "note": null,
-      "createdAt": "2026-11-29T17:22:24.220Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "XL",
-      "delta": -1,
-      "quantityAfter": 7,
-      "reason": "adjust",
-      "reference": null,
-      "note": null,
-      "createdAt": "2026-11-29T17:22:20.714Z"
     }
   ]
 }
