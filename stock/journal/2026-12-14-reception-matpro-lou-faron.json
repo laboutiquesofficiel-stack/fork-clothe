@@ -1,0 +1,20 @@
+{
+ "note": "Réception Matpro FACT-00667 : Lou Faron XL à 3XL",
+ "entrees": [
+  {
+   "sku": "fork-lou-faron",
+   "taille": "XL",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-lou-faron",
+   "taille": "XXL",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-lou-faron",
+   "taille": "3XL",
+   "quantite": 5
+  }
+ ]
+}
