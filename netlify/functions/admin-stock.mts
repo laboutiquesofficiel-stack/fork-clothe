@@ -110,7 +110,7 @@ export default async (request: Request) => {
       }
       await moveStock(String(body?.sku), String(body?.size), delta, "adjust", null, note);
     } else if (action === "sumup_sync") {
-      const report = await syncPosSales();
+      const report = await syncPosSales().catch((e) => ({ checked: 0, sold: 0, refunded: 0, unknown: [], error: e instanceof Error ? e.message : "erreur" }));
       return Response.json({ ...(await snapshot()), sumup: report }, { headers: noStore });
     } else {
       return Response.json({ error: "Action inconnue." }, { status: 400 });

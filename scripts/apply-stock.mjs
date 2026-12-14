@@ -32,6 +32,11 @@ for (const f of files) {
   for (const e of j.entrees || []) { const l = line(e); await call({ action: "adjust", sku: l.sku, size: l.size, delta: l.quantity, note: e.note || note }); }
   for (const c of j.corrections || []) await call({ action: "adjust", sku: c.sku, size: c.taille ?? c.size, delta: Number(c.delta), note: c.note || note });
   if (j.inventaire?.length) await call({ action: "count", counts: j.inventaire.map(line), note });
+  if (j.sumup_sync) {
+    const r = await call({ action: "sumup_sync" });
+    console.log("Synchro TPE SumUp :", JSON.stringify(r.sumup));
+    writeFileSync("stock/sumup-dernier.json", JSON.stringify({ maj: new Date().toISOString(), ...r.sumup }, null, 2) + "\n");
+  }
 }
 
 const snap = await call();
