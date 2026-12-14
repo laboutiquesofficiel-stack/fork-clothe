@@ -1073,6 +1073,8 @@
   let stock = {};
   const stockOf = (sku, size) => stock[sku]?.[size];
   const isOut = (sku, size) => stockOf(sku, size) === "out";
+  // Épuisé : modèle retiré, ou toutes ses tailles à 0 dans le stock de l'admin.
+  const inStock = (p) => p.available && !p.sizes.every((sz) => isOut(p.sku, sz));
   const maxFor = (sku, size) => {
     const v = stockOf(sku, size);
     return typeof v === "number" ? Math.min(v, MAX_QTY) : v === "out" ? 0 : MAX_QTY;
@@ -1089,6 +1091,7 @@
       if (sheet.size && isOut(sheet.product.sku, sheet.size)) sheet.size = null;
       renderProduct();
     }
+    renderGrid();
   }
 
   const STATUS = {
@@ -1235,14 +1238,14 @@
       if (filter === "chaussettes") return isSocks(p);
       if (isSocks(p)) return false;
       if (isSweat(p) && Number(grid.dataset.limit)) return false;
-      if (filter === "out") return !p.available;
+      if (filter === "out") return !inStock(p);
       if (filter === "homme" || filter === "femme") return p.category === filter || p.category === "mixte";
       return true;
     })
       .filter((p) => !terms.length || terms.every((t) => searchText(p).includes(t)))
-      .sort((a, b) => Number(b.available) - Number(a.available));
+      .sort((a, b) => Number(inStock(b)) - Number(inStock(a)));
     const limit = Number(grid.dataset.limit) || 0;
-    if (limit) list = list.filter((p) => p.available).slice(0, limit);
+    if (limit) list = list.filter((p) => inStock(p)).slice(0, limit);
     const hint = $("#gridHint");
     if (hint) {
       hint.textContent = terms.length
@@ -1258,14 +1261,15 @@
 
     grid.innerHTML = list
       .map((p) => {
-        const badge = !p.available ? `<span class="pbadge out">Épuisé</span>` : p.isNew ? `<span class="pbadge">Nouveau</span>` : "";
+        const ok = inStock(p);
+        const badge = !ok ? `<span class="pbadge out">Épuisé</span>` : p.isNew ? `<span class="pbadge">Nouveau</span>` : "";
         const back = p.images[1] ? `<img class="back" src="${esc(p.images[1].src)}" alt="" loading="lazy">` : "";
-        return `<a class="pcard" href="${esc(productPath(p.id))}" data-product="${esc(p.id)}" aria-label="${esc(`${p.name} ${p.color}, ${euros(p.priceCents)}${p.available ? "" : ", épuisé"}`)}">
+        return `<a class="pcard" href="${esc(productPath(p.id))}" data-product="${esc(p.id)}" aria-label="${esc(`${p.name} ${p.color}, ${euros(p.priceCents)}${ok ? "" : ", épuisé"}`)}">
           <div class="pimg">${badge}<img src="${esc(p.images[0].src)}" alt="${esc(p.images[0].alt)}" loading="lazy">${back}</div>
           <span class="pname">${esc(fullName(p))}</span>
           <span class="pmeta">${esc(p.color)} · ${genderLabel(p)}</span>
           ${ratingLine(p.sku)}
-          <span class="price">${p.available ? euros(p.priceCents) : `<s>${euros(p.priceCents)}</s> · Épuisé`}</span>
+          <span class="price">${ok ? euros(p.priceCents) : `<s>${euros(p.priceCents)}</s> · Épuisé`}</span>
         </a>`;
       })
       .join("");
