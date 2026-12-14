@@ -1,0 +1,35 @@
+{
+ "note": "Chaussettes : 1 paire restante par modèle",
+ "inventaire": [
+  {
+   "sku": "fork-chaussettes-frate-vert",
+   "taille": "Unique",
+   "quantite": 1
+  },
+  {
+   "sku": "fork-chaussettes-logo-fork-bleu-roi",
+   "taille": "Unique",
+   "quantite": 1
+  },
+  {
+   "sku": "fork-chaussettes-mon-soleil-bordeaux",
+   "taille": "Unique",
+   "quantite": 1
+  },
+  {
+   "sku": "fork-chaussettes-boulegue-bordeaux",
+   "taille": "Unique",
+   "quantite": 1
+  },
+  {
+   "sku": "fork-chaussettes-83-gris",
+   "taille": "Unique",
+   "quantite": 1
+  },
+  {
+   "sku": "fork-chaussettes-la-mer-et-toi-bleu-ciel",
+   "taille": "Unique",
+   "quantite": 1
+  }
+ ]
+}
