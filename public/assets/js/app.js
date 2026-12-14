@@ -1760,14 +1760,15 @@
     const target = PAGE_PRODUCT ? $("#pageSheet") : $("#productSheet");
     if (!PAGE_PRODUCT) $("#productTitle").textContent = `${p.name} · ${p.color}`;
     const H = PAGE_PRODUCT ? "h1" : "h2";
-    const canBuy = p.available && sheet.size;
+    const avail = inStock(p);
+    const canBuy = avail && sheet.size && !isOut(p.sku, sheet.size);
     target.innerHTML = `
       <div class="gallery" id="gallery">${p.images.map((img, i) => `<img src="${esc(img.src)}" alt="${esc(img.alt)}" ${i ? 'loading="lazy"' : ""} data-index="${i}">`).join("")}</div>
       <div class="sheet-info">
         <div class="thumbs">${p.images.map((img, i) => `<button type="button" data-thumb="${i}" aria-label="Photo ${i + 1}" aria-current="${i === 0}"><img src="${esc(img.src)}" alt="" loading="lazy"></button>`).join("")}</div>
         ${p.aiVisuals ? `<p class="hint ai-note">Visuels générés par IA en attendant notre shooting photo. L'impression est fidèle au ${kindOf(p).toLowerCase()} réel.</p>` : ""}
         <div>
-          ${p.available ? (p.isNew ? '<span class="pill info">Nouveau</span>' : "") : '<span class="pill err">Épuisé</span>'}
+          ${avail ? (p.isNew ? '<span class="pill info">Nouveau</span>' : "") : '<span class="pill err">Épuisé</span>'}
           <${H}>${esc(fullName(p))}</${H}>
           <p class="pmeta">${esc(p.color)} · ${genderLabel(p)}</p>
           ${p.sku && reviewSummary[p.sku]?.count ? `<a href="#reviewsBox" class="rating-link" data-scroll-reviews>${ratingLine(p.sku, true)}</a>` : ""}
@@ -1775,7 +1776,7 @@
         <div class="price-row"><p class="price">${euros(p.priceCents)}</p><button type="button" class="share" data-share="${esc(p.id)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v13M7 8l5-5 5 5"/><path d="M5 12v8h14v-8"/></svg>Partager</button></div>
         <p class="muted">${esc(p.description)}</p>
         ${
-          p.available
+          avail
             ? `${isSocks(p) ? `<p class="pmeta">Taille unique · vendues par paire</p>${typeof stockOf(p.sku, p.sizes[0]) === "number" ? `<p class="low-stock">Plus que ${stockOf(p.sku, p.sizes[0])} paire${stockOf(p.sku, p.sizes[0]) > 1 ? "s" : ""} !</p>` : ""}` : `<div class="field"><span class="up">Taille</span><div class="sizes">${p.sizes
                 .map((s) =>
                   isOut(p.sku, s)
@@ -1793,7 +1794,7 @@
               <button type="button" class="btn full" id="addToCart" ${canBuy ? "" : "disabled"}>${sheet.size ? `Ajouter au panier · ${euros(p.priceCents * sheet.qty)}` : "Choisis ta taille"}</button>`
             : `<p class="notice">Ce modèle est épuisé pour le moment. Suis-nous sur Instagram pour être au courant de son retour.</p>`
         }
-        ${p.available ? productPerks(p) : ""}
+        ${avail ? productPerks(p) : ""}
         <p class="hint">${shop.freeShippingMin > 0 ? `Livraison offerte dès ${shop.freeShippingMin} t-shirts ou à moins de 10 km de Toulon, sinon 7,64 €.` : "Livraison offerte à moins de 10 km de Toulon, 7,64 € au-delà."} Le montant exact est calculé avant le paiement.</p>
         <div class="pinfo">
           ${isExtra(p) ? "" : `<details><summary>Matière</summary><p>100 % coton, 220 g/m².</p></details>`}
@@ -1899,6 +1900,10 @@
   const shopListeners = [];
 
   function addToCart(sku, size, qty, gift) {
+    if (sku !== GIFT_SKU && isOut(sku, size)) {
+      toast("Ce modèle est épuisé pour le moment.", true);
+      return false;
+    }
     if (cart.some(isStudioLine)) {
       toast("Ton panier contient une création FORK Studio (précommande de Noël) : elle se commande à part. Termine-la ou retire-la d'abord.", true);
       return false;
