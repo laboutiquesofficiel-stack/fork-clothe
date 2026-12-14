@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-14T18:30:25.532Z",
+  "maj": "2026-12-14T18:31:31.366Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -85,13 +85,13 @@
     "fork-chaussettes-mon-soleil-bordeaux": {
       "nom": "Mon Soleil",
       "tailles": {
-        "Unique": null
+        "Unique": 1
       }
     },
     "fork-chaussettes-boulegue-bordeaux": {
       "nom": "Boulègue",
       "tailles": {
-        "Unique": null
+        "Unique": 1
       }
     },
     "fork-chaussettes-83-beige": {
@@ -103,7 +103,7 @@
     "fork-chaussettes-logo-fork-bleu-roi": {
       "nom": "Logo FORK",
       "tailles": {
-        "Unique": null
+        "Unique": 1
       }
     },
     "fork-chaussettes-peuchere-bleu-roi": {
@@ -115,7 +115,7 @@
     "fork-chaussettes-la-mer-et-toi-bleu-ciel": {
       "nom": "La mer et toi",
       "tailles": {
-        "Unique": null
+        "Unique": 1
       }
     },
     "fork-chaussettes-toulon-bleu-ciel": {
@@ -145,7 +145,7 @@
     "fork-chaussettes-frate-vert": {
       "nom": "Fraté",
       "tailles": {
-        "Unique": null
+        "Unique": 1
       }
     },
     "fork-chaussettes-ici-cest-le-sud-vert": {
@@ -181,7 +181,7 @@
     "fork-chaussettes-83-gris": {
       "nom": "83 ♥",
       "tailles": {
-        "Unique": null
+        "Unique": 1
       }
     },
     "fork-chaussettes-on-craint-degun-gris": {
@@ -222,6 +222,66 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-chaussettes-la-mer-et-toi-bleu-ciel",
+      "size": "Unique",
+      "delta": 1,
+      "quantityAfter": 1,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : 1 paire restante par modèle",
+      "createdAt": "2026-12-14T18:31:31.152Z"
+    },
+    {
+      "sku": "fork-chaussettes-83-gris",
+      "size": "Unique",
+      "delta": 1,
+      "quantityAfter": 1,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : 1 paire restante par modèle",
+      "createdAt": "2026-12-14T18:31:31.140Z"
+    },
+    {
+      "sku": "fork-chaussettes-boulegue-bordeaux",
+      "size": "Unique",
+      "delta": 1,
+      "quantityAfter": 1,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : 1 paire restante par modèle",
+      "createdAt": "2026-12-14T18:31:31.130Z"
+    },
+    {
+      "sku": "fork-chaussettes-mon-soleil-bordeaux",
+      "size": "Unique",
+      "delta": 1,
+      "quantityAfter": 1,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : 1 paire restante par modèle",
+      "createdAt": "2026-12-14T18:31:31.119Z"
+    },
+    {
+      "sku": "fork-chaussettes-logo-fork-bleu-roi",
+      "size": "Unique",
+      "delta": 1,
+      "quantityAfter": 1,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : 1 paire restante par modèle",
+      "createdAt": "2026-12-14T18:31:31.107Z"
+    },
+    {
+      "sku": "fork-chaussettes-frate-vert",
+      "size": "Unique",
+      "delta": 1,
+      "quantityAfter": 1,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : 1 paire restante par modèle",
+      "createdAt": "2026-12-14T18:31:31.095Z"
+    },
     {
       "sku": "fork-chaussettes-toulon-mon-amour-beige",
       "size": "Unique",
@@ -461,66 +521,6 @@
       "reference": null,
       "note": "Réception Matpro FACT-00667 (suite) : Les Boutades et Les Minots, 5 par taille S à 3XL",
       "createdAt": "2026-12-14T16:48:04.674Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "XXL",
-      "delta": 5,
-      "quantityAfter": 5,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 (suite) : Les Boutades et Les Minots, 5 par taille S à 3XL",
-      "createdAt": "2026-12-14T16:48:04.472Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "XL",
-      "delta": 5,
-      "quantityAfter": 7,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 (suite) : Les Boutades et Les Minots, 5 par taille S à 3XL",
-      "createdAt": "2026-12-14T16:48:04.332Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "L",
-      "delta": 5,
-      "quantityAfter": 5,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 (suite) : Les Boutades et Les Minots, 5 par taille S à 3XL",
-      "createdAt": "2026-12-14T16:48:04.194Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "M",
-      "delta": 5,
-      "quantityAfter": 5,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 (suite) : Les Boutades et Les Minots, 5 par taille S à 3XL",
-      "createdAt": "2026-12-14T16:48:04.055Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "S",
-      "delta": 5,
-      "quantityAfter": 6,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 (suite) : Les Boutades et Les Minots, 5 par taille S à 3XL",
-      "createdAt": "2026-12-14T16:48:03.916Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "3XL",
-      "delta": 5,
-      "quantityAfter": 7,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 (suite) : Les Boutades et Les Minots, 5 par taille S à 3XL",
-      "createdAt": "2026-12-14T16:48:03.790Z"
     }
   ]
 }
