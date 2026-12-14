@@ -122,14 +122,20 @@ async function sumupGet(path: string, apiKey: string): Promise<any> {
 
 export type SyncReport = { checked: number; sold: number; refunded: number; unknown: string[]; error?: string };
 
-export async function syncPosSales(): Promise<SyncReport> {
+/**
+ * windowMinutes : jusqu'où on regarde en arrière chez SumUp.
+ * La base n'est interrogée QUE s'il y a des ventes dans la fenêtre : la tâche
+ * des 10 minutes regarde 25 minutes en arrière et ne réveille pas la base
+ * quand rien n'a été vendu. Un rattrapage quotidien regarde 3 jours.
+ */
+export async function syncPosSales(windowMinutes = 3 * 24 * 60): Promise<SyncReport> {
   const report: SyncReport = { checked: 0, sold: 0, refunded: 0, unknown: [] };
   const apiKey = process.env.SUMUP_API_KEY?.trim();
   const merchant = process.env.SUMUP_MERCHANT_CODE?.trim();
   if (!apiKey || !merchant) return { ...report, error: "clé ou code marchand SumUp absent" };
 
-  // Fenêtre : 3 derniers jours (sans remonter avant la mise en route).
-  const since = new Date(Math.max(Date.now() - 3 * 24 * 3600 * 1000, Date.parse(POS_START))).toISOString();
+  // Fenêtre demandée, sans remonter avant la mise en route.
+  const since = new Date(Math.max(Date.now() - windowMinutes * 60 * 1000, Date.parse(POS_START))).toISOString();
   const base = `/v2.1/merchants/${encodeURIComponent(merchant)}`;
   const items: HistoryItem[] = [];
   let query = `?oldest_time=${encodeURIComponent(since)}&limit=100&order=ascending&statuses[]=SUCCESSFUL&statuses[]=REFUNDED&types[]=PAYMENT`;
