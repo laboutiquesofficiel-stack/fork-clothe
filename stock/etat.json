@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-14T16:48:04.872Z",
+  "maj": "2026-12-14T16:52:43.351Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -29,7 +29,10 @@
         "XS": 4,
         "S": 5,
         "M": 5,
-        "L": 7
+        "L": 7,
+        "XL": null,
+        "XXL": null,
+        "3XL": null
       }
     },
     "fork-les-boutades": {
@@ -219,6 +222,36 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-lou-faron",
+      "size": "3XL",
+      "delta": 5,
+      "quantityAfter": null,
+      "reason": "adjust",
+      "reference": null,
+      "note": "Réception Matpro FACT-00667 : Lou Faron XL à 3XL",
+      "createdAt": "2026-12-14T16:52:43.185Z"
+    },
+    {
+      "sku": "fork-lou-faron",
+      "size": "XXL",
+      "delta": 5,
+      "quantityAfter": null,
+      "reason": "adjust",
+      "reference": null,
+      "note": "Réception Matpro FACT-00667 : Lou Faron XL à 3XL",
+      "createdAt": "2026-12-14T16:52:42.908Z"
+    },
+    {
+      "sku": "fork-lou-faron",
+      "size": "XL",
+      "delta": 5,
+      "quantityAfter": null,
+      "reason": "adjust",
+      "reference": null,
+      "note": "Réception Matpro FACT-00667 : Lou Faron XL à 3XL",
+      "createdAt": "2026-12-14T16:52:42.691Z"
+    },
     {
       "sku": "fork-les-minots",
       "size": "3XL",
@@ -488,36 +521,6 @@
       "reference": null,
       "note": null,
       "createdAt": "2026-12-06T09:57:08.856Z"
-    },
-    {
-      "sku": "fork-lou-faron",
-      "size": "L",
-      "delta": -1,
-      "quantityAfter": 2,
-      "reason": "count",
-      "reference": null,
-      "note": null,
-      "createdAt": "2026-12-06T09:57:08.798Z"
-    },
-    {
-      "sku": "fork-lou-faron",
-      "size": "S",
-      "delta": -1,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": null,
-      "createdAt": "2026-12-06T09:57:08.755Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "XXL",
-      "delta": -2,
-      "quantityAfter": 2,
-      "reason": "count",
-      "reference": null,
-      "note": null,
-      "createdAt": "2026-12-06T09:57:08.692Z"
     }
   ]
 }
