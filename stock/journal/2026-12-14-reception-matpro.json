@@ -1,0 +1,125 @@
+{
+ "note": "Réception Matpro FACT-00667 : 4 modèles × 30 (5 par taille S à 3XL)",
+ "entrees": [
+  {
+   "sku": "fork-authentique",
+   "taille": "S",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-authentique",
+   "taille": "M",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-authentique",
+   "taille": "L",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-authentique",
+   "taille": "XL",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-authentique",
+   "taille": "XXL",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-authentique",
+   "taille": "3XL",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-lou-faron",
+   "taille": "S",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-lou-faron",
+   "taille": "M",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-lou-faron",
+   "taille": "L",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-lou-faron",
+   "taille": "XL",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-lou-faron",
+   "taille": "XXL",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-lou-faron",
+   "taille": "3XL",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-les-boutades",
+   "taille": "S",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-les-boutades",
+   "taille": "M",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-les-boutades",
+   "taille": "L",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-les-boutades",
+   "taille": "XL",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-les-boutades",
+   "taille": "XXL",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-les-boutades",
+   "taille": "3XL",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-les-minots",
+   "taille": "S",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-les-minots",
+   "taille": "M",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-les-minots",
+   "taille": "L",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-les-minots",
+   "taille": "XL",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-les-minots",
+   "taille": "XXL",
+   "quantite": 5
+  },
+  {
+   "sku": "fork-les-minots",
+   "taille": "3XL",
+   "quantite": 5
+  }
+ ]
+}
