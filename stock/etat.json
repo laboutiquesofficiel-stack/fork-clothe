@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-14T16:53:16.247Z",
+  "maj": "2026-12-14T18:30:25.532Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -97,7 +97,7 @@
     "fork-chaussettes-83-beige": {
       "nom": "83 ♥",
       "tailles": {
-        "Unique": null
+        "Unique": 0
       }
     },
     "fork-chaussettes-logo-fork-bleu-roi": {
@@ -109,7 +109,7 @@
     "fork-chaussettes-peuchere-bleu-roi": {
       "nom": "Peuchère",
       "tailles": {
-        "Unique": null
+        "Unique": 0
       }
     },
     "fork-chaussettes-la-mer-et-toi-bleu-ciel": {
@@ -121,25 +121,25 @@
     "fork-chaussettes-toulon-bleu-ciel": {
       "nom": "Toulon ♥",
       "tailles": {
-        "Unique": null
+        "Unique": 0
       }
     },
     "fork-chaussettes-tarpin-belle-argent": {
       "nom": "Tarpin belle",
       "tailles": {
-        "Unique": null
+        "Unique": 0
       }
     },
     "fork-chaussettes-pitchoune-rose-pale": {
       "nom": "Pitchoune",
       "tailles": {
-        "Unique": null
+        "Unique": 0
       }
     },
     "fork-chaussettes-fada-rose-pale": {
       "nom": "Fada",
       "tailles": {
-        "Unique": null
+        "Unique": 0
       }
     },
     "fork-chaussettes-frate-vert": {
@@ -151,31 +151,31 @@
     "fork-chaussettes-ici-cest-le-sud-vert": {
       "nom": "Ici c'est le sud",
       "tailles": {
-        "Unique": null
+        "Unique": 0
       }
     },
     "fork-chaussettes-pitchoune-lilas": {
       "nom": "Pitchoune",
       "tailles": {
-        "Unique": null
+        "Unique": 0
       }
     },
     "fork-chaussettes-mon-soleil-lilas": {
       "nom": "Mon Soleil",
       "tailles": {
-        "Unique": null
+        "Unique": 0
       }
     },
     "fork-chaussettes-peuchere-noir": {
       "nom": "Peuchère",
       "tailles": {
-        "Unique": null
+        "Unique": 0
       }
     },
     "fork-chaussettes-degun-noir": {
       "nom": "Dégun",
       "tailles": {
-        "Unique": null
+        "Unique": 0
       }
     },
     "fork-chaussettes-83-gris": {
@@ -187,41 +187,211 @@
     "fork-chaussettes-on-craint-degun-gris": {
       "nom": "On craint dégun",
       "tailles": {
-        "Unique": null
+        "Unique": 0
       }
     },
     "fork-chaussettes-toulon-fuchsia": {
       "nom": "Toulon ♥",
       "tailles": {
-        "Unique": null
+        "Unique": 0
       }
     },
     "fork-chaussettes-fada-fuchsia": {
       "nom": "Fada",
       "tailles": {
-        "Unique": null
+        "Unique": 0
       }
     },
     "fork-chaussettes-toulon-mon-amour-camel": {
       "nom": "Toulon mon amour",
       "tailles": {
-        "Unique": null
+        "Unique": 0
       }
     },
     "fork-chaussettes-frate-camel": {
       "nom": "Fraté",
       "tailles": {
-        "Unique": null
+        "Unique": 0
       }
     },
     "fork-chaussettes-toulon-mon-amour-beige": {
       "nom": "Toulon mon amour",
       "tailles": {
-        "Unique": null
+        "Unique": 0
       }
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-chaussettes-toulon-mon-amour-beige",
+      "size": "Unique",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
+      "createdAt": "2026-12-14T18:30:25.315Z"
+    },
+    {
+      "sku": "fork-chaussettes-frate-camel",
+      "size": "Unique",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
+      "createdAt": "2026-12-14T18:30:25.302Z"
+    },
+    {
+      "sku": "fork-chaussettes-toulon-mon-amour-camel",
+      "size": "Unique",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
+      "createdAt": "2026-12-14T18:30:25.288Z"
+    },
+    {
+      "sku": "fork-chaussettes-fada-fuchsia",
+      "size": "Unique",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
+      "createdAt": "2026-12-14T18:30:25.279Z"
+    },
+    {
+      "sku": "fork-chaussettes-toulon-fuchsia",
+      "size": "Unique",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
+      "createdAt": "2026-12-14T18:30:25.263Z"
+    },
+    {
+      "sku": "fork-chaussettes-on-craint-degun-gris",
+      "size": "Unique",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
+      "createdAt": "2026-12-14T18:30:25.246Z"
+    },
+    {
+      "sku": "fork-chaussettes-degun-noir",
+      "size": "Unique",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
+      "createdAt": "2026-12-14T18:30:25.236Z"
+    },
+    {
+      "sku": "fork-chaussettes-peuchere-noir",
+      "size": "Unique",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
+      "createdAt": "2026-12-14T18:30:25.216Z"
+    },
+    {
+      "sku": "fork-chaussettes-mon-soleil-lilas",
+      "size": "Unique",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
+      "createdAt": "2026-12-14T18:30:25.180Z"
+    },
+    {
+      "sku": "fork-chaussettes-pitchoune-lilas",
+      "size": "Unique",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
+      "createdAt": "2026-12-14T18:30:25.156Z"
+    },
+    {
+      "sku": "fork-chaussettes-ici-cest-le-sud-vert",
+      "size": "Unique",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
+      "createdAt": "2026-12-14T18:30:25.120Z"
+    },
+    {
+      "sku": "fork-chaussettes-fada-rose-pale",
+      "size": "Unique",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
+      "createdAt": "2026-12-14T18:30:25.096Z"
+    },
+    {
+      "sku": "fork-chaussettes-pitchoune-rose-pale",
+      "size": "Unique",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
+      "createdAt": "2026-12-14T18:30:25.056Z"
+    },
+    {
+      "sku": "fork-chaussettes-tarpin-belle-argent",
+      "size": "Unique",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
+      "createdAt": "2026-12-14T18:30:25.021Z"
+    },
+    {
+      "sku": "fork-chaussettes-toulon-bleu-ciel",
+      "size": "Unique",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
+      "createdAt": "2026-12-14T18:30:24.997Z"
+    },
+    {
+      "sku": "fork-chaussettes-peuchere-bleu-roi",
+      "size": "Unique",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
+      "createdAt": "2026-12-14T18:30:24.957Z"
+    },
+    {
+      "sku": "fork-chaussettes-83-beige",
+      "size": "Unique",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
+      "createdAt": "2026-12-14T18:30:24.928Z"
+    },
     {
       "sku": "fork-lou-faron",
       "size": "3XL",
@@ -351,176 +521,6 @@
       "reference": null,
       "note": "Réception Matpro FACT-00667 (suite) : Les Boutades et Les Minots, 5 par taille S à 3XL",
       "createdAt": "2026-12-14T16:48:03.790Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "XXL",
-      "delta": 5,
-      "quantityAfter": 7,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 (suite) : Les Boutades et Les Minots, 5 par taille S à 3XL",
-      "createdAt": "2026-12-14T16:48:03.661Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "XL",
-      "delta": 5,
-      "quantityAfter": 5,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 (suite) : Les Boutades et Les Minots, 5 par taille S à 3XL",
-      "createdAt": "2026-12-14T16:48:03.526Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "L",
-      "delta": 5,
-      "quantityAfter": 5,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 (suite) : Les Boutades et Les Minots, 5 par taille S à 3XL",
-      "createdAt": "2026-12-14T16:48:03.398Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "M",
-      "delta": 5,
-      "quantityAfter": 5,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 (suite) : Les Boutades et Les Minots, 5 par taille S à 3XL",
-      "createdAt": "2026-12-14T16:48:03.275Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "S",
-      "delta": 5,
-      "quantityAfter": 6,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 (suite) : Les Boutades et Les Minots, 5 par taille S à 3XL",
-      "createdAt": "2026-12-14T16:48:03.064Z"
-    },
-    {
-      "sku": "fork-lou-faron",
-      "size": "L",
-      "delta": 5,
-      "quantityAfter": 7,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 : 4 modèles × 30 (5 par taille S à 3XL)",
-      "createdAt": "2026-12-14T16:47:26.908Z"
-    },
-    {
-      "sku": "fork-lou-faron",
-      "size": "M",
-      "delta": 5,
-      "quantityAfter": 5,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 : 4 modèles × 30 (5 par taille S à 3XL)",
-      "createdAt": "2026-12-14T16:47:26.841Z"
-    },
-    {
-      "sku": "fork-lou-faron",
-      "size": "S",
-      "delta": 5,
-      "quantityAfter": 5,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 : 4 modèles × 30 (5 par taille S à 3XL)",
-      "createdAt": "2026-12-14T16:47:26.772Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "3XL",
-      "delta": 5,
-      "quantityAfter": 7,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 : 4 modèles × 30 (5 par taille S à 3XL)",
-      "createdAt": "2026-12-14T16:47:26.698Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "XXL",
-      "delta": 5,
-      "quantityAfter": 7,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 : 4 modèles × 30 (5 par taille S à 3XL)",
-      "createdAt": "2026-12-14T16:47:26.616Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "XL",
-      "delta": 5,
-      "quantityAfter": 5,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 : 4 modèles × 30 (5 par taille S à 3XL)",
-      "createdAt": "2026-12-14T16:47:26.547Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "L",
-      "delta": 5,
-      "quantityAfter": 5,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 : 4 modèles × 30 (5 par taille S à 3XL)",
-      "createdAt": "2026-12-14T16:47:26.473Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "M",
-      "delta": 5,
-      "quantityAfter": 7,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 : 4 modèles × 30 (5 par taille S à 3XL)",
-      "createdAt": "2026-12-14T16:47:26.251Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "S",
-      "delta": 5,
-      "quantityAfter": 5,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 : 4 modèles × 30 (5 par taille S à 3XL)",
-      "createdAt": "2026-12-14T16:47:26.054Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "3XL",
-      "delta": -2,
-      "quantityAfter": 2,
-      "reason": "market",
-      "reference": "marché 07/12/2026",
-      "note": "Jour 10 – chalet (ventes dont le stock est connu)",
-      "createdAt": "2026-12-07T09:37:00.028Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "L",
-      "delta": -1,
-      "quantityAfter": 0,
-      "reason": "market",
-      "reference": "marché 07/12/2026",
-      "note": "Jour 10 – chalet (ventes dont le stock est connu)",
-      "createdAt": "2026-12-07T09:36:59.942Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "XL",
-      "delta": -1,
-      "quantityAfter": 2,
-      "reason": "market",
-      "reference": "marché 07/12/2026",
-      "note": "Jour 10 – chalet (ventes dont le stock est connu)",
-      "createdAt": "2026-12-07T09:36:59.843Z"
     }
   ]
 }
