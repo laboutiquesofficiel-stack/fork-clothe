@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-14T16:52:43.351Z",
+  "maj": "2026-12-14T16:53:16.247Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -30,9 +30,9 @@
         "S": 5,
         "M": 5,
         "L": 7,
-        "XL": null,
-        "XXL": null,
-        "3XL": null
+        "XL": 5,
+        "XXL": 5,
+        "3XL": 5
       }
     },
     "fork-les-boutades": {
@@ -222,6 +222,36 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-lou-faron",
+      "size": "3XL",
+      "delta": 5,
+      "quantityAfter": 5,
+      "reason": "count",
+      "reference": null,
+      "note": "Réception Matpro FACT-00667 : Lou Faron XL à 3XL (création des tailles)",
+      "createdAt": "2026-12-14T16:53:16.012Z"
+    },
+    {
+      "sku": "fork-lou-faron",
+      "size": "XXL",
+      "delta": 5,
+      "quantityAfter": 5,
+      "reason": "count",
+      "reference": null,
+      "note": "Réception Matpro FACT-00667 : Lou Faron XL à 3XL (création des tailles)",
+      "createdAt": "2026-12-14T16:53:15.956Z"
+    },
+    {
+      "sku": "fork-lou-faron",
+      "size": "XL",
+      "delta": 5,
+      "quantityAfter": 5,
+      "reason": "count",
+      "reference": null,
+      "note": "Réception Matpro FACT-00667 : Lou Faron XL à 3XL (création des tailles)",
+      "createdAt": "2026-12-14T16:53:15.903Z"
+    },
     {
       "sku": "fork-lou-faron",
       "size": "3XL",
@@ -491,36 +521,6 @@
       "reference": "marché 07/12/2026",
       "note": "Jour 10 – chalet (ventes dont le stock est connu)",
       "createdAt": "2026-12-07T09:36:59.843Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "XXL",
-      "delta": -2,
-      "quantityAfter": 2,
-      "reason": "count",
-      "reference": null,
-      "note": null,
-      "createdAt": "2026-12-06T09:57:08.929Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "XL",
-      "delta": -3,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": null,
-      "createdAt": "2026-12-06T09:57:08.895Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "L",
-      "delta": -3,
-      "quantityAfter": 1,
-      "reason": "count",
-      "reference": null,
-      "note": null,
-      "createdAt": "2026-12-06T09:57:08.856Z"
     }
   ]
 }
