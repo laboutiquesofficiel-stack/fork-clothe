@@ -41,7 +41,7 @@ const catalogue: Record<string, Product> = {
   "fork-lou-faron": {
     name: "Lou Faron",
     color: "Léopard",
-    sizes: ["XS", "S", "M", "L"],
+    sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"],
     priceCents: 3000,
   },
   "fork-les-boutades": {

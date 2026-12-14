@@ -51,7 +51,10 @@ export const CATALOGUE: CatalogueItem[] = [
       "XS",
       "S",
       "M",
-      "L"
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
     ],
     "available": true,
     "image": "https://fork-clothe.com/assets/products/lou-faron/lou-faron-face-maison-bleue.jpg",
