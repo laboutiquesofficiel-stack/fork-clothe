@@ -31,3 +31,9 @@
   to = "/"
   status = 301
   force = true
+
+# Vignettes des articles pour le catalogue de la caisse SumUp (lues depuis me.sumup.com).
+[[headers]]
+  for = "/assets/sumup/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "https://me.sumup.com"
