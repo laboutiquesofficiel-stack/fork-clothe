@@ -5,6 +5,7 @@ import { db } from "../../db/index.js";
 import { stockMovements } from "../../db/schema.js";
 import { CATALOGUE } from "../../lib/catalogue.generated.js";
 import { loadStock, moveStock, setStock } from "../../lib/stock.js";
+import { syncPosSales } from "../../lib/sumup-pos.js";
 
 /**
  * Stock dans l'admin (même code d'accès que les commandes).
@@ -14,6 +15,7 @@ import { loadStock, moveStock, setStock } from "../../lib/stock.js";
  *   { action: "count",  counts: [{ sku, size, quantity }] }    inventaire (quantités exactes)
  *   { action: "market", sales: [{ sku, size, quantity }], note? }  vente sur place (retire)
  *   { action: "adjust", sku, size, delta, note? }                correction (+/-)
+ *   { action: "sumup_sync" }                                     relit tout de suite les ventes du TPE SumUp
  */
 
 function isAuthorized(request: Request): boolean {
@@ -107,6 +109,9 @@ export default async (request: Request) => {
         return Response.json({ error: "Correction invalide." }, { status: 400 });
       }
       await moveStock(String(body?.sku), String(body?.size), delta, "adjust", null, note);
+    } else if (action === "sumup_sync") {
+      const report = await syncPosSales();
+      return Response.json({ ...(await snapshot()), sumup: report }, { headers: noStore });
     } else {
       return Response.json({ error: "Action inconnue." }, { status: 400 });
     }
