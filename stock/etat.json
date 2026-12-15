@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-15T16:08:31.162Z",
+  "maj": "2026-12-15T16:34:15.874Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -19,7 +19,7 @@
         "M": 6,
         "L": 4,
         "XL": 4,
-        "XXL": 6,
+        "XXL": 5,
         "3XL": 7
       }
     },
@@ -222,6 +222,26 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-authentique",
+      "size": "XXL",
+      "delta": -1,
+      "quantityAfter": 5,
+      "reason": "market",
+      "reference": "marché 15/12/2026",
+      "note": "Vente chalet 15/12 ~17h30 : Authentique 2XL",
+      "createdAt": "2026-12-15T16:34:15.564Z"
+    },
+    {
+      "sku": "_sumup_non_reconnu",
+      "size": "",
+      "delta": -1,
+      "quantityAfter": null,
+      "reason": "market",
+      "reference": "sumup:3717c554-9f3d-4b56-ac4f-1decd7756380",
+      "note": "Article SumUp non reconnu : T-shirt L'Authentique",
+      "createdAt": "2026-12-15T16:30:32.002Z"
+    },
     {
       "sku": "fork-lou-faron",
       "size": "L",
@@ -501,26 +521,6 @@
       "reference": null,
       "note": "Inventaire sweats 15/12 (compté au chalet)",
       "createdAt": "2026-12-15T09:32:32.002Z"
-    },
-    {
-      "sku": "fork-chaussettes-la-mer-et-toi-bleu-ciel",
-      "size": "Unique",
-      "delta": 1,
-      "quantityAfter": 1,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : 1 paire restante par modèle",
-      "createdAt": "2026-12-14T18:31:31.152Z"
-    },
-    {
-      "sku": "fork-chaussettes-83-gris",
-      "size": "Unique",
-      "delta": 1,
-      "quantityAfter": 1,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : 1 paire restante par modèle",
-      "createdAt": "2026-12-14T18:31:31.140Z"
     }
   ]
 }
