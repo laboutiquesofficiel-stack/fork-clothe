@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-15T14:55:27.392Z",
+  "maj": "2026-12-15T16:08:31.162Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -29,8 +29,8 @@
         "XS": 4,
         "S": 5,
         "M": 5,
-        "L": 7,
-        "XL": 5,
+        "L": 8,
+        "XL": 4,
         "XXL": 5,
         "3XL": 5
       }
@@ -222,6 +222,56 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-lou-faron",
+      "size": "L",
+      "delta": 1,
+      "quantityAfter": 8,
+      "reason": "adjust",
+      "reference": null,
+      "note": "Échange chalet 15/12 : Lou Faron L rendu (remis en stock), XL pris",
+      "createdAt": "2026-12-15T16:08:30.829Z"
+    },
+    {
+      "sku": "fork-lou-faron",
+      "size": "XL",
+      "delta": -1,
+      "quantityAfter": 4,
+      "reason": "market",
+      "reference": "marché 15/12/2026",
+      "note": "Échange chalet 15/12 : Lou Faron L rendu (remis en stock), XL pris",
+      "createdAt": "2026-12-15T16:08:30.616Z"
+    },
+    {
+      "sku": "_sumup_non_reconnu",
+      "size": "",
+      "delta": -1,
+      "quantityAfter": null,
+      "reason": "market",
+      "reference": "sumup:453c4560-8210-44cc-9420-90fd335e87c3",
+      "note": "Article SumUp non reconnu : T-shirt Les Boutades",
+      "createdAt": "2026-12-15T16:00:35.582Z"
+    },
+    {
+      "sku": "_sumup_non_reconnu",
+      "size": "",
+      "delta": -1,
+      "quantityAfter": null,
+      "reason": "market",
+      "reference": "sumup:453c4560-8210-44cc-9420-90fd335e87c3",
+      "note": "Article SumUp non reconnu : T-shirt Les Minots",
+      "createdAt": "2026-12-15T16:00:35.576Z"
+    },
+    {
+      "sku": "_sumup_non_reconnu",
+      "size": "",
+      "delta": -1,
+      "quantityAfter": null,
+      "reason": "market",
+      "reference": "sumup:453c4560-8210-44cc-9420-90fd335e87c3",
+      "note": "Article SumUp non reconnu : Chaussettes pailletées",
+      "createdAt": "2026-12-15T16:00:35.558Z"
+    },
     {
       "sku": "fork-authentique",
       "size": "M",
@@ -471,56 +521,6 @@
       "reference": null,
       "note": "Chaussettes : 1 paire restante par modèle",
       "createdAt": "2026-12-14T18:31:31.140Z"
-    },
-    {
-      "sku": "fork-chaussettes-boulegue-bordeaux",
-      "size": "Unique",
-      "delta": 1,
-      "quantityAfter": 1,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : 1 paire restante par modèle",
-      "createdAt": "2026-12-14T18:31:31.130Z"
-    },
-    {
-      "sku": "fork-chaussettes-mon-soleil-bordeaux",
-      "size": "Unique",
-      "delta": 1,
-      "quantityAfter": 1,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : 1 paire restante par modèle",
-      "createdAt": "2026-12-14T18:31:31.119Z"
-    },
-    {
-      "sku": "fork-chaussettes-logo-fork-bleu-roi",
-      "size": "Unique",
-      "delta": 1,
-      "quantityAfter": 1,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : 1 paire restante par modèle",
-      "createdAt": "2026-12-14T18:31:31.107Z"
-    },
-    {
-      "sku": "fork-chaussettes-frate-vert",
-      "size": "Unique",
-      "delta": 1,
-      "quantityAfter": 1,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : 1 paire restante par modèle",
-      "createdAt": "2026-12-14T18:31:31.095Z"
-    },
-    {
-      "sku": "fork-chaussettes-toulon-mon-amour-beige",
-      "size": "Unique",
-      "delta": 0,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
-      "createdAt": "2026-12-14T18:30:25.315Z"
     }
   ]
 }
