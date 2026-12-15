@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-15T09:45:40.595Z",
+  "maj": "2026-12-15T11:55:42.552Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -222,6 +222,26 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "_sumup_non_reconnu",
+      "size": "",
+      "delta": -1,
+      "quantityAfter": null,
+      "reason": "market",
+      "reference": "sumup:df525196-c49f-4e01-82f3-ef2cdcd04147",
+      "note": "Article SumUp non reconnu : T-shirt Les Minots",
+      "createdAt": "2026-12-15T11:55:42.284Z"
+    },
+    {
+      "sku": "_sumup_non_reconnu",
+      "size": "",
+      "delta": -1,
+      "quantityAfter": null,
+      "reason": "market",
+      "reference": "sumup:df525196-c49f-4e01-82f3-ef2cdcd04147",
+      "note": "Article SumUp non reconnu : T-shirt L'Authentique",
+      "createdAt": "2026-12-15T11:55:42.252Z"
+    },
     {
       "sku": "fork-sweat-kiss-me",
       "size": "M",
@@ -501,26 +521,6 @@
       "reference": null,
       "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
       "createdAt": "2026-12-14T18:30:25.120Z"
-    },
-    {
-      "sku": "fork-chaussettes-fada-rose-pale",
-      "size": "Unique",
-      "delta": 0,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
-      "createdAt": "2026-12-14T18:30:25.096Z"
-    },
-    {
-      "sku": "fork-chaussettes-pitchoune-rose-pale",
-      "size": "Unique",
-      "delta": 0,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
-      "createdAt": "2026-12-14T18:30:25.056Z"
     }
   ]
 }
