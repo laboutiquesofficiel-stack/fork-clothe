@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-15T09:32:32.383Z",
+  "maj": "2026-12-15T09:45:40.595Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -49,8 +49,8 @@
     "fork-sweat-kiss-me": {
       "nom": "Kiss me by the sea",
       "tailles": {
-        "S": null,
-        "M": null,
+        "S": 0,
+        "M": 0,
         "L": 0,
         "XL": 0
       }
@@ -222,6 +222,26 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-sweat-kiss-me",
+      "size": "M",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "KISS ME : plus de stock au chalet (15/12)",
+      "createdAt": "2026-12-15T09:45:40.146Z"
+    },
+    {
+      "sku": "fork-sweat-kiss-me",
+      "size": "S",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "KISS ME : plus de stock au chalet (15/12)",
+      "createdAt": "2026-12-15T09:45:40.118Z"
+    },
     {
       "sku": "fork-sweat-so-spicy",
       "size": "XL",
@@ -501,26 +521,6 @@
       "reference": null,
       "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
       "createdAt": "2026-12-14T18:30:25.056Z"
-    },
-    {
-      "sku": "fork-chaussettes-tarpin-belle-argent",
-      "size": "Unique",
-      "delta": 0,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
-      "createdAt": "2026-12-14T18:30:25.021Z"
-    },
-    {
-      "sku": "fork-chaussettes-toulon-bleu-ciel",
-      "size": "Unique",
-      "delta": 0,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
-      "createdAt": "2026-12-14T18:30:24.997Z"
     }
   ]
 }
