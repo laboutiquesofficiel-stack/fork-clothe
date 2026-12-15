@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-15T12:07:01.164Z",
+  "maj": "2026-12-15T12:58:54.599Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -41,7 +41,7 @@
         "S": 6,
         "M": 5,
         "L": 5,
-        "XL": 5,
+        "XL": 4,
         "XXL": 7,
         "3XL": 7
       }
@@ -222,6 +222,16 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-les-boutades",
+      "size": "XL",
+      "delta": -1,
+      "quantityAfter": 4,
+      "reason": "market",
+      "reference": "marché 15/12/2026",
+      "note": "Vente chalet 15/12 après-midi : Boutades XL (espèces)",
+      "createdAt": "2026-12-15T12:58:54.447Z"
+    },
     {
       "sku": "fork-les-minots",
       "size": "L",
@@ -511,16 +521,6 @@
       "reference": null,
       "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
       "createdAt": "2026-12-14T18:30:25.236Z"
-    },
-    {
-      "sku": "fork-chaussettes-peuchere-noir",
-      "size": "Unique",
-      "delta": 0,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
-      "createdAt": "2026-12-14T18:30:25.216Z"
     }
   ]
 }
