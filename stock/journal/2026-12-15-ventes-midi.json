@@ -1,0 +1,6 @@
+{ "note": "Ventes chalet 15/12 midi (TPE 12h54 : Authentique XL + Minots XL ; espèces : Minots L)",
+  "ventes": [
+    { "sku": "fork-authentique", "taille": "XL", "quantite": 1 },
+    { "sku": "fork-les-minots", "taille": "XL", "quantite": 1 },
+    { "sku": "fork-les-minots", "taille": "L", "quantite": 1 }
+  ] }
