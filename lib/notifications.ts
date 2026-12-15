@@ -5,6 +5,7 @@ import { moments, newsletterSubscribers, orders, productReviews, promoCodes, typ
 import { loadSettings } from "./settings.js";
 import { loadStudioSettings } from "./studio.js";
 import { escapeHtml, formatEuros, sendEmail } from "./email.js";
+import { CATALOGUE } from "./catalogue.generated.js";
 
 /**
  * E-mails automatiques liés au cycle de vie d'une commande.
@@ -65,8 +66,23 @@ async function loadOrder(orderId: number): Promise<OrderForEmail | null> {
   return order ?? null;
 }
 
-/** Logo hébergé sur le site (les e-mails ne peuvent pas embarquer les fichiers du projet). */
+/** Logos hébergés sur le site (les e-mails ne peuvent pas embarquer les fichiers du projet). */
 const LOGO_URL = "https://fork-clothe.com/logo.png";
+const LOGO_WHITE_URL = "https://fork-clothe.com/logo-blanc.png";
+const SITE_URL = "https://fork-clothe.com";
+const INSTAGRAM_URL = "https://www.instagram.com/fork__off/";
+const RED = "#c8102e";
+
+/**
+ * Où nous trouver en ce moment (bloc noir « Itinéraire » des e-mails clients).
+ * À changer quand le lieu change ; le bloc disparaît tout seul après `until`.
+ */
+const CURRENT_SPOT: { title: string; lines: string[]; mapsUrl: string; until: string } | null = {
+  title: "Retrouve-nous au marché de Noël",
+  lines: ["Chalet FORK n°48", "Marché de Noël de Toulon"],
+  mapsUrl: "https://www.google.com/maps/search/?api=1&query=March%C3%A9+de+No%C3%ABl+Toulon",
+  until: "2027-01-05",
+};
 
 /** Mention imposée par CM2C (art. L641-1 du Code de la consommation), reprise mot pour mot. */
 const MEDIATION_TEXT =
@@ -78,28 +94,64 @@ function firstName(name: string): string {
   return name.trim().split(/\s+/)[0] || name;
 }
 
-export function layout(title: string, bodyHtml: string): string {
-  return `<!doctype html><html lang="fr"><body style="margin:0;background:#f3f3f1;font-family:Arial,Helvetica,sans-serif;color:#111">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f3f3f1;padding:24px 12px"><tr><td align="center">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#ffffff">
-<tr><td style="background:#ffffff;padding:20px 24px;border-bottom:3px solid #111"><table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="padding-right:10px;vertical-align:middle"><img src="${LOGO_URL}" width="44" height="44" alt="FORK" style="display:block;border:0"></td><td style="vertical-align:middle;font-size:26px;font-weight:900;letter-spacing:2px;color:#111">FORK</td></tr></table></td></tr>
-<tr><td style="padding:28px 24px 8px"><h1 style="margin:0 0 12px;font-size:20px;text-transform:uppercase;letter-spacing:1px">${escapeHtml(title)}</h1>${bodyHtml}</td></tr>
-<tr><td style="padding:20px 24px 28px;font-size:12px;color:#6b6b6b;border-top:1px solid #e4e4e2">FORK · Toulon · fork-clothe.com<br>Une question ? Réponds sur WhatsApp au 07 66 75 18 40.</td></tr>
+const P = 'style="font-size:15px;line-height:1.65;margin:0 0 14px"';
+
+function button(href: string, label: string, dark = true): string {
+  return `<table role="presentation" cellpadding="0" cellspacing="0" align="center" style="margin:10px auto"><tr><td style="background:${dark ? "#111" : RED};border-radius:8px"><a href="${escapeHtml(href)}" style="display:inline-block;padding:14px 26px;color:#fff;text-decoration:none;font-weight:700;font-size:15px">${label}</a></td></tr></table>`;
+}
+
+/** Encadré gris à barre de couleur (récap, infos). */
+function box(title: string, inner: string, bar = RED): string {
+  return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:20px 0;background:#f4f1ea;border-left:5px solid ${bar};border-radius:6px"><tr><td style="padding:18px 20px">${title ? `<p style="margin:0 0 10px;font-size:17px;font-weight:700;color:${bar === "#111" ? "#111" : RED}">${title}</p>` : ""}${inner}</td></tr></table>`;
+}
+
+/** Bloc noir « où nous trouver » + boutons Instagram et avis, en bas des e-mails clients. */
+function extrasBlock(opts: { reviewUrl?: string } = {}): string {
+  const today = new Date().toISOString().slice(0, 10);
+  const spot = CURRENT_SPOT && today <= CURRENT_SPOT.until
+    ? `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:26px 0;background:#111;border-radius:10px"><tr><td align="center" style="padding:26px 20px;color:#fff">
+<p style="margin:0 0 12px;font-size:13px;font-weight:700;letter-spacing:4px;color:${RED};text-transform:uppercase">${escapeHtml(CURRENT_SPOT.title)}</p>
+${CURRENT_SPOT.lines.map((l, i) => `<p style="margin:0 0 4px;font-size:${i === 0 ? 22 : 16}px;font-weight:${i === 0 ? 800 : 400};color:#fff">${escapeHtml(l)}</p>`).join("")}
+<table role="presentation" cellpadding="0" cellspacing="0" align="center" style="margin:16px auto 0"><tr><td style="background:${RED};border-radius:8px"><a href="${escapeHtml(CURRENT_SPOT.mapsUrl)}" style="display:inline-block;padding:13px 28px;color:#fff;text-decoration:none;font-weight:700;font-size:15px">Itinéraire</a></td></tr></table>
+</td></tr></table>`
+    : "";
+  const review = opts.reviewUrl
+    ? `<p ${P.replace("margin:0 0 14px", "margin:22px 0 6px;text-align:center")}>Tu es content de ta pièce ? Ton avis nous aide énormément !</p>${button(opts.reviewUrl, "⭐ Laisser un avis")}`
+    : "";
+  return `${spot}${review}<p ${P.replace("margin:0 0 14px", "margin:22px 0 6px;text-align:center")}>Suis les prochaines sorties et les coulisses de la marque :</p>${button(INSTAGRAM_URL, "Suivre FORK sur Instagram", false)}`;
+}
+
+export function layout(title: string, bodyHtml: string, eyebrow = ""): string {
+  return `<!doctype html><html lang="fr"><body style="margin:0;background:#efeae0;font-family:Arial,Helvetica,sans-serif;color:#111">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#efeae0;padding:24px 12px"><tr><td align="center">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:580px;background:#fffdf7">
+<tr><td align="center" style="background:#111;padding:30px 24px 26px"><img src="${LOGO_WHITE_URL}" width="72" height="72" alt="FORK" style="display:block;border:0;margin:0 auto 8px"><div style="font-size:30px;font-weight:900;letter-spacing:8px;color:#fff">FORK</div><div style="font-size:11px;letter-spacing:4px;color:#bdbdbd;margin-top:4px">TOULON</div></td></tr>
+<tr><td style="height:6px;background:${RED};font-size:0;line-height:0">&nbsp;</td></tr>
+<tr><td style="padding:34px 30px 10px">${eyebrow ? `<p style="margin:0 0 10px;text-align:center;font-size:13px;font-weight:700;letter-spacing:5px;color:${RED};text-transform:uppercase">${escapeHtml(eyebrow)}</p>` : ""}<h1 style="margin:0 0 22px;text-align:center;font-size:30px;line-height:1.2;font-weight:900;color:#111">${escapeHtml(title)}</h1>${bodyHtml}</td></tr>
+<tr><td style="height:4px;background:${RED};font-size:0;line-height:0">&nbsp;</td></tr>
+<tr><td align="center" style="padding:24px 24px 30px;background:#f4f1ea;font-size:13px;line-height:1.7;color:#555"><b style="color:#111;font-size:15px;letter-spacing:2px">FORK</b><br>Vêtements créés à Toulon<br><a href="${SITE_URL}" style="color:${RED};font-weight:700">fork-clothe.com</a> · <a href="${INSTAGRAM_URL}" style="color:#111">@fork__off</a><br>Une question ? Réponds à ce mail ou écris-nous sur WhatsApp au 07 66 75 18 40.</td></tr>
 </table></td></tr></table></body></html>`;
+}
+
+const IMAGE_BY_SKU = new Map(CATALOGUE.map((p) => [p.sku, p.image]));
+
+function itemImage(item: OrderItem): string {
+  const src = item.giftCard ? `${SITE_URL}/assets/carte-cadeau.svg` : IMAGE_BY_SKU.get(item.sku) ?? LOGO_URL;
+  return `<img src="${escapeHtml(src)}" width="72" height="72" alt="" style="display:block;width:72px;height:72px;object-fit:cover;border-radius:8px;border:1px solid #e2d9c8;background:#fff">`;
 }
 
 function itemsTable(order: OrderForEmail): string {
   const rows = order.items
     .map(
-      (item) => `<tr><td style="padding:8px 0;border-bottom:1px solid #e4e4e2">${item.quantity} × ${escapeHtml(item.name)}<br><span style="color:#6b6b6b;font-size:13px">${escapeHtml(item.color)} · ${escapeHtml(sizeLabel(item))}${item.giftCard?.toEmail ? ` · pour ${escapeHtml(item.giftCard.toEmail)}` : ""}</span></td><td align="right" style="padding:8px 0;border-bottom:1px solid #e4e4e2;white-space:nowrap">${formatEuros(item.lineTotalCents)}</td></tr>`,
+      (item) => `<tr><td width="84" style="padding:10px 12px 10px 0;border-bottom:1px solid #e2d9c8;vertical-align:middle">${itemImage(item)}</td><td style="padding:10px 0;border-bottom:1px solid #e2d9c8;vertical-align:middle;font-size:15px"><b>${item.quantity > 1 ? `${item.quantity} × ` : ""}${escapeHtml(item.name)}</b><br><span style="color:#6a6358;font-size:13px">${escapeHtml(item.color)} · ${escapeHtml(sizeLabel(item))}${item.giftCard?.toEmail ? ` · pour ${escapeHtml(item.giftCard.toEmail)}` : ""}</span></td><td align="right" style="padding:10px 0;border-bottom:1px solid #e2d9c8;vertical-align:middle;white-space:nowrap;font-size:15px;font-weight:700">${formatEuros(item.lineTotalCents)}</td></tr>`,
     )
     .join("");
-  return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:14px;margin:16px 0">${rows}
-<tr><td style="padding:8px 0 0">Sous-total</td><td align="right" style="padding:8px 0 0">${formatEuros(order.subtotalCents)}</td></tr>
-${order.discountCents ? `<tr><td>${escapeHtml(order.discountLabel ?? "Remise")}</td><td align="right">-${formatEuros(order.discountCents)}</td></tr>` : ""}
-<tr><td>Livraison</td><td align="right">${order.shippingCents ? formatEuros(order.shippingCents) : hasPhysical(order) ? "Offerte" : "Par e-mail"}</td></tr>
-${order.giftCardCents ? `<tr><td>Carte cadeau ${escapeHtml(order.giftCardCode ?? "")}</td><td align="right">-${formatEuros(order.giftCardCents)}</td></tr>` : ""}
-<tr><td style="padding-top:6px;font-weight:bold">Total payé</td><td align="right" style="padding-top:6px;font-weight:bold">${formatEuros(order.totalCents)}</td></tr></table>`;
+  return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:14px;margin:4px 0">${rows}
+<tr><td></td><td style="padding:12px 0 0">Sous-total</td><td align="right" style="padding:12px 0 0">${formatEuros(order.subtotalCents)}</td></tr>
+${order.discountCents ? `<tr><td></td><td>${escapeHtml(order.discountLabel ?? "Remise")}</td><td align="right">-${formatEuros(order.discountCents)}</td></tr>` : ""}
+<tr><td></td><td>Livraison</td><td align="right">${order.shippingCents ? formatEuros(order.shippingCents) : hasPhysical(order) ? "Offerte" : "Par e-mail"}</td></tr>
+${order.giftCardCents ? `<tr><td></td><td>Carte cadeau ${escapeHtml(order.giftCardCode ?? "")}</td><td align="right">-${formatEuros(order.giftCardCents)}</td></tr>` : ""}
+<tr><td></td><td style="padding-top:8px;font-weight:800;font-size:16px">Total payé</td><td align="right" style="padding-top:8px;font-weight:800;font-size:16px">${formatEuros(order.totalCents)}</td></tr></table>`;
 }
 
 const hasPhysical = (order: OrderForEmail) => order.items.some((i) => !i.giftCard);
@@ -116,10 +168,10 @@ function trackingBlock(order: OrderForEmail): { html: string; text: string } {
   const carrier = order.carrier ?? "Transporteur";
   const number = order.trackingNumber ?? "";
   const button = order.trackingUrl
-    ? `<p style="margin:20px 0"><a href="${escapeHtml(order.trackingUrl)}" style="display:inline-block;background:#111;color:#fff;text-decoration:none;padding:14px 24px;font-weight:bold;text-transform:uppercase;font-size:13px;letter-spacing:1px">Suivre mon colis</a></p>`
+    ? `<table role="presentation" cellpadding="0" cellspacing="0" style="margin:16px 0 0"><tr><td style="background:#111;border-radius:8px"><a href="${escapeHtml(order.trackingUrl)}" style="display:inline-block;padding:13px 24px;color:#fff;text-decoration:none;font-weight:700;font-size:15px">Suivre mon colis</a></td></tr></table>`
     : "";
   return {
-    html: `<p style="font-size:14px;line-height:1.6">Transporteur : <b>${escapeHtml(carrier)}</b><br>Numéro de suivi : <b>${escapeHtml(number)}</b></p>${button}`,
+    html: box("📦 Ton colis", `<p style="margin:0;font-size:15px;line-height:1.7">Transporteur : <b>${escapeHtml(carrier)}</b><br>Numéro de suivi : <b>${escapeHtml(number)}</b></p>${button}`, "#111"),
     text: `Transporteur : ${carrier}\nNuméro de suivi : ${number}${order.trackingUrl ? `\nSuivre mon colis : ${order.trackingUrl}` : ""}`,
   };
 }
@@ -132,14 +184,16 @@ export async function notifyOrderPaid(orderId: number): Promise<void> {
 
     const studioText = order.items.some((i) => i.studio) ? (await loadStudioSettings()).deliveryText : "";
     const html = layout(
-      "Commande confirmée",
-      `<p style="font-size:14px;line-height:1.6">Merci ${escapeHtml(firstName(order.customerName))} ! Ton paiement est bien reçu et ta commande <b>${escapeHtml(order.orderNumber)}</b> est confirmée.</p>
-${itemsTable(order)}
+      "Merci pour ta commande !",
+      `<p ${P}>Merci ${escapeHtml(firstName(order.customerName))} ! Ton paiement est bien reçu et ta commande <b>${escapeHtml(order.orderNumber)}</b> est confirmée.</p>
+${box("✔ Ton récap", itemsTable(order))}
 ${hasPhysical(order) ? `<p style="font-size:14px;line-height:1.6"><b>Livraison à :</b><br>${escapeHtml(order.customerName)}<br>${escapeHtml(order.shippingAddress)}</p>
 <p style="font-size:14px;line-height:1.6">On prépare ton colis. Tu recevras un e-mail avec le numéro de suivi dès l'expédition.</p>` : ""}
 ${order.items.some((i) => i.studio) ? `<p style="font-size:14px;line-height:1.6;background:#f3f3f1;padding:10px 12px"><b>Ta création FORK Studio</b> est fabriquée sur mesure, rien que pour toi. On la vérifie, puis elle part en fabrication avec les autres créations de Noël. ${escapeHtml(studioText)}.<br><span style="font-size:12px;color:#6b6b6b">Un article personnalisé ne peut pas être retourné (article L221-28 du Code de la consommation).</span></p>` : ""}
 ${order.items.some((i) => i.giftCard) ? `<p style="font-size:14px;line-height:1.6">Ta carte cadeau vient d'être envoyée par e-mail${order.items.some((i) => i.giftCard?.toEmail) ? " à la personne que tu as indiquée" : " à ton adresse : tu peux la transférer ou l'imprimer"}.</p>` : ""}
+${extrasBlock()}
 <p style="font-size:11px;line-height:1.5;color:#6b6b6b;margin-top:24px">${escapeHtml(MEDIATION_TEXT).replace(/\n/g, "<br>")}</p>`,
+      "Commande confirmée",
     );
     const text = `Commande confirmée ${order.orderNumber}\n\nMerci ${firstName(order.customerName)} ! Ton paiement est bien reçu.\n\n${itemsText(order)}\nLivraison : ${order.shippingCents ? formatEuros(order.shippingCents) : hasPhysical(order) ? "offerte" : "par e-mail"}\nTotal payé : ${formatEuros(order.totalCents)}${hasPhysical(order) ? `\n\nLivraison à :\n${order.customerName}\n${order.shippingAddress}\n\nTu recevras le numéro de suivi dès l'expédition.` : "\n\nTa carte cadeau est envoyée par e-mail."}${studioText ? `\n\nTa création FORK Studio est fabriquée sur mesure. ${studioText}. Un article personnalisé ne peut pas être retourné.` : ""}\nFORK · Toulon\n\n${MEDIATION_TEXT}`;
 
@@ -180,10 +234,16 @@ export async function notifyOrderShipped(orderId: number): Promise<void> {
       to: order.customerEmail,
       subject: `FORK · Ta commande ${order.orderNumber} est expédiée`,
       html: layout(
-        "Commande expédiée",
-        `<p style="font-size:14px;line-height:1.6">Bonne nouvelle ${escapeHtml(firstName(order.customerName))}, ta commande <b>${escapeHtml(order.orderNumber)}</b> est partie.</p>${tracking.html}`,
+        "Ta commande est en route !",
+        `<p ${P}>Salut ${escapeHtml(firstName(order.customerName))},</p>
+<p ${P}>Ta commande <b>${escapeHtml(order.orderNumber)}</b> vient de partir de Toulon. Merci de porter FORK !</p>
+${box("✔ Ce qu'il y a dans ton colis", itemsTable(order))}
+${tracking.html}
+<p ${P}><b>Livraison à :</b><br>${escapeHtml(order.customerName)}<br>${escapeHtml(order.shippingAddress)}</p>
+${extrasBlock({ reviewUrl: reviewLink(order.orderNumber) })}`,
+        "Bonne nouvelle",
       ),
-      text: `Ta commande ${order.orderNumber} est expédiée.\n\n${tracking.text}\n\nFORK · Toulon`,
+      text: `Ta commande ${order.orderNumber} est en route ! Merci de porter FORK.\n\n${itemsText(order)}\nTotal payé : ${formatEuros(order.totalCents)}\n\n${tracking.text}\n\nLaisser un avis : ${reviewLink(order.orderNumber)}\nInstagram : ${INSTAGRAM_URL}\n\nFORK · Toulon`,
       idempotencyKey: `order-shipped-${order.orderNumber}`,
     });
   } catch (error) {
@@ -201,10 +261,12 @@ export async function notifyOrderDelivered(orderId: number): Promise<void> {
       to: order.customerEmail,
       subject: `FORK · Commande ${order.orderNumber} livrée`,
       html: layout(
-        "Commande livrée",
+        "Ta commande est arrivée !",
         `<p style="font-size:14px;line-height:1.6">Ta commande <b>${escapeHtml(order.orderNumber)}</b> est indiquée comme livrée. Merci de porter FORK ! Si quelque chose ne va pas, écris-nous sur WhatsApp.</p>
 <p style="font-size:14px;line-height:1.6">Ton avis compte : dis-nous ce que tu penses de ton t-shirt, avec une photo si tu veux.</p>
-<p style="margin:20px 0"><a href="${reviewLink(order.orderNumber)}" style="display:inline-block;background:#111;color:#fff;text-decoration:none;padding:12px 22px;font-weight:700;font-size:13px;letter-spacing:1px;text-transform:uppercase">Donner mon avis</a></p>`,
+${box("✔ Ta commande", itemsTable(order))}
+${extrasBlock({ reviewUrl: reviewLink(order.orderNumber) })}`,
+        "Livrée",
       ),
       text: `Ta commande ${order.orderNumber} est indiquée comme livrée. Merci de porter FORK !\n\nDonne ton avis : ${reviewLink(order.orderNumber)}\n\nFORK · Toulon`,
       idempotencyKey: `order-delivered-${order.orderNumber}`,

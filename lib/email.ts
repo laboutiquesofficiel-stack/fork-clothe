@@ -51,6 +51,8 @@ export async function sendEmail(message: EmailMessage): Promise<boolean> {
         subject,
         html: message.html,
         text: message.text,
+        // Les clients peuvent répondre directement à un e-mail FORK.
+        reply_to: process.env.MAIL_REPLY_TO?.trim() || "forkofficiel@gmail.com",
       }),
       signal: AbortSignal.timeout(8000),
     });
