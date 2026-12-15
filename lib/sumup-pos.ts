@@ -126,7 +126,12 @@ export async function inspectPosTransaction(id: string): Promise<unknown> {
   const merchant = process.env.SUMUP_MERCHANT_CODE?.trim();
   if (!apiKey || !merchant) return { error: "clé ou code marchand SumUp absent" };
   const d = await sumupGet(`/v2.1/merchants/${encodeURIComponent(merchant)}/transactions?id=${encodeURIComponent(id)}`, apiKey);
-  return { amount: d?.amount, timestamp: d?.timestamp, products: d?.products ?? null, keys: Object.keys(d ?? {}) };
+  let receipt: unknown = null;
+  try {
+    const r = await sumupGet(`/v1.1/receipts/${encodeURIComponent(d?.transaction_code ?? id)}?mid=${encodeURIComponent(merchant)}`, apiKey);
+    receipt = r?.transaction_data?.products ?? r;
+  } catch (e) { receipt = String(e); }
+  return { product_summary: d?.product_summary ?? null, products: d?.products ?? null, receipt };
 }
 
 export type SyncReport = { checked: number; sold: number; refunded: number; unknown: string[]; error?: string };
