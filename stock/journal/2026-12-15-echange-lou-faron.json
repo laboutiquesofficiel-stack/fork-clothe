@@ -1,0 +1,3 @@
+{ "note": "Échange chalet 15/12 : Lou Faron L rendu (remis en stock), XL pris",
+  "entrees": [ { "sku": "fork-lou-faron", "taille": "L", "quantite": 1 } ],
+  "ventes": [ { "sku": "fork-lou-faron", "taille": "XL", "quantite": 1 } ] }
