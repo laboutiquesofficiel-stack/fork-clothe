@@ -1,0 +1,15 @@
+{ "note": "Inventaire sweats 15/12 (compté au chalet)",
+  "inventaire": [
+    { "sku": "fork-sweat-fada-de-toi", "taille": "S", "quantite": 4 },
+    { "sku": "fork-sweat-fada-de-toi", "taille": "M", "quantite": 0 },
+    { "sku": "fork-sweat-fada-de-toi", "taille": "L", "quantite": 0 },
+    { "sku": "fork-sweat-fada-de-toi", "taille": "XL", "quantite": 4 },
+    { "sku": "fork-sweat-peuchere", "taille": "S", "quantite": 0 },
+    { "sku": "fork-sweat-peuchere", "taille": "M", "quantite": 0 },
+    { "sku": "fork-sweat-peuchere", "taille": "L", "quantite": 0 },
+    { "sku": "fork-sweat-peuchere", "taille": "XL", "quantite": 1 },
+    { "sku": "fork-sweat-so-spicy", "taille": "S", "quantite": 0 },
+    { "sku": "fork-sweat-so-spicy", "taille": "M", "quantite": 0 },
+    { "sku": "fork-sweat-so-spicy", "taille": "L", "quantite": 2 },
+    { "sku": "fork-sweat-so-spicy", "taille": "XL", "quantite": 5 }
+  ] }
