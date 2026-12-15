@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-15T14:00:56.312Z",
+  "maj": "2026-12-15T14:55:27.392Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -16,7 +16,7 @@
       "nom": "L'Authentique",
       "tailles": {
         "S": 5,
-        "M": 7,
+        "M": 6,
         "L": 4,
         "XL": 4,
         "XXL": 6,
@@ -222,6 +222,26 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-authentique",
+      "size": "M",
+      "delta": -1,
+      "quantityAfter": 6,
+      "reason": "market",
+      "reference": "marché 15/12/2026",
+      "note": "Vente chalet 15/12 ~15h50 : Authentique M (carte TPE)",
+      "createdAt": "2026-12-15T14:55:27.080Z"
+    },
+    {
+      "sku": "_sumup_non_reconnu",
+      "size": "",
+      "delta": -1,
+      "quantityAfter": null,
+      "reason": "market",
+      "reference": "sumup:a7bb1460-171b-4abe-ab7e-16fd5067a62d",
+      "note": "Article SumUp non reconnu : T-shirt L'Authentique",
+      "createdAt": "2026-12-15T14:40:31.584Z"
+    },
     {
       "sku": "fork-authentique",
       "size": "XXL",
@@ -501,26 +521,6 @@
       "reference": null,
       "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
       "createdAt": "2026-12-14T18:30:25.315Z"
-    },
-    {
-      "sku": "fork-chaussettes-frate-camel",
-      "size": "Unique",
-      "delta": 0,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
-      "createdAt": "2026-12-14T18:30:25.302Z"
-    },
-    {
-      "sku": "fork-chaussettes-toulon-mon-amour-camel",
-      "size": "Unique",
-      "delta": 0,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
-      "createdAt": "2026-12-14T18:30:25.288Z"
     }
   ]
 }
