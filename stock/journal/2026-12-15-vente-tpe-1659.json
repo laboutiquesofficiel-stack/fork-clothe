@@ -1,0 +1,6 @@
+{ "note": "Vente TPE 15/12 16h59 (carte, TAAA73SLS64) relevée dans SumUp : Boutades S + Minots XL + chaussettes 83 gris",
+  "ventes": [
+    { "sku": "fork-les-boutades", "taille": "S", "quantite": 1 },
+    { "sku": "fork-les-minots", "taille": "XL", "quantite": 1 },
+    { "sku": "fork-chaussettes-83-gris", "taille": "Unique", "quantite": 1 }
+  ] }
