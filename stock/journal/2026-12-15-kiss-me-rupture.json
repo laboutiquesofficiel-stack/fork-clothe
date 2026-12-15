@@ -1,0 +1,7 @@
+{ "note": "KISS ME : plus de stock au chalet (15/12)",
+  "inventaire": [
+    { "sku": "fork-sweat-kiss-me", "taille": "S", "quantite": 0 },
+    { "sku": "fork-sweat-kiss-me", "taille": "M", "quantite": 0 },
+    { "sku": "fork-sweat-kiss-me", "taille": "L", "quantite": 0 },
+    { "sku": "fork-sweat-kiss-me", "taille": "XL", "quantite": 0 }
+  ] }
