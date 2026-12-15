@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-15T13:50:24.249Z",
+  "maj": "2026-12-15T14:00:56.312Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -19,7 +19,7 @@
         "M": 7,
         "L": 4,
         "XL": 4,
-        "XXL": 7,
+        "XXL": 6,
         "3XL": 7
       }
     },
@@ -222,6 +222,26 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-authentique",
+      "size": "XXL",
+      "delta": -1,
+      "quantityAfter": 6,
+      "reason": "market",
+      "reference": "marché 15/12/2026",
+      "note": "Vente chalet 15/12 15h : Authentique 2XL",
+      "createdAt": "2026-12-15T14:00:56.096Z"
+    },
+    {
+      "sku": "_sumup_non_reconnu",
+      "size": "",
+      "delta": -1,
+      "quantityAfter": null,
+      "reason": "market",
+      "reference": "sumup:44757228-3d0e-482d-a616-76b28163a9f6",
+      "note": "Article SumUp non reconnu : T-shirt L'Authentique",
+      "createdAt": "2026-12-15T14:00:35.907Z"
+    },
     {
       "sku": "fork-authentique",
       "size": "L",
@@ -501,26 +521,6 @@
       "reference": null,
       "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
       "createdAt": "2026-12-14T18:30:25.288Z"
-    },
-    {
-      "sku": "fork-chaussettes-fada-fuchsia",
-      "size": "Unique",
-      "delta": 0,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
-      "createdAt": "2026-12-14T18:30:25.279Z"
-    },
-    {
-      "sku": "fork-chaussettes-toulon-fuchsia",
-      "size": "Unique",
-      "delta": 0,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
-      "createdAt": "2026-12-14T18:30:25.263Z"
     }
   ]
 }
