@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-15T19:48:33.650Z",
+  "maj": "2026-12-15T21:44:09.644Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -222,6 +222,16 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "_sumup_non_reconnu",
+      "size": "",
+      "delta": -1,
+      "quantityAfter": null,
+      "reason": "market",
+      "reference": "sumup:80334264-ff8c-48f3-be3b-45d2c4d005ec",
+      "note": "Article SumUp non reconnu : T-shirt Les Boutades",
+      "createdAt": "2026-12-15T19:50:29.254Z"
+    },
     {
       "sku": "fork-les-boutades",
       "size": "L",
@@ -511,16 +521,6 @@
       "reference": null,
       "note": "Inventaire sweats 15/12 (compté au chalet)",
       "createdAt": "2026-12-15T09:32:32.091Z"
-    },
-    {
-      "sku": "fork-sweat-fada-de-toi",
-      "size": "M",
-      "delta": 0,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "Inventaire sweats 15/12 (compté au chalet)",
-      "createdAt": "2026-12-15T09:32:32.033Z"
     }
   ]
 }
