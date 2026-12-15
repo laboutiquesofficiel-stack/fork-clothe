@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-15T12:58:54.599Z",
+  "maj": "2026-12-15T13:50:24.249Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -17,7 +17,7 @@
       "tailles": {
         "S": 5,
         "M": 7,
-        "L": 5,
+        "L": 4,
         "XL": 4,
         "XXL": 7,
         "3XL": 7
@@ -222,6 +222,26 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-authentique",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": 4,
+      "reason": "market",
+      "reference": "marché 15/12/2026",
+      "note": "Échange chalet 15/12 : cliente rend un Boutades L Madana (impression ratée, vendu 20 €, non remis en stock) et prend un Authentique L (+10 € espèces)",
+      "createdAt": "2026-12-15T13:50:23.898Z"
+    },
+    {
+      "sku": "_sumup_non_reconnu",
+      "size": "",
+      "delta": -1,
+      "quantityAfter": null,
+      "reason": "market",
+      "reference": "sumup:a4006cb6-3f5e-4911-946c-d0158a761573",
+      "note": "Article SumUp non reconnu : Montant personnalisé",
+      "createdAt": "2026-12-15T13:00:35.116Z"
+    },
     {
       "sku": "fork-les-boutades",
       "size": "XL",
@@ -501,26 +521,6 @@
       "reference": null,
       "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
       "createdAt": "2026-12-14T18:30:25.263Z"
-    },
-    {
-      "sku": "fork-chaussettes-on-craint-degun-gris",
-      "size": "Unique",
-      "delta": 0,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
-      "createdAt": "2026-12-14T18:30:25.246Z"
-    },
-    {
-      "sku": "fork-chaussettes-degun-noir",
-      "size": "Unique",
-      "delta": 0,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
-      "createdAt": "2026-12-14T18:30:25.236Z"
     }
   ]
 }
