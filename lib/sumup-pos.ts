@@ -12,8 +12,10 @@ import { moveStock } from "./stock.js";
  * retire les pièces du stock du site. Un paiement refusé n'existe pas comme
  * vente réussie : il ne touche jamais au stock.
  *
- * - Une vente n'est déduite qu'une fois (référence « sumup:<id> »).
- * - Une vente remboursée est remise en stock une fois (« sumup-remb:<id> »).
+ * - Source : API « ventes » SumUp (/sales/v1/…/history + détails), qui donne la taille
+ *   choisie au TPE (l'API transactions ne la donne pas). Espèces saisies au TPE comprises.
+ * - Une vente n'est déduite qu'une fois (référence « sumup-vente:<sale_id> »).
+ * - Une vente remboursée est remise en stock une fois (« sumup-vente-remb:<sale_id> »).
  * - Les paiements en ligne du site (sans produits du catalogue SumUp) sont
  *   ignorés : ils sont déjà déduits par la commande.
  * - Un article SumUp non reconnu est noté (sku « _sumup_non_reconnu ») pour
@@ -21,7 +23,7 @@ import { moveStock } from "./stock.js";
  */
 
 /** Ventes plus anciennes que ce moment : jamais déduites (avant la mise en route). */
-export const POS_START = process.env.SUMUP_POS_SINCE?.trim() || "2026-12-14T19:30:00Z";
+export const POS_START = process.env.SUMUP_POS_SINCE?.trim() || "2026-12-15T22:00:00Z";
 
 type Article = { names: string[]; sku?: string; sizes?: string[]; variants?: Record<string, string> };
 
@@ -108,8 +110,8 @@ export function matchProduct(name: string, label = ""): { sku: string; size: str
   return null;
 }
 
-type HistoryItem = { id?: string; transaction_code?: string; status?: string; type?: string; timestamp?: string };
-type Product = { name?: string; price_label?: string; quantity?: number };
+type SaleItem = { sale_id?: string; status?: string; type?: string; timestamp?: string; payment_type?: string };
+type SaleLine = { name?: string; variantName?: string; quantity?: number; item_type?: string };
 
 async function sumupGet(path: string, apiKey: string): Promise<any> {
   const res = await fetch(`https://api.sumup.com${path}`, {
@@ -175,70 +177,75 @@ export async function syncPosSales(windowMinutes = 3 * 24 * 60): Promise<SyncRep
   if (!apiKey || !merchant) return { ...report, error: "clé ou code marchand SumUp absent" };
 
   // Fenêtre demandée, sans remonter avant la mise en route.
-  const since = new Date(Math.max(Date.now() - windowMinutes * 60 * 1000, Date.parse(POS_START))).toISOString();
-  const base = `/v2.1/merchants/${encodeURIComponent(merchant)}`;
-  const items: HistoryItem[] = [];
-  let query = `?oldest_time=${encodeURIComponent(since)}&limit=100&order=ascending&statuses[]=SUCCESSFUL&statuses[]=REFUNDED&types[]=PAYMENT`;
-  for (let page = 0; page < 10 && query; page++) {
-    const data = await sumupGet(`${base}/transactions/history${query}`, apiKey);
-    items.push(...((data?.items as HistoryItem[]) ?? []));
-    const next = ((data?.links as Array<{ rel?: string; href?: string }>) ?? []).find((l) => l.rel === "next")?.href;
-    query = next ? (next.startsWith("?") ? next : `?${next}`) : "";
-  }
+  const since = Math.max(Date.now() - windowMinutes * 60 * 1000, Date.parse(POS_START));
+  const mc = encodeURIComponent(merchant);
+  // API « ventes » de SumUp : contrairement à l'API transactions, elle donne la taille / l'option choisie au TPE.
+  const data = await sumupGet(`/sales/v1/${mc}/history?limit=100&timezone=Europe%2FParis`, apiKey);
+  const items = ((data?.items as SaleItem[]) ?? []).filter((t) => {
+    const ts = Date.parse(String(t.timestamp ?? ""));
+    return Number.isFinite(ts) && ts >= since && typeof t.sale_id === "string" && /^[A-Za-z0-9-]{1,100}$/.test(t.sale_id);
+  });
+  if (!items.length) return report;
 
-  const ids = items.map((t) => t.id).filter((id): id is string => typeof id === "string" && /^[A-Za-z0-9-]{1,100}$/.test(id));
-  if (!ids.length) return report;
-  const refs = ids.flatMap((id) => [`sumup:${id}`, `sumup-remb:${id}`]);
+  const ids = [...new Set(items.map((t) => t.sale_id as string))];
+  const refs = ids.flatMap((id) => [`sumup-vente:${id}`, `sumup-vente-remb:${id}`]);
   const done = new Set(
     (await db.select({ reference: stockMovements.reference }).from(stockMovements).where(inArray(stockMovements.reference, refs))).map((r) => r.reference),
   );
 
+  // Du plus ancien au plus récent.
+  items.sort((a, b) => Date.parse(String(a.timestamp)) - Date.parse(String(b.timestamp)));
   for (const tx of items) {
-    const id = tx.id;
-    if (!id || !ids.includes(id)) continue;
+    const id = tx.sale_id as string;
     const status = String(tx.status ?? "").toUpperCase();
-    const sold = done.has(`sumup:${id}`);
-    if (status === "SUCCESSFUL" && sold) continue;
-    if (status === "REFUNDED" && (!sold || done.has(`sumup-remb:${id}`))) continue;
-    if (status !== "SUCCESSFUL" && status !== "REFUNDED") continue;
-    report.checked++;
+    const type = String(tx.type ?? "").toUpperCase();
+    const isRefund = type === "REFUND" || status === "REFUNDED";
+    const sold = done.has(`sumup-vente:${id}`);
 
-    if (status === "REFUNDED") {
+    if (isRefund) {
+      if (!sold || done.has(`sumup-vente-remb:${id}`)) continue;
+      report.checked++;
       // Remet en stock exactement ce qui avait été déduit pour cette vente.
       const moved = await db
         .select({ sku: stockMovements.sku, size: stockMovements.size, delta: stockMovements.delta })
         .from(stockMovements)
-        .where(and(eq(stockMovements.reference, `sumup:${id}`), eq(stockMovements.reason, "market")));
+        .where(and(eq(stockMovements.reference, `sumup-vente:${id}`), eq(stockMovements.reason, "market")));
       for (const m of moved) {
         if (m.sku.startsWith("_")) continue;
-        await moveStock(m.sku, m.size, -m.delta, "adjust", `sumup-remb:${id}`, "Remboursement TPE SumUp");
+        await moveStock(m.sku, m.size, -m.delta, "adjust", `sumup-vente-remb:${id}`, "Remboursement TPE SumUp");
       }
       if (!moved.some((m) => !m.sku.startsWith("_"))) {
-        await db.insert(stockMovements).values({ sku: "_sumup_rembourse", size: "", delta: 0, quantityAfter: null, reason: "adjust", reference: `sumup-remb:${id}`, note: "Remboursement sans pièce déduite" });
+        await db.insert(stockMovements).values({ sku: "_sumup_rembourse", size: "", delta: 0, quantityAfter: null, reason: "adjust", reference: `sumup-vente-remb:${id}`, note: "Remboursement sans pièce déduite" });
       }
+      done.add(`sumup-vente-remb:${id}`);
       report.refunded++;
       continue;
     }
+    if (status !== "SUCCESSFUL" || sold) continue;
+    report.checked++;
 
-    const detail = await sumupGet(`${base}/transactions?id=${encodeURIComponent(id)}`, apiKey);
-    const products = ((detail?.products as Product[]) ?? []).filter((p) => p && typeof p.name === "string");
+    const detail = await sumupGet(`/v1/merchants/${mc}/sales/internal/details/${encodeURIComponent(id)}`, apiKey);
+    const lines = ((detail?.lineItems as SaleLine[]) ?? []).filter((l) => l && typeof l.name === "string" && l.item_type !== "custom_amount" && norm(String(l.name)) !== "montant personnalise");
+    const how = String(tx.payment_type ?? "").toUpperCase() === "CASH" ? "espèces" : "carte";
     // Paiement en ligne du site ou montant tapé sans article : rien à déduire, mais on le marque comme vu.
-    if (!products.length) {
-      await db.insert(stockMovements).values({ sku: "_sumup_sans_article", size: "", delta: 0, quantityAfter: null, reason: "market", reference: `sumup:${id}`, note: "Paiement SumUp sans article du catalogue" });
+    if (!lines.length) {
+      await db.insert(stockMovements).values({ sku: "_sumup_sans_article", size: "", delta: 0, quantityAfter: null, reason: "market", reference: `sumup-vente:${id}`, note: `Paiement SumUp sans article du catalogue (${how})` });
+      done.add(`sumup-vente:${id}`);
       continue;
     }
-    for (const p of products) {
-      const qty = Math.max(1, Math.round(Number(p.quantity) || 1));
-      const m = matchProduct(String(p.name), String(p.price_label ?? ""));
+    for (const l of lines) {
+      const qty = Math.max(1, Math.round(Number(l.quantity) || 1));
+      const m = matchProduct(String(l.name), String(l.variantName ?? ""));
       if (m) {
-        await moveStock(m.sku, m.size, -qty, "market", `sumup:${id}`, `Vente TPE SumUp : ${String(p.name).slice(0, 80)}`);
+        await moveStock(m.sku, m.size, -qty, "market", `sumup-vente:${id}`, `Vente TPE SumUp (${how}) : ${String(l.name).slice(0, 60)} ${String(l.variantName ?? "").slice(0, 30)}`.trim());
         report.sold += qty;
       } else {
-        const label = `${p.name}${p.price_label ? ` / ${p.price_label}` : ""}`.slice(0, 120);
-        await db.insert(stockMovements).values({ sku: "_sumup_non_reconnu", size: "", delta: -qty, quantityAfter: null, reason: "market", reference: `sumup:${id}`, note: `Article SumUp non reconnu : ${label}` });
+        const label = `${l.name}${l.variantName ? ` / ${l.variantName}` : ""}`.slice(0, 120);
+        await db.insert(stockMovements).values({ sku: "_sumup_non_reconnu", size: "", delta: -qty, quantityAfter: null, reason: "market", reference: `sumup-vente:${id}`, note: `Article SumUp non reconnu : ${label}` });
         report.unknown.push(label);
       }
     }
+    done.add(`sumup-vente:${id}`);
   }
   return report;
 }
