@@ -1,6 +1,5 @@
 {
-  "amount": 60,
-  "timestamp": "2026-12-15T11:54:05.786Z",
+  "product_summary": "1 x T-shirt L'Authentique, 1 x T-shirt Les Minots",
   "products": [
     {
       "name": "T-shirt L'Authentique",
@@ -19,42 +18,22 @@
       "vat_amount": 0
     }
   ],
-  "keys": [
-    "amount",
-    "auth_code",
-    "card",
-    "client_transaction_id",
-    "currency",
-    "entry_mode",
-    "events",
-    "fee_amount",
-    "horizontal_accuracy",
-    "id",
-    "installments_count",
-    "internal_id",
-    "lat",
-    "links",
-    "local_time",
-    "location",
-    "lon",
-    "merchant_code",
-    "payment_type",
-    "payout_plan",
-    "payout_type",
-    "payouts_received",
-    "payouts_total",
-    "product_summary",
-    "products",
-    "simple_payment_type",
-    "simple_status",
-    "status",
-    "timestamp",
-    "tip_amount",
-    "transaction_code",
-    "transaction_events",
-    "username",
-    "vat_amount",
-    "vat_rates",
-    "verification_method"
+  "receipt": [
+    {
+      "name": "T-shirt L'Authentique",
+      "price": "30.0",
+      "vat_amount": "0.0",
+      "quantity": 1,
+      "total_price": "30.0",
+      "total_with_vat": "30.0"
+    },
+    {
+      "name": "T-shirt Les Minots",
+      "price": "30.0",
+      "vat_amount": "0.0",
+      "quantity": 1,
+      "total_price": "30.0",
+      "total_with_vat": "30.0"
+    }
   ]
 }
