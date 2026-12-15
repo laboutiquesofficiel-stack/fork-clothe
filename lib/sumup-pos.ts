@@ -120,6 +120,15 @@ async function sumupGet(path: string, apiKey: string): Promise<any> {
   return res.json();
 }
 
+/** Détail brut d'une transaction (diagnostic admin) : uniquement les articles, sans données carte. */
+export async function inspectPosTransaction(id: string): Promise<unknown> {
+  const apiKey = process.env.SUMUP_API_KEY?.trim();
+  const merchant = process.env.SUMUP_MERCHANT_CODE?.trim();
+  if (!apiKey || !merchant) return { error: "clé ou code marchand SumUp absent" };
+  const d = await sumupGet(`/v2.1/merchants/${encodeURIComponent(merchant)}/transactions?id=${encodeURIComponent(id)}`, apiKey);
+  return { amount: d?.amount, timestamp: d?.timestamp, products: d?.products ?? null, keys: Object.keys(d ?? {}) };
+}
+
 export type SyncReport = { checked: number; sold: number; refunded: number; unknown: string[]; error?: string };
 
 /**
