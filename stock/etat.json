@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-14T21:51:07.376Z",
+  "maj": "2026-12-15T09:32:32.383Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -59,27 +59,27 @@
       "nom": "So Spicy",
       "tailles": {
         "S": 0,
-        "M": null,
-        "L": null,
-        "XL": 0
+        "M": 0,
+        "L": 2,
+        "XL": 5
       }
     },
     "fork-sweat-peuchere": {
       "nom": "Peuchère",
       "tailles": {
         "S": 0,
-        "M": null,
-        "L": null,
-        "XL": 0
+        "M": 0,
+        "L": 0,
+        "XL": 1
       }
     },
     "fork-sweat-fada-de-toi": {
       "nom": "Fada de toi",
       "tailles": {
-        "S": null,
-        "M": null,
+        "S": 4,
+        "M": 0,
         "L": 0,
-        "XL": 0
+        "XL": 4
       }
     },
     "fork-chaussettes-mon-soleil-bordeaux": {
@@ -222,6 +222,96 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-sweat-so-spicy",
+      "size": "XL",
+      "delta": 5,
+      "quantityAfter": 5,
+      "reason": "count",
+      "reference": null,
+      "note": "Inventaire sweats 15/12 (compté au chalet)",
+      "createdAt": "2026-12-15T09:32:32.263Z"
+    },
+    {
+      "sku": "fork-sweat-so-spicy",
+      "size": "L",
+      "delta": 2,
+      "quantityAfter": 2,
+      "reason": "count",
+      "reference": null,
+      "note": "Inventaire sweats 15/12 (compté au chalet)",
+      "createdAt": "2026-12-15T09:32:32.255Z"
+    },
+    {
+      "sku": "fork-sweat-so-spicy",
+      "size": "M",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Inventaire sweats 15/12 (compté au chalet)",
+      "createdAt": "2026-12-15T09:32:32.232Z"
+    },
+    {
+      "sku": "fork-sweat-peuchere",
+      "size": "XL",
+      "delta": 1,
+      "quantityAfter": 1,
+      "reason": "count",
+      "reference": null,
+      "note": "Inventaire sweats 15/12 (compté au chalet)",
+      "createdAt": "2026-12-15T09:32:32.197Z"
+    },
+    {
+      "sku": "fork-sweat-peuchere",
+      "size": "L",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Inventaire sweats 15/12 (compté au chalet)",
+      "createdAt": "2026-12-15T09:32:32.173Z"
+    },
+    {
+      "sku": "fork-sweat-peuchere",
+      "size": "M",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Inventaire sweats 15/12 (compté au chalet)",
+      "createdAt": "2026-12-15T09:32:32.149Z"
+    },
+    {
+      "sku": "fork-sweat-fada-de-toi",
+      "size": "XL",
+      "delta": 4,
+      "quantityAfter": 4,
+      "reason": "count",
+      "reference": null,
+      "note": "Inventaire sweats 15/12 (compté au chalet)",
+      "createdAt": "2026-12-15T09:32:32.091Z"
+    },
+    {
+      "sku": "fork-sweat-fada-de-toi",
+      "size": "M",
+      "delta": 0,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Inventaire sweats 15/12 (compté au chalet)",
+      "createdAt": "2026-12-15T09:32:32.033Z"
+    },
+    {
+      "sku": "fork-sweat-fada-de-toi",
+      "size": "S",
+      "delta": 4,
+      "quantityAfter": 4,
+      "reason": "count",
+      "reference": null,
+      "note": "Inventaire sweats 15/12 (compté au chalet)",
+      "createdAt": "2026-12-15T09:32:32.002Z"
+    },
     {
       "sku": "fork-chaussettes-la-mer-et-toi-bleu-ciel",
       "size": "Unique",
@@ -431,96 +521,6 @@
       "reference": null,
       "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
       "createdAt": "2026-12-14T18:30:24.997Z"
-    },
-    {
-      "sku": "fork-chaussettes-peuchere-bleu-roi",
-      "size": "Unique",
-      "delta": 0,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
-      "createdAt": "2026-12-14T18:30:24.957Z"
-    },
-    {
-      "sku": "fork-chaussettes-83-beige",
-      "size": "Unique",
-      "delta": 0,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
-      "createdAt": "2026-12-14T18:30:24.928Z"
-    },
-    {
-      "sku": "fork-lou-faron",
-      "size": "3XL",
-      "delta": 5,
-      "quantityAfter": 5,
-      "reason": "count",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 : Lou Faron XL à 3XL (création des tailles)",
-      "createdAt": "2026-12-14T16:53:16.012Z"
-    },
-    {
-      "sku": "fork-lou-faron",
-      "size": "XXL",
-      "delta": 5,
-      "quantityAfter": 5,
-      "reason": "count",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 : Lou Faron XL à 3XL (création des tailles)",
-      "createdAt": "2026-12-14T16:53:15.956Z"
-    },
-    {
-      "sku": "fork-lou-faron",
-      "size": "XL",
-      "delta": 5,
-      "quantityAfter": 5,
-      "reason": "count",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 : Lou Faron XL à 3XL (création des tailles)",
-      "createdAt": "2026-12-14T16:53:15.903Z"
-    },
-    {
-      "sku": "fork-lou-faron",
-      "size": "3XL",
-      "delta": 5,
-      "quantityAfter": null,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 : Lou Faron XL à 3XL",
-      "createdAt": "2026-12-14T16:52:43.185Z"
-    },
-    {
-      "sku": "fork-lou-faron",
-      "size": "XXL",
-      "delta": 5,
-      "quantityAfter": null,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 : Lou Faron XL à 3XL",
-      "createdAt": "2026-12-14T16:52:42.908Z"
-    },
-    {
-      "sku": "fork-lou-faron",
-      "size": "XL",
-      "delta": 5,
-      "quantityAfter": null,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 : Lou Faron XL à 3XL",
-      "createdAt": "2026-12-14T16:52:42.691Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "3XL",
-      "delta": 5,
-      "quantityAfter": 8,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Réception Matpro FACT-00667 (suite) : Les Boutades et Les Minots, 5 par taille S à 3XL",
-      "createdAt": "2026-12-14T16:48:04.674Z"
     }
   ]
 }
