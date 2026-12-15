@@ -1,13 +1,13 @@
 {
-  "maj": "2026-12-15T12:02:39.804Z",
+  "maj": "2026-12-15T12:07:01.164Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
       "tailles": {
         "S": 6,
         "M": 5,
-        "L": 5,
-        "XL": 7,
+        "L": 4,
+        "XL": 6,
         "XXL": 5,
         "3XL": 8
       }
@@ -18,7 +18,7 @@
         "S": 5,
         "M": 7,
         "L": 5,
-        "XL": 5,
+        "XL": 4,
         "XXL": 7,
         "3XL": 7
       }
@@ -222,6 +222,36 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-les-minots",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": 4,
+      "reason": "market",
+      "reference": "marché 15/12/2026",
+      "note": "Ventes chalet 15/12 midi (TPE 12h54 : Authentique XL + Minots XL ; espèces : Minots L)",
+      "createdAt": "2026-12-15T12:07:00.952Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "XL",
+      "delta": -1,
+      "quantityAfter": 6,
+      "reason": "market",
+      "reference": "marché 15/12/2026",
+      "note": "Ventes chalet 15/12 midi (TPE 12h54 : Authentique XL + Minots XL ; espèces : Minots L)",
+      "createdAt": "2026-12-15T12:07:00.918Z"
+    },
+    {
+      "sku": "fork-authentique",
+      "size": "XL",
+      "delta": -1,
+      "quantityAfter": 4,
+      "reason": "market",
+      "reference": "marché 15/12/2026",
+      "note": "Ventes chalet 15/12 midi (TPE 12h54 : Authentique XL + Minots XL ; espèces : Minots L)",
+      "createdAt": "2026-12-15T12:07:00.866Z"
+    },
     {
       "sku": "_sumup_non_reconnu",
       "size": "",
@@ -491,36 +521,6 @@
       "reference": null,
       "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
       "createdAt": "2026-12-14T18:30:25.216Z"
-    },
-    {
-      "sku": "fork-chaussettes-mon-soleil-lilas",
-      "size": "Unique",
-      "delta": 0,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
-      "createdAt": "2026-12-14T18:30:25.180Z"
-    },
-    {
-      "sku": "fork-chaussettes-pitchoune-lilas",
-      "size": "Unique",
-      "delta": 0,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
-      "createdAt": "2026-12-14T18:30:25.156Z"
-    },
-    {
-      "sku": "fork-chaussettes-ici-cest-le-sud-vert",
-      "size": "Unique",
-      "delta": 0,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "Chaussettes : rupture jusqu'à la production de janvier (seuls 6 modèles restent au stand)",
-      "createdAt": "2026-12-14T18:30:25.120Z"
     }
   ]
 }
