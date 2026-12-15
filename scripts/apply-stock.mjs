@@ -32,6 +32,10 @@ for (const f of files) {
   for (const e of j.entrees || []) { const l = line(e); await call({ action: "adjust", sku: l.sku, size: l.size, delta: l.quantity, note: e.note || note }); }
   for (const c of j.corrections || []) await call({ action: "adjust", sku: c.sku, size: c.taille ?? c.size, delta: Number(c.delta), note: c.note || note });
   if (j.inventaire?.length) await call({ action: "count", counts: j.inventaire.map(line), note });
+  if (j.sumup_probe) {
+    const r = await call({ action: "sumup_probe", id: j.sumup_probe });
+    console.log("Sondage ventes :", JSON.stringify(r.inspect).slice(0, 6000));
+  }
   if (j.sumup_inspect) {
     const r = await call({ action: "sumup_inspect", id: j.sumup_inspect });
     writeFileSync("stock/sumup-inspect.json", JSON.stringify(r.inspect, null, 2) + "\n");

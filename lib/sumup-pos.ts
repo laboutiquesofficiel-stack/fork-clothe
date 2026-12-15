@@ -120,6 +120,32 @@ async function sumupGet(path: string, apiKey: string): Promise<any> {
   return res.json();
 }
 
+/** Diagnostic : teste quelles routes « ventes » (avec tailles) sont accessibles avec la clé API. */
+export async function probeSalesApi(saleId: string): Promise<unknown> {
+  const apiKey = process.env.SUMUP_API_KEY?.trim();
+  const mc = process.env.SUMUP_MERCHANT_CODE?.trim();
+  if (!apiKey || !mc) return { error: "clé absente" };
+  const sid = encodeURIComponent(saleId);
+  const paths = [
+    `/v1/merchants/${mc}/sales/${sid}`,
+    `/v1/merchants/${mc}/sales/internal/details/${sid}`,
+    `/sales/v1/${mc}/history?limit=2&timezone=Europe%2FParis`,
+    `/v1/merchants/${mc}/sales?limit=2`,
+    `/v2/merchants/${mc}/sales/${sid}`,
+    `/pos/v1beta/${mc}/receipt/${sid}`,
+    `/v1/sales/${sid}`,
+  ];
+  const out: Record<string, unknown> = {};
+  for (const path of paths) {
+    try {
+      const res = await fetch(`https://api.sumup.com${path}`, { headers: { Authorization: `Bearer ${apiKey}`, Accept: "application/json" }, signal: AbortSignal.timeout(8000) });
+      const txt = await res.text();
+      out[path.replace(mc, "MC")] = { status: res.status, body: txt.replace(/"last4Digits":"\d+"/g, "").slice(0, 400) };
+    } catch (e) { out[path.replace(mc, "MC")] = String(e); }
+  }
+  return out;
+}
+
 /** Détail brut d'une transaction (diagnostic admin) : uniquement les articles, sans données carte. */
 export async function inspectPosTransaction(id: string): Promise<unknown> {
   const apiKey = process.env.SUMUP_API_KEY?.trim();

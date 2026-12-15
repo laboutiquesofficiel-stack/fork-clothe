@@ -5,7 +5,7 @@ import { db } from "../../db/index.js";
 import { stockMovements } from "../../db/schema.js";
 import { CATALOGUE } from "../../lib/catalogue.generated.js";
 import { loadStock, moveStock, setStock } from "../../lib/stock.js";
-import { syncPosSales, inspectPosTransaction } from "../../lib/sumup-pos.js";
+import { syncPosSales, inspectPosTransaction, probeSalesApi } from "../../lib/sumup-pos.js";
 
 /**
  * Stock dans l'admin (même code d'accès que les commandes).
@@ -112,6 +112,9 @@ export default async (request: Request) => {
     } else if (action === "sumup_sync") {
       const report = await syncPosSales().catch((e) => ({ checked: 0, sold: 0, refunded: 0, unknown: [], error: e instanceof Error ? e.message : "erreur" }));
       return Response.json({ ...(await snapshot()), sumup: report }, { headers: noStore });
+    } else if (action === "sumup_probe") {
+      const id = String(body?.id ?? "").replace(/[^a-zA-Z0-9-]/g, "").slice(0, 64);
+      return Response.json({ inspect: await probeSalesApi(id) }, { headers: noStore });
     } else if (action === "sumup_inspect") {
       const id = String(body?.id ?? "").replace(/[^a-zA-Z0-9-]/g, "").slice(0, 64);
       return Response.json({ inspect: await inspectPosTransaction(id) }, { headers: noStore });
