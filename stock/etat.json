@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-15T16:34:15.874Z",
+  "maj": "2026-12-15T19:48:33.650Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -40,7 +40,7 @@
       "tailles": {
         "S": 6,
         "M": 5,
-        "L": 5,
+        "L": 4,
         "XL": 4,
         "XXL": 7,
         "3XL": 7
@@ -222,6 +222,16 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-les-boutades",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": 4,
+      "reason": "market",
+      "reference": "marché 15/12/2026",
+      "note": "Vente chalet 15/12 soir : Boutades L (noir)",
+      "createdAt": "2026-12-15T19:48:33.389Z"
+    },
     {
       "sku": "fork-authentique",
       "size": "XXL",
@@ -511,16 +521,6 @@
       "reference": null,
       "note": "Inventaire sweats 15/12 (compté au chalet)",
       "createdAt": "2026-12-15T09:32:32.033Z"
-    },
-    {
-      "sku": "fork-sweat-fada-de-toi",
-      "size": "S",
-      "delta": 4,
-      "quantityAfter": 4,
-      "reason": "count",
-      "reference": null,
-      "note": "Inventaire sweats 15/12 (compté au chalet)",
-      "createdAt": "2026-12-15T09:32:32.002Z"
     }
   ]
 }
