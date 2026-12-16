@@ -1,0 +1,7 @@
+{ "note": "Correction vente TPE 15/12 16h59 selon le cahier : Minots S + Authentique XL (et non Boutades S + Minots XL, erreur de saisie SumUp)",
+  "corrections": [
+    { "sku": "fork-les-boutades", "taille": "S", "delta": 1 },
+    { "sku": "fork-les-minots", "taille": "XL", "delta": 1 },
+    { "sku": "fork-les-minots", "taille": "S", "delta": -1 },
+    { "sku": "fork-authentique", "taille": "XL", "delta": -1 }
+  ] }
