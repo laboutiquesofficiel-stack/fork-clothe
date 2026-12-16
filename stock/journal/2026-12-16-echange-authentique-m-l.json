@@ -1,0 +1,4 @@
+{ "note": "Échange chalet 16/12 : Authentique M rendu (remis en stock), L pris ; + synchro TPE SumUp",
+  "entrees": [ { "sku": "fork-authentique", "taille": "M", "quantite": 1 } ],
+  "ventes": [ { "sku": "fork-authentique", "taille": "L", "quantite": 1 } ],
+  "sumup_sync": true }
