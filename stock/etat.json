@@ -1,13 +1,13 @@
 {
-  "maj": "2026-12-16T10:18:06.817Z",
+  "maj": "2026-12-16T10:21:07.105Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
       "tailles": {
-        "S": 6,
+        "S": 5,
         "M": 5,
         "L": 4,
-        "XL": 4,
+        "XL": 5,
         "XXL": 5,
         "3XL": 8
       }
@@ -18,7 +18,7 @@
         "S": 5,
         "M": 7,
         "L": 3,
-        "XL": 4,
+        "XL": 3,
         "XXL": 5,
         "3XL": 7
       }
@@ -38,7 +38,7 @@
     "fork-les-boutades": {
       "nom": "Les Boutades",
       "tailles": {
-        "S": 5,
+        "S": 6,
         "M": 5,
         "L": 4,
         "XL": 4,
@@ -222,6 +222,46 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-authentique",
+      "size": "XL",
+      "delta": -1,
+      "quantityAfter": 3,
+      "reason": "adjust",
+      "reference": null,
+      "note": "Correction vente TPE 15/12 16h59 selon le cahier : Minots S + Authentique XL (et non Boutades S + Minots XL, erreur de saisie SumUp)",
+      "createdAt": "2026-12-16T10:21:06.891Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "S",
+      "delta": -1,
+      "quantityAfter": 5,
+      "reason": "adjust",
+      "reference": null,
+      "note": "Correction vente TPE 15/12 16h59 selon le cahier : Minots S + Authentique XL (et non Boutades S + Minots XL, erreur de saisie SumUp)",
+      "createdAt": "2026-12-16T10:21:06.747Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "XL",
+      "delta": 1,
+      "quantityAfter": 5,
+      "reason": "adjust",
+      "reference": null,
+      "note": "Correction vente TPE 15/12 16h59 selon le cahier : Minots S + Authentique XL (et non Boutades S + Minots XL, erreur de saisie SumUp)",
+      "createdAt": "2026-12-16T10:21:06.603Z"
+    },
+    {
+      "sku": "fork-les-boutades",
+      "size": "S",
+      "delta": 1,
+      "quantityAfter": 6,
+      "reason": "adjust",
+      "reference": null,
+      "note": "Correction vente TPE 15/12 16h59 selon le cahier : Minots S + Authentique XL (et non Boutades S + Minots XL, erreur de saisie SumUp)",
+      "createdAt": "2026-12-16T10:21:06.356Z"
+    },
     {
       "sku": "fork-les-minots",
       "size": "XL",
@@ -481,46 +521,6 @@
       "reference": "sumup:df525196-c49f-4e01-82f3-ef2cdcd04147",
       "note": "Article SumUp non reconnu : T-shirt Les Minots",
       "createdAt": "2026-12-15T11:55:42.284Z"
-    },
-    {
-      "sku": "_sumup_non_reconnu",
-      "size": "",
-      "delta": -1,
-      "quantityAfter": null,
-      "reason": "market",
-      "reference": "sumup:df525196-c49f-4e01-82f3-ef2cdcd04147",
-      "note": "Article SumUp non reconnu : T-shirt L'Authentique",
-      "createdAt": "2026-12-15T11:55:42.252Z"
-    },
-    {
-      "sku": "fork-sweat-kiss-me",
-      "size": "M",
-      "delta": 0,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "KISS ME : plus de stock au chalet (15/12)",
-      "createdAt": "2026-12-15T09:45:40.146Z"
-    },
-    {
-      "sku": "fork-sweat-kiss-me",
-      "size": "S",
-      "delta": 0,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "KISS ME : plus de stock au chalet (15/12)",
-      "createdAt": "2026-12-15T09:45:40.118Z"
-    },
-    {
-      "sku": "fork-sweat-so-spicy",
-      "size": "XL",
-      "delta": 5,
-      "quantityAfter": 5,
-      "reason": "count",
-      "reference": null,
-      "note": "Inventaire sweats 15/12 (compté au chalet)",
-      "createdAt": "2026-12-15T09:32:32.263Z"
     }
   ]
 }
