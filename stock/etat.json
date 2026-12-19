@@ -1,12 +1,12 @@
 {
-  "maj": "2026-12-16T10:21:07.105Z",
+  "maj": "2026-12-19T09:42:31.021Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
       "tailles": {
         "S": 5,
         "M": 5,
-        "L": 4,
+        "L": 3,
         "XL": 5,
         "XXL": 5,
         "3XL": 8
@@ -15,11 +15,11 @@
     "fork-authentique": {
       "nom": "L'Authentique",
       "tailles": {
-        "S": 5,
-        "M": 7,
-        "L": 3,
-        "XL": 3,
-        "XXL": 5,
+        "S": 4,
+        "M": 6,
+        "L": 2,
+        "XL": 2,
+        "XXL": 4,
         "3XL": 7
       }
     },
@@ -38,10 +38,10 @@
     "fork-les-boutades": {
       "nom": "Les Boutades",
       "tailles": {
-        "S": 6,
+        "S": 5,
         "M": 5,
-        "L": 4,
-        "XL": 4,
+        "L": 3,
+        "XL": 3,
         "XXL": 7,
         "3XL": 7
       }
@@ -60,7 +60,7 @@
       "tailles": {
         "S": 0,
         "M": 0,
-        "L": 2,
+        "L": 1,
         "XL": 5
       }
     },
@@ -70,7 +70,7 @@
         "S": 0,
         "M": 0,
         "L": 0,
-        "XL": 1
+        "XL": 0
       }
     },
     "fork-sweat-fada-de-toi": {
@@ -145,7 +145,7 @@
     "fork-chaussettes-frate-vert": {
       "nom": "Fraté",
       "tailles": {
-        "Unique": 1
+        "Unique": 0
       }
     },
     "fork-chaussettes-ici-cest-le-sud-vert": {
@@ -222,6 +222,166 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "_sumup_sans_article",
+      "size": "",
+      "delta": 0,
+      "quantityAfter": null,
+      "reason": "market",
+      "reference": "sumup-vente:01a28daa-372e-7374-bb1c-ecc6ed485061",
+      "note": "Paiement SumUp sans article du catalogue (carte)",
+      "createdAt": "2026-12-19T09:40:31.349Z"
+    },
+    {
+      "sku": "fork-authentique",
+      "size": "XXL",
+      "delta": -1,
+      "quantityAfter": 4,
+      "reason": "market",
+      "reference": "sumup-vente:01a2896e-815f-718a-800d-6dd2bca75e4a",
+      "note": "Vente TPE SumUp (carte) : T-shirt L'Authentique XXL",
+      "createdAt": "2026-12-18T14:00:38.050Z"
+    },
+    {
+      "sku": "fork-les-boutades",
+      "size": "XL",
+      "delta": -1,
+      "quantityAfter": 3,
+      "reason": "market",
+      "reference": "sumup-vente:01a28934-0f1e-75f7-8f1f-61e4aea9777b",
+      "note": "Vente TPE SumUp (carte) : T-shirt Les Boutades XL",
+      "createdAt": "2026-12-18T12:50:32.233Z"
+    },
+    {
+      "sku": "fork-sweat-peuchere",
+      "size": "XL",
+      "delta": -1,
+      "quantityAfter": 0,
+      "reason": "market",
+      "reference": "sumup-vente:01a28934-0f1e-75f7-8f1f-61e4aea9777b",
+      "note": "Vente TPE SumUp (carte) : Sweat Peuchère XL",
+      "createdAt": "2026-12-18T12:50:32.219Z"
+    },
+    {
+      "sku": "_sumup_sans_article",
+      "size": "",
+      "delta": 0,
+      "quantityAfter": null,
+      "reason": "market",
+      "reference": "sumup-vente:01a288a0-5e04-768c-af15-11dc17983ed6",
+      "note": "Paiement SumUp sans article du catalogue (carte)",
+      "createdAt": "2026-12-18T10:10:31.219Z"
+    },
+    {
+      "sku": "_sumup_sans_article",
+      "size": "",
+      "delta": 0,
+      "quantityAfter": null,
+      "reason": "market",
+      "reference": "sumup-vente:01a28882-59d4-760b-85e4-6ff649a05a06",
+      "note": "Paiement SumUp sans article du catalogue (carte)",
+      "createdAt": "2026-12-18T09:40:31.357Z"
+    },
+    {
+      "sku": "fork-les-boutades",
+      "size": "S",
+      "delta": -1,
+      "quantityAfter": 5,
+      "reason": "market",
+      "reference": "sumup-vente:01a284c9-08f9-7564-863f-6471ea1f26e5",
+      "note": "Vente TPE SumUp (carte) : T-shirt Les Boutades S",
+      "createdAt": "2026-12-17T16:20:31.181Z"
+    },
+    {
+      "sku": "fork-sweat-so-spicy",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": 1,
+      "reason": "market",
+      "reference": "sumup-vente:01a2844c-592e-7029-b600-9574d8980136",
+      "note": "Vente TPE SumUp (carte) : Sweat So Spicy L",
+      "createdAt": "2026-12-17T14:00:37.712Z"
+    },
+    {
+      "sku": "fork-authentique",
+      "size": "S",
+      "delta": -1,
+      "quantityAfter": 4,
+      "reason": "market",
+      "reference": "sumup-vente:01a283a0-60c7-7781-a5d7-b6139bfae745",
+      "note": "Vente TPE SumUp (carte) : T-shirt L'Authentique S",
+      "createdAt": "2026-12-17T11:00:31.086Z"
+    },
+    {
+      "sku": "fork-authentique",
+      "size": "XL",
+      "delta": -1,
+      "quantityAfter": 2,
+      "reason": "market",
+      "reference": "sumup-vente:01a27fe4-4bd6-73d9-9be3-d289c1ab23fc",
+      "note": "Vente TPE SumUp (carte) : T-shirt L'Authentique XL",
+      "createdAt": "2026-12-16T17:30:38.967Z"
+    },
+    {
+      "sku": "fork-authentique",
+      "size": "M",
+      "delta": -1,
+      "quantityAfter": 6,
+      "reason": "market",
+      "reference": "sumup-vente:01a27fa0-0a95-7712-85b3-5ba8cb820a63",
+      "note": "Vente TPE SumUp (carte) : T-shirt L'Authentique M",
+      "createdAt": "2026-12-16T16:20:32.133Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": 3,
+      "reason": "market",
+      "reference": "sumup-vente:01a27f25-bfbe-74cd-a82f-3e381f65b1e5",
+      "note": "Vente TPE SumUp (carte) : T-shirt Les Minots L",
+      "createdAt": "2026-12-16T14:00:34.322Z"
+    },
+    {
+      "sku": "fork-authentique",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": 2,
+      "reason": "market",
+      "reference": "sumup-vente:01a27f16-6378-760b-a209-0e29f9786a35",
+      "note": "Vente TPE SumUp (carte) : T-shirt L'Authentique L",
+      "createdAt": "2026-12-16T13:50:28.361Z"
+    },
+    {
+      "sku": "fork-chaussettes-frate-vert",
+      "size": "Unique",
+      "delta": -1,
+      "quantityAfter": 0,
+      "reason": "market",
+      "reference": "sumup-vente:01a27ee0-779c-746e-b76b-0cf7fb3cdea2",
+      "note": "Vente TPE SumUp (carte) : Chaussettes pailletées Fraté vert",
+      "createdAt": "2026-12-16T12:50:33.722Z"
+    },
+    {
+      "sku": "fork-les-boutades",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": 3,
+      "reason": "market",
+      "reference": "sumup-vente:01a27edf-0148-7492-872a-8fff4c1a9238",
+      "note": "Vente TPE SumUp (carte) : T-shirt Les Boutades L",
+      "createdAt": "2026-12-16T12:50:33.506Z"
+    },
+    {
+      "sku": "_sumup_sans_article",
+      "size": "",
+      "delta": 0,
+      "quantityAfter": null,
+      "reason": "market",
+      "reference": "sumup-vente:01a27e9f-586b-733f-bc75-35ed6f9048b2",
+      "note": "Paiement SumUp sans article du catalogue (carte)",
+      "createdAt": "2026-12-16T11:40:33.049Z"
+    },
     {
       "sku": "fork-authentique",
       "size": "XL",
@@ -361,166 +521,6 @@
       "reference": "sumup:3717c554-9f3d-4b56-ac4f-1decd7756380",
       "note": "Article SumUp non reconnu : T-shirt L'Authentique",
       "createdAt": "2026-12-15T16:30:32.002Z"
-    },
-    {
-      "sku": "fork-lou-faron",
-      "size": "L",
-      "delta": 1,
-      "quantityAfter": 8,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Échange chalet 15/12 : Lou Faron L rendu (remis en stock), XL pris",
-      "createdAt": "2026-12-15T16:08:30.829Z"
-    },
-    {
-      "sku": "fork-lou-faron",
-      "size": "XL",
-      "delta": -1,
-      "quantityAfter": 4,
-      "reason": "market",
-      "reference": "marché 15/12/2026",
-      "note": "Échange chalet 15/12 : Lou Faron L rendu (remis en stock), XL pris",
-      "createdAt": "2026-12-15T16:08:30.616Z"
-    },
-    {
-      "sku": "_sumup_non_reconnu",
-      "size": "",
-      "delta": -1,
-      "quantityAfter": null,
-      "reason": "market",
-      "reference": "sumup:453c4560-8210-44cc-9420-90fd335e87c3",
-      "note": "Article SumUp non reconnu : T-shirt Les Boutades",
-      "createdAt": "2026-12-15T16:00:35.582Z"
-    },
-    {
-      "sku": "_sumup_non_reconnu",
-      "size": "",
-      "delta": -1,
-      "quantityAfter": null,
-      "reason": "market",
-      "reference": "sumup:453c4560-8210-44cc-9420-90fd335e87c3",
-      "note": "Article SumUp non reconnu : T-shirt Les Minots",
-      "createdAt": "2026-12-15T16:00:35.576Z"
-    },
-    {
-      "sku": "_sumup_non_reconnu",
-      "size": "",
-      "delta": -1,
-      "quantityAfter": null,
-      "reason": "market",
-      "reference": "sumup:453c4560-8210-44cc-9420-90fd335e87c3",
-      "note": "Article SumUp non reconnu : Chaussettes pailletées",
-      "createdAt": "2026-12-15T16:00:35.558Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "M",
-      "delta": -1,
-      "quantityAfter": 6,
-      "reason": "market",
-      "reference": "marché 15/12/2026",
-      "note": "Vente chalet 15/12 ~15h50 : Authentique M (carte TPE)",
-      "createdAt": "2026-12-15T14:55:27.080Z"
-    },
-    {
-      "sku": "_sumup_non_reconnu",
-      "size": "",
-      "delta": -1,
-      "quantityAfter": null,
-      "reason": "market",
-      "reference": "sumup:a7bb1460-171b-4abe-ab7e-16fd5067a62d",
-      "note": "Article SumUp non reconnu : T-shirt L'Authentique",
-      "createdAt": "2026-12-15T14:40:31.584Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "XXL",
-      "delta": -1,
-      "quantityAfter": 6,
-      "reason": "market",
-      "reference": "marché 15/12/2026",
-      "note": "Vente chalet 15/12 15h : Authentique 2XL",
-      "createdAt": "2026-12-15T14:00:56.096Z"
-    },
-    {
-      "sku": "_sumup_non_reconnu",
-      "size": "",
-      "delta": -1,
-      "quantityAfter": null,
-      "reason": "market",
-      "reference": "sumup:44757228-3d0e-482d-a616-76b28163a9f6",
-      "note": "Article SumUp non reconnu : T-shirt L'Authentique",
-      "createdAt": "2026-12-15T14:00:35.907Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "L",
-      "delta": -1,
-      "quantityAfter": 4,
-      "reason": "market",
-      "reference": "marché 15/12/2026",
-      "note": "Échange chalet 15/12 : cliente rend un Boutades L Madana (impression ratée, vendu 20 €, non remis en stock) et prend un Authentique L (+10 € espèces)",
-      "createdAt": "2026-12-15T13:50:23.898Z"
-    },
-    {
-      "sku": "_sumup_non_reconnu",
-      "size": "",
-      "delta": -1,
-      "quantityAfter": null,
-      "reason": "market",
-      "reference": "sumup:a4006cb6-3f5e-4911-946c-d0158a761573",
-      "note": "Article SumUp non reconnu : Montant personnalisé",
-      "createdAt": "2026-12-15T13:00:35.116Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "XL",
-      "delta": -1,
-      "quantityAfter": 4,
-      "reason": "market",
-      "reference": "marché 15/12/2026",
-      "note": "Vente chalet 15/12 après-midi : Boutades XL (espèces)",
-      "createdAt": "2026-12-15T12:58:54.447Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "L",
-      "delta": -1,
-      "quantityAfter": 4,
-      "reason": "market",
-      "reference": "marché 15/12/2026",
-      "note": "Ventes chalet 15/12 midi (TPE 12h54 : Authentique XL + Minots XL ; espèces : Minots L)",
-      "createdAt": "2026-12-15T12:07:00.952Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "XL",
-      "delta": -1,
-      "quantityAfter": 6,
-      "reason": "market",
-      "reference": "marché 15/12/2026",
-      "note": "Ventes chalet 15/12 midi (TPE 12h54 : Authentique XL + Minots XL ; espèces : Minots L)",
-      "createdAt": "2026-12-15T12:07:00.918Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "XL",
-      "delta": -1,
-      "quantityAfter": 4,
-      "reason": "market",
-      "reference": "marché 15/12/2026",
-      "note": "Ventes chalet 15/12 midi (TPE 12h54 : Authentique XL + Minots XL ; espèces : Minots L)",
-      "createdAt": "2026-12-15T12:07:00.866Z"
-    },
-    {
-      "sku": "_sumup_non_reconnu",
-      "size": "",
-      "delta": -1,
-      "quantityAfter": null,
-      "reason": "market",
-      "reference": "sumup:df525196-c49f-4e01-82f3-ef2cdcd04147",
-      "note": "Article SumUp non reconnu : T-shirt Les Minots",
-      "createdAt": "2026-12-15T11:55:42.284Z"
     }
   ]
 }
