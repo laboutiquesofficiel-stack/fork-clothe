@@ -1,0 +1,12 @@
+{ "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
+  "ventes": [
+    { "sku": "fork-les-minots", "taille": "XXL", "quantite": 1 },
+    { "sku": "fork-les-minots", "taille": "XL", "quantite": 1 },
+    { "sku": "fork-les-minots", "taille": "L", "quantite": 1 },
+    { "sku": "fork-les-minots", "taille": "M", "quantite": 1 },
+    { "sku": "fork-les-minots", "taille": "S", "quantite": 1 },
+    { "sku": "fork-les-boutades", "taille": "S", "quantite": 1 },
+    { "sku": "fork-chaussettes-la-mer-et-toi-bleu-ciel", "taille": "Unique", "quantite": 1 },
+    { "sku": "fork-authentique", "taille": "L", "quantite": 1 },
+    { "sku": "fork-les-boutades", "taille": "3XL", "quantite": 1 }
+  ] }
