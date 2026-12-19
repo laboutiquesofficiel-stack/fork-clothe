@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-19T11:17:37.818Z",
+  "maj": "2026-12-19T11:18:28.929Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -76,7 +76,7 @@
     "fork-sweat-fada-de-toi": {
       "nom": "Fada de toi",
       "tailles": {
-        "S": 4,
+        "S": 3,
         "M": 0,
         "L": 0,
         "XL": 4
@@ -222,6 +222,16 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-sweat-fada-de-toi",
+      "size": "S",
+      "delta": -1,
+      "quantityAfter": 3,
+      "reason": "market",
+      "reference": "marché 19/12/2026",
+      "note": "Vente carte 160 € du 19/12 : sweat Fada de toi S",
+      "createdAt": "2026-12-19T11:18:28.776Z"
+    },
     {
       "sku": "fork-les-boutades",
       "size": "S",
@@ -511,16 +521,6 @@
       "reference": "sumup-vente:01a28934-0f1e-75f7-8f1f-61e4aea9777b",
       "note": "Vente TPE SumUp (carte) : T-shirt Les Boutades XL",
       "createdAt": "2026-12-18T12:50:32.233Z"
-    },
-    {
-      "sku": "fork-sweat-peuchere",
-      "size": "XL",
-      "delta": -1,
-      "quantityAfter": 0,
-      "reason": "market",
-      "reference": "sumup-vente:01a28934-0f1e-75f7-8f1f-61e4aea9777b",
-      "note": "Vente TPE SumUp (carte) : Sweat Peuchère XL",
-      "createdAt": "2026-12-18T12:50:32.219Z"
     }
   ]
 }
