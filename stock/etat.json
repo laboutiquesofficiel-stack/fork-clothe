@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-19T11:18:28.929Z",
+  "maj": "2026-12-19T11:21:56.228Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -85,13 +85,13 @@
     "fork-chaussettes-mon-soleil-bordeaux": {
       "nom": "Mon Soleil",
       "tailles": {
-        "Unique": 1
+        "Unique": 0
       }
     },
     "fork-chaussettes-boulegue-bordeaux": {
       "nom": "Boulègue",
       "tailles": {
-        "Unique": 1
+        "Unique": 0
       }
     },
     "fork-chaussettes-83-beige": {
@@ -222,6 +222,26 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-chaussettes-boulegue-bordeaux",
+      "size": "Unique",
+      "delta": -1,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : tout vendu, rupture totale (19/12)",
+      "createdAt": "2026-12-19T11:21:55.949Z"
+    },
+    {
+      "sku": "fork-chaussettes-mon-soleil-bordeaux",
+      "size": "Unique",
+      "delta": -1,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Chaussettes : tout vendu, rupture totale (19/12)",
+      "createdAt": "2026-12-19T11:21:55.940Z"
+    },
     {
       "sku": "fork-sweat-fada-de-toi",
       "size": "S",
@@ -501,26 +521,6 @@
       "reference": "sumup-vente:01a28daa-372e-7374-bb1c-ecc6ed485061",
       "note": "Paiement SumUp sans article du catalogue (carte)",
       "createdAt": "2026-12-19T09:40:31.349Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "XXL",
-      "delta": -1,
-      "quantityAfter": 4,
-      "reason": "market",
-      "reference": "sumup-vente:01a2896e-815f-718a-800d-6dd2bca75e4a",
-      "note": "Vente TPE SumUp (carte) : T-shirt L'Authentique XXL",
-      "createdAt": "2026-12-18T14:00:38.050Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "XL",
-      "delta": -1,
-      "quantityAfter": 3,
-      "reason": "market",
-      "reference": "sumup-vente:01a28934-0f1e-75f7-8f1f-61e4aea9777b",
-      "note": "Vente TPE SumUp (carte) : T-shirt Les Boutades XL",
-      "createdAt": "2026-12-18T12:50:32.233Z"
     }
   ]
 }
