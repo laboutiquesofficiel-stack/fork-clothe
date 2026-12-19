@@ -1,13 +1,13 @@
 {
-  "maj": "2026-12-19T11:10:53.523Z",
+  "maj": "2026-12-19T11:17:37.818Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
       "tailles": {
-        "S": 3,
+        "S": 4,
         "M": 4,
         "L": 1,
-        "XL": 2,
+        "XL": 1,
         "XXL": 4,
         "3XL": 8
       }
@@ -38,10 +38,10 @@
     "fork-les-boutades": {
       "nom": "Les Boutades",
       "tailles": {
-        "S": 3,
+        "S": 2,
         "M": 4,
         "L": 2,
-        "XL": 0,
+        "XL": 1,
         "XXL": 7,
         "3XL": 6
       }
@@ -222,6 +222,46 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-les-boutades",
+      "size": "S",
+      "delta": -1,
+      "quantityAfter": 2,
+      "reason": "adjust",
+      "reference": null,
+      "note": "Correction vente carte 160 € du 19/12 (Jour 23) : Minots XL + Boutades S (et non Minots S + Boutades XL, inversion à la saisie SumUp)",
+      "createdAt": "2026-12-19T11:17:37.623Z"
+    },
+    {
+      "sku": "fork-les-boutades",
+      "size": "XL",
+      "delta": 1,
+      "quantityAfter": 1,
+      "reason": "adjust",
+      "reference": null,
+      "note": "Correction vente carte 160 € du 19/12 (Jour 23) : Minots XL + Boutades S (et non Minots S + Boutades XL, inversion à la saisie SumUp)",
+      "createdAt": "2026-12-19T11:17:37.463Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "XL",
+      "delta": -1,
+      "quantityAfter": 1,
+      "reason": "adjust",
+      "reference": null,
+      "note": "Correction vente carte 160 € du 19/12 (Jour 23) : Minots XL + Boutades S (et non Minots S + Boutades XL, inversion à la saisie SumUp)",
+      "createdAt": "2026-12-19T11:17:37.305Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "S",
+      "delta": 1,
+      "quantityAfter": 4,
+      "reason": "adjust",
+      "reference": null,
+      "note": "Correction vente carte 160 € du 19/12 (Jour 23) : Minots XL + Boutades S (et non Minots S + Boutades XL, inversion à la saisie SumUp)",
+      "createdAt": "2026-12-19T11:17:37.086Z"
+    },
     {
       "sku": "fork-chaussettes-logo-fork-bleu-roi",
       "size": "Unique",
@@ -481,46 +521,6 @@
       "reference": "sumup-vente:01a28934-0f1e-75f7-8f1f-61e4aea9777b",
       "note": "Vente TPE SumUp (carte) : Sweat Peuchère XL",
       "createdAt": "2026-12-18T12:50:32.219Z"
-    },
-    {
-      "sku": "_sumup_sans_article",
-      "size": "",
-      "delta": 0,
-      "quantityAfter": null,
-      "reason": "market",
-      "reference": "sumup-vente:01a288a0-5e04-768c-af15-11dc17983ed6",
-      "note": "Paiement SumUp sans article du catalogue (carte)",
-      "createdAt": "2026-12-18T10:10:31.219Z"
-    },
-    {
-      "sku": "_sumup_sans_article",
-      "size": "",
-      "delta": 0,
-      "quantityAfter": null,
-      "reason": "market",
-      "reference": "sumup-vente:01a28882-59d4-760b-85e4-6ff649a05a06",
-      "note": "Paiement SumUp sans article du catalogue (carte)",
-      "createdAt": "2026-12-18T09:40:31.357Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "S",
-      "delta": -1,
-      "quantityAfter": 5,
-      "reason": "market",
-      "reference": "sumup-vente:01a284c9-08f9-7564-863f-6471ea1f26e5",
-      "note": "Vente TPE SumUp (carte) : T-shirt Les Boutades S",
-      "createdAt": "2026-12-17T16:20:31.181Z"
-    },
-    {
-      "sku": "fork-sweat-so-spicy",
-      "size": "L",
-      "delta": -1,
-      "quantityAfter": 1,
-      "reason": "market",
-      "reference": "sumup-vente:01a2844c-592e-7029-b600-9574d8980136",
-      "note": "Vente TPE SumUp (carte) : Sweat So Spicy L",
-      "createdAt": "2026-12-17T14:00:37.712Z"
     }
   ]
 }
