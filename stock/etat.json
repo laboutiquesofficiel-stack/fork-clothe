@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-19T09:45:54.578Z",
+  "maj": "2026-12-19T09:54:05.331Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -17,7 +17,7 @@
       "tailles": {
         "S": 4,
         "M": 6,
-        "L": 1,
+        "L": 0,
         "XL": 2,
         "XXL": 4,
         "3XL": 7
@@ -222,6 +222,16 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-authentique",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": 0,
+      "reason": "adjust",
+      "reference": null,
+      "note": "Correction 19/12 : plus aucune Authentique L au stand (comptage Matisse)",
+      "createdAt": "2026-12-19T09:54:05.011Z"
+    },
     {
       "sku": "fork-les-boutades",
       "size": "3XL",
@@ -511,16 +521,6 @@
       "reference": null,
       "note": "Correction vente TPE 15/12 16h59 selon le cahier : Minots S + Authentique XL (et non Boutades S + Minots XL, erreur de saisie SumUp)",
       "createdAt": "2026-12-16T10:21:06.356Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "XL",
-      "delta": -1,
-      "quantityAfter": 4,
-      "reason": "market",
-      "reference": "sumup-vente:01a27e5a-4cd3-7297-ace5-63f21776082e",
-      "note": "Vente TPE SumUp (carte) : T-shirt Les Minots XL",
-      "createdAt": "2026-12-16T10:18:06.608Z"
     }
   ]
 }
