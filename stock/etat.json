@@ -1,14 +1,14 @@
 {
-  "maj": "2026-12-19T09:42:31.021Z",
+  "maj": "2026-12-19T09:45:54.578Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
       "tailles": {
-        "S": 5,
-        "M": 5,
-        "L": 3,
-        "XL": 5,
-        "XXL": 5,
+        "S": 4,
+        "M": 4,
+        "L": 2,
+        "XL": 4,
+        "XXL": 4,
         "3XL": 8
       }
     },
@@ -17,7 +17,7 @@
       "tailles": {
         "S": 4,
         "M": 6,
-        "L": 2,
+        "L": 1,
         "XL": 2,
         "XXL": 4,
         "3XL": 7
@@ -38,12 +38,12 @@
     "fork-les-boutades": {
       "nom": "Les Boutades",
       "tailles": {
-        "S": 5,
+        "S": 4,
         "M": 5,
         "L": 3,
         "XL": 3,
         "XXL": 7,
-        "3XL": 7
+        "3XL": 6
       }
     },
     "fork-sweat-kiss-me": {
@@ -115,7 +115,7 @@
     "fork-chaussettes-la-mer-et-toi-bleu-ciel": {
       "nom": "La mer et toi",
       "tailles": {
-        "Unique": 1
+        "Unique": 0
       }
     },
     "fork-chaussettes-toulon-bleu-ciel": {
@@ -222,6 +222,96 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-les-boutades",
+      "size": "3XL",
+      "delta": -1,
+      "quantityAfter": 6,
+      "reason": "market",
+      "reference": "marché 19/12/2026",
+      "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
+      "createdAt": "2026-12-19T09:45:54.431Z"
+    },
+    {
+      "sku": "fork-authentique",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": 1,
+      "reason": "market",
+      "reference": "marché 19/12/2026",
+      "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
+      "createdAt": "2026-12-19T09:45:54.396Z"
+    },
+    {
+      "sku": "fork-chaussettes-la-mer-et-toi-bleu-ciel",
+      "size": "Unique",
+      "delta": -1,
+      "quantityAfter": 0,
+      "reason": "market",
+      "reference": "marché 19/12/2026",
+      "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
+      "createdAt": "2026-12-19T09:45:54.360Z"
+    },
+    {
+      "sku": "fork-les-boutades",
+      "size": "S",
+      "delta": -1,
+      "quantityAfter": 4,
+      "reason": "market",
+      "reference": "marché 19/12/2026",
+      "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
+      "createdAt": "2026-12-19T09:45:54.325Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "S",
+      "delta": -1,
+      "quantityAfter": 4,
+      "reason": "market",
+      "reference": "marché 19/12/2026",
+      "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
+      "createdAt": "2026-12-19T09:45:54.282Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "M",
+      "delta": -1,
+      "quantityAfter": 4,
+      "reason": "market",
+      "reference": "marché 19/12/2026",
+      "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
+      "createdAt": "2026-12-19T09:45:54.242Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": 2,
+      "reason": "market",
+      "reference": "marché 19/12/2026",
+      "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
+      "createdAt": "2026-12-19T09:45:54.205Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "XL",
+      "delta": -1,
+      "quantityAfter": 4,
+      "reason": "market",
+      "reference": "marché 19/12/2026",
+      "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
+      "createdAt": "2026-12-19T09:45:54.171Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "XXL",
+      "delta": -1,
+      "quantityAfter": 4,
+      "reason": "market",
+      "reference": "marché 19/12/2026",
+      "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
+      "createdAt": "2026-12-19T09:45:54.109Z"
+    },
     {
       "sku": "_sumup_sans_article",
       "size": "",
@@ -431,96 +521,6 @@
       "reference": "sumup-vente:01a27e5a-4cd3-7297-ace5-63f21776082e",
       "note": "Vente TPE SumUp (carte) : T-shirt Les Minots XL",
       "createdAt": "2026-12-16T10:18:06.608Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "M",
-      "delta": 1,
-      "quantityAfter": 7,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Échange chalet 16/12 : Authentique M rendu (remis en stock), L pris ; + synchro TPE SumUp",
-      "createdAt": "2026-12-16T10:18:05.567Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "L",
-      "delta": -1,
-      "quantityAfter": 3,
-      "reason": "market",
-      "reference": "marché 16/12/2026",
-      "note": "Échange chalet 16/12 : Authentique M rendu (remis en stock), L pris ; + synchro TPE SumUp",
-      "createdAt": "2026-12-16T10:18:05.357Z"
-    },
-    {
-      "sku": "fork-chaussettes-83-gris",
-      "size": "Unique",
-      "delta": -1,
-      "quantityAfter": 0,
-      "reason": "market",
-      "reference": "marché 15/12/2026",
-      "note": "Vente TPE 15/12 16h59 (carte, TAAA73SLS64) relevée dans SumUp : Boutades S + Minots XL + chaussettes 83 gris",
-      "createdAt": "2026-12-15T21:45:19.927Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "XL",
-      "delta": -1,
-      "quantityAfter": 5,
-      "reason": "market",
-      "reference": "marché 15/12/2026",
-      "note": "Vente TPE 15/12 16h59 (carte, TAAA73SLS64) relevée dans SumUp : Boutades S + Minots XL + chaussettes 83 gris",
-      "createdAt": "2026-12-15T21:45:19.880Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "S",
-      "delta": -1,
-      "quantityAfter": 5,
-      "reason": "market",
-      "reference": "marché 15/12/2026",
-      "note": "Vente TPE 15/12 16h59 (carte, TAAA73SLS64) relevée dans SumUp : Boutades S + Minots XL + chaussettes 83 gris",
-      "createdAt": "2026-12-15T21:45:19.831Z"
-    },
-    {
-      "sku": "_sumup_non_reconnu",
-      "size": "",
-      "delta": -1,
-      "quantityAfter": null,
-      "reason": "market",
-      "reference": "sumup:80334264-ff8c-48f3-be3b-45d2c4d005ec",
-      "note": "Article SumUp non reconnu : T-shirt Les Boutades",
-      "createdAt": "2026-12-15T19:50:29.254Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "L",
-      "delta": -1,
-      "quantityAfter": 4,
-      "reason": "market",
-      "reference": "marché 15/12/2026",
-      "note": "Vente chalet 15/12 soir : Boutades L (noir)",
-      "createdAt": "2026-12-15T19:48:33.389Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "XXL",
-      "delta": -1,
-      "quantityAfter": 5,
-      "reason": "market",
-      "reference": "marché 15/12/2026",
-      "note": "Vente chalet 15/12 ~17h30 : Authentique 2XL",
-      "createdAt": "2026-12-15T16:34:15.564Z"
-    },
-    {
-      "sku": "_sumup_non_reconnu",
-      "size": "",
-      "delta": -1,
-      "quantityAfter": null,
-      "reason": "market",
-      "reference": "sumup:3717c554-9f3d-4b56-ac4f-1decd7756380",
-      "note": "Article SumUp non reconnu : T-shirt L'Authentique",
-      "createdAt": "2026-12-15T16:30:32.002Z"
     }
   ]
 }
