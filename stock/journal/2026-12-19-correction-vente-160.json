@@ -1,0 +1,7 @@
+{ "note": "Correction vente carte 160 € du 19/12 (Jour 23) : Minots XL + Boutades S (et non Minots S + Boutades XL, inversion à la saisie SumUp)",
+  "corrections": [
+    { "sku": "fork-les-minots", "taille": "S", "delta": 1 },
+    { "sku": "fork-les-minots", "taille": "XL", "delta": -1 },
+    { "sku": "fork-les-boutades", "taille": "XL", "delta": 1 },
+    { "sku": "fork-les-boutades", "taille": "S", "delta": -1 }
+  ] }
