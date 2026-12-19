@@ -1,0 +1,15 @@
+{ "note": "Inventaire stand 19/12 (comptage Matisse) S/M/L/XL ; XXL, 3XL et Lou Faron inchangés",
+  "inventaire": [
+    { "sku": "fork-authentique", "taille": "S", "quantite": 4 },
+    { "sku": "fork-authentique", "taille": "M", "quantite": 3 },
+    { "sku": "fork-authentique", "taille": "L", "quantite": 0 },
+    { "sku": "fork-authentique", "taille": "XL", "quantite": 3 },
+    { "sku": "fork-les-minots", "taille": "S", "quantite": 4 },
+    { "sku": "fork-les-minots", "taille": "M", "quantite": 4 },
+    { "sku": "fork-les-minots", "taille": "L", "quantite": 1 },
+    { "sku": "fork-les-minots", "taille": "XL", "quantite": 2 },
+    { "sku": "fork-les-boutades", "taille": "S", "quantite": 3 },
+    { "sku": "fork-les-boutades", "taille": "M", "quantite": 4 },
+    { "sku": "fork-les-boutades", "taille": "L", "quantite": 2 },
+    { "sku": "fork-les-boutades", "taille": "XL", "quantite": 1 }
+  ] }
