@@ -1,0 +1,2 @@
+{ "note": "Correction 19/12 : plus aucune Authentique L au stand (comptage Matisse)",
+  "corrections": [ { "sku": "fork-authentique", "taille": "L", "delta": -1 } ] }
