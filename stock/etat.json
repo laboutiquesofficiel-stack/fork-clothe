@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-19T11:21:56.228Z",
+  "maj": "2026-12-20T10:17:42.565Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -26,11 +26,11 @@
     "fork-lou-faron": {
       "nom": "Lou Faron",
       "tailles": {
-        "XS": 4,
+        "XS": 3,
         "S": 4,
         "M": 5,
         "L": 8,
-        "XL": 4,
+        "XL": 3,
         "XXL": 5,
         "3XL": 5
       }
@@ -39,9 +39,9 @@
       "nom": "Les Boutades",
       "tailles": {
         "S": 2,
-        "M": 4,
-        "L": 2,
-        "XL": 1,
+        "M": 3,
+        "L": 0,
+        "XL": 0,
         "XXL": 7,
         "3XL": 6
       }
@@ -222,6 +222,76 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-les-boutades",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": 0,
+      "reason": "market",
+      "reference": "sumup-vente:01a28fe5-7142-73ef-bbf6-8fc35bc8da35",
+      "note": "Vente TPE SumUp (carte) : T-shirt Les Boutades L",
+      "createdAt": "2026-12-19T20:10:28.899Z"
+    },
+    {
+      "sku": "fork-lou-faron",
+      "size": "XL",
+      "delta": -1,
+      "quantityAfter": 3,
+      "reason": "market",
+      "reference": "sumup-vente:01a28fcd-7f07-7570-b5b3-2e28b9945e64",
+      "note": "Vente TPE SumUp (carte) : T-shirt Lou Faron XL",
+      "createdAt": "2026-12-19T19:40:29.756Z"
+    },
+    {
+      "sku": "fork-les-boutades",
+      "size": "XL",
+      "delta": -1,
+      "quantityAfter": 0,
+      "reason": "market",
+      "reference": "sumup-vente:01a28fcd-7f07-7570-b5b3-2e28b9945e64",
+      "note": "Vente TPE SumUp (carte) : T-shirt Les Boutades XL",
+      "createdAt": "2026-12-19T19:40:29.743Z"
+    },
+    {
+      "sku": "fork-les-boutades",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": 1,
+      "reason": "market",
+      "reference": "sumup-vente:01a28fa9-0d90-73e4-90db-354609f3c572",
+      "note": "Vente TPE SumUp (carte) : T-shirt Les Boutades L",
+      "createdAt": "2026-12-19T19:00:31.839Z"
+    },
+    {
+      "sku": "fork-les-boutades",
+      "size": "M",
+      "delta": -1,
+      "quantityAfter": 3,
+      "reason": "market",
+      "reference": "sumup-vente:01a28edb-a864-735d-86db-cd8804defe5b",
+      "note": "Vente TPE SumUp (carte) : T-shirt Les Boutades M",
+      "createdAt": "2026-12-19T15:20:28.871Z"
+    },
+    {
+      "sku": "fork-lou-faron",
+      "size": "XS",
+      "delta": -1,
+      "quantityAfter": 3,
+      "reason": "market",
+      "reference": "sumup-vente:01a28e9a-dd55-754e-aec7-e45eb2012687",
+      "note": "Vente TPE SumUp (carte) : T-shirt Lou Faron XS",
+      "createdAt": "2026-12-19T14:10:30.370Z"
+    },
+    {
+      "sku": "_sumup_non_reconnu",
+      "size": "",
+      "delta": -1,
+      "quantityAfter": null,
+      "reason": "market",
+      "reference": "sumup-vente:01a28e9a-dd55-754e-aec7-e45eb2012687",
+      "note": "Article SumUp non reconnu : Bonnet FORK",
+      "createdAt": "2026-12-19T14:10:30.333Z"
+    },
     {
       "sku": "fork-chaussettes-boulegue-bordeaux",
       "size": "Unique",
@@ -451,76 +521,6 @@
       "reference": "marché 19/12/2026",
       "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
       "createdAt": "2026-12-19T09:45:54.360Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "S",
-      "delta": -1,
-      "quantityAfter": 4,
-      "reason": "market",
-      "reference": "marché 19/12/2026",
-      "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
-      "createdAt": "2026-12-19T09:45:54.325Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "S",
-      "delta": -1,
-      "quantityAfter": 4,
-      "reason": "market",
-      "reference": "marché 19/12/2026",
-      "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
-      "createdAt": "2026-12-19T09:45:54.282Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "M",
-      "delta": -1,
-      "quantityAfter": 4,
-      "reason": "market",
-      "reference": "marché 19/12/2026",
-      "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
-      "createdAt": "2026-12-19T09:45:54.242Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "L",
-      "delta": -1,
-      "quantityAfter": 2,
-      "reason": "market",
-      "reference": "marché 19/12/2026",
-      "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
-      "createdAt": "2026-12-19T09:45:54.205Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "XL",
-      "delta": -1,
-      "quantityAfter": 4,
-      "reason": "market",
-      "reference": "marché 19/12/2026",
-      "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
-      "createdAt": "2026-12-19T09:45:54.171Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "XXL",
-      "delta": -1,
-      "quantityAfter": 4,
-      "reason": "market",
-      "reference": "marché 19/12/2026",
-      "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
-      "createdAt": "2026-12-19T09:45:54.109Z"
-    },
-    {
-      "sku": "_sumup_sans_article",
-      "size": "",
-      "delta": 0,
-      "quantityAfter": null,
-      "reason": "market",
-      "reference": "sumup-vente:01a28daa-372e-7374-bb1c-ecc6ed485061",
-      "note": "Paiement SumUp sans article du catalogue (carte)",
-      "createdAt": "2026-12-19T09:40:31.349Z"
     }
   ]
 }
