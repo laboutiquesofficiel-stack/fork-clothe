@@ -1,0 +1,5 @@
+{ "note": "Comptage stand 20/12 : Boutades M 2 (la vente espèces du Jour 23 était une M), L 0, XL 0",
+  "inventaire": [
+    { "sku": "fork-les-boutades", "taille": "M", "quantite": 2 },
+    { "sku": "fork-les-boutades", "taille": "L", "quantite": 0 },
+    { "sku": "fork-les-boutades", "taille": "XL", "quantite": 0 } ] }
