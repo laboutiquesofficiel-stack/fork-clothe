@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-20T10:18:09.094Z",
+  "maj": "2026-12-20T10:20:13.386Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -39,7 +39,7 @@
       "nom": "Les Boutades",
       "tailles": {
         "S": 2,
-        "M": 3,
+        "M": 2,
         "L": 0,
         "XL": 0,
         "XXL": 7,
@@ -222,6 +222,16 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-les-boutades",
+      "size": "M",
+      "delta": -1,
+      "quantityAfter": 2,
+      "reason": "count",
+      "reference": null,
+      "note": "Comptage stand 20/12 : Boutades M 2 (la vente espèces du Jour 23 était une M), L 0, XL 0",
+      "createdAt": "2026-12-20T10:20:13.203Z"
+    },
     {
       "sku": "fork-authentique",
       "size": "M",
@@ -511,16 +521,6 @@
       "reference": "marché 19/12/2026",
       "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
       "createdAt": "2026-12-19T09:45:54.431Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "L",
-      "delta": -1,
-      "quantityAfter": 1,
-      "reason": "market",
-      "reference": "marché 19/12/2026",
-      "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
-      "createdAt": "2026-12-19T09:45:54.396Z"
     }
   ]
 }
