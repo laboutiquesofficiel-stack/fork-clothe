@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-20T10:17:42.565Z",
+  "maj": "2026-12-20T10:18:09.094Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -16,7 +16,7 @@
       "nom": "L'Authentique",
       "tailles": {
         "S": 4,
-        "M": 3,
+        "M": 2,
         "L": 0,
         "XL": 3,
         "XXL": 4,
@@ -222,6 +222,16 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-authentique",
+      "size": "M",
+      "delta": -1,
+      "quantityAfter": 2,
+      "reason": "market",
+      "reference": "marché 20/12/2026",
+      "note": "Espèces Jour 23 (19/12) : Authentique M (Boutades L en attente de vérification : déjà 0 en stock après les 2 ventes carte)",
+      "createdAt": "2026-12-20T10:18:08.934Z"
+    },
     {
       "sku": "fork-les-boutades",
       "size": "L",
@@ -511,16 +521,6 @@
       "reference": "marché 19/12/2026",
       "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
       "createdAt": "2026-12-19T09:45:54.396Z"
-    },
-    {
-      "sku": "fork-chaussettes-la-mer-et-toi-bleu-ciel",
-      "size": "Unique",
-      "delta": -1,
-      "quantityAfter": 0,
-      "reason": "market",
-      "reference": "marché 19/12/2026",
-      "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
-      "createdAt": "2026-12-19T09:45:54.360Z"
     }
   ]
 }
