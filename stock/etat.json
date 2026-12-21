@@ -1,12 +1,12 @@
 {
-  "maj": "2026-12-20T10:20:13.386Z",
+  "maj": "2026-12-21T09:37:40.272Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
       "tailles": {
         "S": 4,
         "M": 4,
-        "L": 1,
+        "L": 0,
         "XL": 1,
         "XXL": 4,
         "3XL": 8
@@ -16,11 +16,11 @@
       "nom": "L'Authentique",
       "tailles": {
         "S": 4,
-        "M": 2,
+        "M": 1,
         "L": 0,
-        "XL": 3,
+        "XL": 2,
         "XXL": 4,
-        "3XL": 7
+        "3XL": 6
       }
     },
     "fork-lou-faron": {
@@ -29,7 +29,7 @@
         "XS": 3,
         "S": 4,
         "M": 5,
-        "L": 8,
+        "L": 7,
         "XL": 3,
         "XXL": 5,
         "3XL": 5
@@ -38,8 +38,8 @@
     "fork-les-boutades": {
       "nom": "Les Boutades",
       "tailles": {
-        "S": 2,
-        "M": 2,
+        "S": 1,
+        "M": 0,
         "L": 0,
         "XL": 0,
         "XXL": 7,
@@ -52,7 +52,7 @@
         "S": 0,
         "M": 0,
         "L": 0,
-        "XL": 0
+        "XL": -1
       }
     },
     "fork-sweat-so-spicy": {
@@ -222,6 +222,86 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-sweat-kiss-me",
+      "size": "XL",
+      "delta": -1,
+      "quantityAfter": -1,
+      "reason": "market",
+      "reference": "sumup-vente:01a2947d-d049-765e-88d1-fac845426c89",
+      "note": "Vente TPE SumUp (carte) : Sweat Kiss me by the sea XL",
+      "createdAt": "2026-12-20T17:30:29.851Z"
+    },
+    {
+      "sku": "fork-authentique",
+      "size": "3XL",
+      "delta": -1,
+      "quantityAfter": 6,
+      "reason": "market",
+      "reference": "sumup-vente:01a29451-0414-77c3-b08d-4370510b9456",
+      "note": "Vente TPE SumUp (carte) : T-shirt L'Authentique 3XL",
+      "createdAt": "2026-12-20T16:40:32.338Z"
+    },
+    {
+      "sku": "fork-authentique",
+      "size": "M",
+      "delta": -1,
+      "quantityAfter": 1,
+      "reason": "market",
+      "reference": "sumup-vente:01a293ee-4b45-765b-ab40-62f4608b3dbc",
+      "note": "Vente TPE SumUp (carte) : T-shirt L'Authentique M",
+      "createdAt": "2026-12-20T14:50:32.497Z"
+    },
+    {
+      "sku": "fork-authentique",
+      "size": "XL",
+      "delta": -1,
+      "quantityAfter": 2,
+      "reason": "market",
+      "reference": "sumup-vente:01a293d6-a263-77cd-9b69-0d2d08119d5d",
+      "note": "Vente TPE SumUp (carte) : T-shirt L'Authentique XL",
+      "createdAt": "2026-12-20T14:30:36.642Z"
+    },
+    {
+      "sku": "fork-les-boutades",
+      "size": "M",
+      "delta": -2,
+      "quantityAfter": 0,
+      "reason": "market",
+      "reference": "sumup-vente:01a2935a-31d9-7356-82af-4ca4cac888dd",
+      "note": "Vente TPE SumUp (carte) : T-shirt Les Boutades M",
+      "createdAt": "2026-12-20T12:10:28.171Z"
+    },
+    {
+      "sku": "fork-lou-faron",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": 7,
+      "reason": "market",
+      "reference": "sumup-vente:01a29359-f41e-74e2-b2e2-d2fb14d14b82",
+      "note": "Vente TPE SumUp (carte) : T-shirt Lou Faron L",
+      "createdAt": "2026-12-20T12:10:27.949Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": 0,
+      "reason": "market",
+      "reference": "sumup-vente:01a29359-f41e-74e2-b2e2-d2fb14d14b82",
+      "note": "Vente TPE SumUp (carte) : T-shirt Les Minots L",
+      "createdAt": "2026-12-20T12:10:27.934Z"
+    },
+    {
+      "sku": "fork-les-boutades",
+      "size": "S",
+      "delta": -1,
+      "quantityAfter": 1,
+      "reason": "market",
+      "reference": "sumup-vente:01a2933e-3db4-750c-8b61-0b2343a30b1c",
+      "note": "Vente TPE SumUp (carte) : T-shirt Les Boutades S",
+      "createdAt": "2026-12-20T11:40:29.215Z"
+    },
     {
       "sku": "fork-les-boutades",
       "size": "M",
@@ -441,86 +521,6 @@
       "reference": null,
       "note": "Inventaire stand 19/12 (comptage Matisse) S/M/L/XL ; XXL, 3XL et Lou Faron inchangés",
       "createdAt": "2026-12-19T10:11:56.432Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "M",
-      "delta": -1,
-      "quantityAfter": 4,
-      "reason": "count",
-      "reference": null,
-      "note": "Inventaire stand 19/12 (comptage Matisse) S/M/L/XL ; XXL, 3XL et Lou Faron inchangés",
-      "createdAt": "2026-12-19T10:11:56.413Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "S",
-      "delta": -1,
-      "quantityAfter": 3,
-      "reason": "count",
-      "reference": null,
-      "note": "Inventaire stand 19/12 (comptage Matisse) S/M/L/XL ; XXL, 3XL et Lou Faron inchangés",
-      "createdAt": "2026-12-19T10:11:56.390Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "XL",
-      "delta": -2,
-      "quantityAfter": 2,
-      "reason": "count",
-      "reference": null,
-      "note": "Inventaire stand 19/12 (comptage Matisse) S/M/L/XL ; XXL, 3XL et Lou Faron inchangés",
-      "createdAt": "2026-12-19T10:11:56.372Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "L",
-      "delta": -1,
-      "quantityAfter": 1,
-      "reason": "count",
-      "reference": null,
-      "note": "Inventaire stand 19/12 (comptage Matisse) S/M/L/XL ; XXL, 3XL et Lou Faron inchangés",
-      "createdAt": "2026-12-19T10:11:56.351Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "XL",
-      "delta": 1,
-      "quantityAfter": 3,
-      "reason": "count",
-      "reference": null,
-      "note": "Inventaire stand 19/12 (comptage Matisse) S/M/L/XL ; XXL, 3XL et Lou Faron inchangés",
-      "createdAt": "2026-12-19T10:11:56.306Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "M",
-      "delta": -3,
-      "quantityAfter": 3,
-      "reason": "count",
-      "reference": null,
-      "note": "Inventaire stand 19/12 (comptage Matisse) S/M/L/XL ; XXL, 3XL et Lou Faron inchangés",
-      "createdAt": "2026-12-19T10:11:56.249Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "L",
-      "delta": -1,
-      "quantityAfter": 0,
-      "reason": "adjust",
-      "reference": null,
-      "note": "Correction 19/12 : plus aucune Authentique L au stand (comptage Matisse)",
-      "createdAt": "2026-12-19T09:54:05.011Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "3XL",
-      "delta": -1,
-      "quantityAfter": 6,
-      "reason": "market",
-      "reference": "marché 19/12/2026",
-      "note": "Relevé cahier Jours 20-23 (16-19/12) : ventes espèces + 2 ventes carte non reconnues par SumUp (Authentique L, Boutades 3XL)",
-      "createdAt": "2026-12-19T09:45:54.431Z"
     }
   ]
 }
