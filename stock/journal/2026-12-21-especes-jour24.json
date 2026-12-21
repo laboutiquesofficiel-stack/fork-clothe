@@ -1,0 +1,6 @@
+{ "note": "Espèces Jour 24 (20/12) : Minots M, sweat Fada de toi XL, 2 Boutades XXL (+ bonnet hors système). Kiss me XL remis à 0 (vendu hors stock suivi).",
+  "ventes": [
+    { "sku": "fork-les-minots", "taille": "M", "quantite": 1 },
+    { "sku": "fork-sweat-fada-de-toi", "taille": "XL", "quantite": 1 },
+    { "sku": "fork-les-boutades", "taille": "XXL", "quantite": 2 } ],
+  "inventaire": [ { "sku": "fork-sweat-kiss-me", "taille": "XL", "quantite": 0 } ] }
