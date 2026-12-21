@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Casting FORK · Shooting au Stade Mayol</title>
+<meta name="description" content="Inscris-toi au casting bénévole du shooting photo et vidéo FORK au Stade Mayol, à Toulon. Tous les âges, tous les styles.">
+<meta property="og:title" content="Casting FORK · On shoote à Mayol">
+<meta property="og:description" content="Shooting photo et vidéo FORK au Stade Mayol. Jeunes, moins jeunes, anciens : inscris-toi.">
+<meta name="theme-color" content="#0e2a3f">
+<link rel="icon" href="favicon-192.png">
+<style>
+:root{--bg:#f8f4ec;--ink:#111;--muted:#6a6358;--line:#e2d9c8;--rade:#0e2a3f;--red:#c8102e;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;font-size:16px;line-height:1.5}
+h1,h2{margin:0;text-transform:uppercase;font-weight:900;line-height:1.02}
+.top{background:var(--rade);color:var(--bg);text-align:center;padding:28px 20px 34px}
+.top img{width:92px;margin:0 auto 18px;display:block}
+.tag{display:inline-block;background:var(--bg);color:var(--red);font-weight:700;letter-spacing:.28em;font-size:.78rem;padding:8px 14px}
+.top h1{font-size:clamp(2.4rem,11vw,4.4rem);margin:18px 0 12px}
+.top p{max-width:560px;margin:0 auto;font-size:1.05rem;opacity:.92}
+.wrap{max-width:620px;margin:0 auto;padding:0 18px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin:22px 0}
+.facts div{background:var(--bg);padding:13px 14px}
+.facts b{display:block;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.facts span{font-weight:700}
+.free{background:var(--white);border-left:4px solid var(--red);padding:14px 16px;margin-bottom:22px}
+.free b{text-transform:uppercase;letter-spacing:.06em;font-size:.85rem}
+.free p{margin:4px 0 0}
+form{background:var(--white);border:1px solid var(--line);padding:20px;display:grid;gap:14px;margin-bottom:28px}
+form h2{font-size:1.5rem}
+label.l{display:block;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin-bottom:5px}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;border:1px solid var(--line);background:var(--white);padding:12px;min-height:48px;font:inherit;color:var(--ink);border-radius:0;-webkit-appearance:none;appearance:none}
+select{background-image:linear-gradient(45deg,transparent 50%,#111 50%),linear-gradient(135deg,#111 50%,transparent 50%);background-position:calc(100% - 18px) 21px,calc(100% - 13px) 21px;background-size:5px 5px;background-repeat:no-repeat}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ck{display:flex;gap:10px;align-items:flex-start;font-size:.92rem}
+.ck input{margin-top:4px;width:18px;height:18px;accent-color:#111;flex:none}
+.opt{color:var(--muted);font-weight:400;text-transform:none;letter-spacing:0}
+button{background:var(--ink);color:var(--white);border:0;min-height:54px;font:inherit;font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:.85rem;cursor:pointer}
+button:disabled{opacity:.5}
+.msg{min-height:1.2em;font-weight:600;margin:0}
+.msg.err{color:var(--red)}
+.legal{font-size:.78rem;color:var(--muted);margin:0}
+.legal a{color:inherit}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.done{text-align:center;padding:10px 0}
+.done a{display:inline-block;margin-top:12px;border:1px solid var(--ink);padding:12px 20px;color:var(--ink);text-decoration:none;font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.08em}
+footer{text-align:center;color:var(--muted);font-size:.8rem;padding:0 0 30px}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="logo-blanc.png" alt="FORK">
+  <span class="tag">CASTING OUVERT</span>
+  <h1>On shoote à Mayol.<br>Viens.</h1>
+  <p>On shoote la collection FORK, t-shirts et sweats, en photo et en vidéo au Stade Mayol, avec un photographe professionnel. On veut de vrais Toulonnais : des jeunes, des moins jeunes, des anciens. Pas besoin d'être mannequin, il faut juste être toi.</p>
+</header>
+<main class="wrap">
+  <div class="facts">
+    <div><b>Quand</b><span id="s_quand">Jeudi 24 décembre, 14h – 16h30</span></div>
+    <div><b>Où</b><span id="s_ou">Stade Mayol, Toulon</span></div>
+    <div><b>Qui</b><span id="s_qui">Tout le monde, tous les âges</span></div>
+    <div><b>Réponse</b><span>Par e-mail</span></div>
+  </div>
+  <div class="free"><b>100 % bénévole</b><p>Personne n'est payé et rien n'est offert : ni vêtement, ni cadeau, ni cachet. Tu viens pour l'expérience, pour passer un bon moment et pour apparaître sur l'Instagram et le site de FORK.</p></div>
+
+  <form id="f" novalidate>
+    <h2>Je m'inscris</h2>
+    <label class="hp" aria-hidden="true">Ne pas remplir<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+    <div><label class="l" for="fn">Prénom</label><input type="text" id="fn" name="first_name" maxlength="60" autocomplete="given-name" required></div>
+    <div><label class="l" for="em">E-mail <span class="opt">(pour recevoir la réponse)</span></label><input type="email" id="em" name="email" maxlength="254" autocomplete="email" required></div>
+    <div class="two">
+      <div><label class="l" for="ph">Téléphone <span class="opt">(WhatsApp)</span></label><input type="tel" id="ph" name="phone" maxlength="25" autocomplete="tel" placeholder="06…" required></div>
+      <div><label class="l" for="ig">Instagram <span class="opt">(facultatif)</span></label><input type="text" id="ig" name="instagram" maxlength="60" placeholder="@toncompte"></div>
+    </div>
+    <div class="two">
+      <div><label class="l" for="ag">Âge</label><select id="ag" name="age_range" required><option value="">Choisir</option><option value="moins-18">Moins de 18 ans</option><option>18-25</option><option>26-40</option><option>41-60</option><option value="60+">60 ans et +</option></select></div>
+      <div><label class="l" for="sz">Taille de t-shirt</label><select id="sz" name="top_size" required><option value="">Choisir</option><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option><option>3XL</option></select></div>
+    </div>
+    <div><label class="l" for="av" id="s_question_dispo">Tu es dispo le jeudi 24 décembre ? <span class="opt">(de 14h à 16h30)</span></label><select id="av" name="availability" required><option value="">Choisir</option><option id="s_option_oui">Oui, jeudi 24 décembre</option><option>Seulement une partie de l'après-midi</option></select></div>
+    <div><label class="l" for="ms">Un mot sur toi <span class="opt">(facultatif)</span></label><textarea id="ms" name="message" maxlength="500" rows="3" placeholder="Ton style, pourquoi tu veux venir…"></textarea></div>
+    <label class="ck" id="adultbox"><input type="checkbox" name="adult"> <span>J'ai 18 ans ou plus.</span></label>
+    <div id="parentbox" style="display:none;border:1px solid var(--line);padding:14px 16px;margin:6px 0 14px">
+      <p style="margin:0 0 10px;font-weight:700">Autorisation parentale (obligatoire pour les moins de 18 ans)</p>
+      <div><label class="l" for="pn">Nom et prénom du parent</label><input id="pn" name="parent_name" type="text" autocomplete="off"></div>
+      <div><label class="l" for="pp">Téléphone du parent</label><input id="pp" name="parent_phone" type="tel"></div>
+      <div><label class="l" for="pe">E-mail du parent <span class="opt">(facultatif)</span></label><input id="pe" name="parent_email" type="email"></div>
+      <label class="ck"><input type="checkbox" name="parent_ok"> <span>Je suis le parent (ou représentant légal). J'autorise mon enfant à participer bénévolement au shooting FORK (<span id="s_quand2">jeudi 24 décembre</span>, <span id="s_ou2">Stade Mayol</span>), et j'autorise FORK à utiliser les photos et vidéos où il apparaît pour sa communication (réseaux sociaux, site, supports de la marque).</span></label>
+    </div>
+    <label class="ck"><input type="checkbox" name="volunteer"> <span>Je participe bénévolement : je ne suis pas payé(e) et rien ne m'est offert.</span></label>
+    <label class="ck"><input type="checkbox" name="image_consent"> <span>J'accepte que FORK utilise les photos et vidéos où j'apparais, sur son Instagram, son TikTok et son site.</span></label>
+    <button type="submit">Je m'inscris au casting</button>
+    <p class="msg" id="msg" aria-live="polite"></p>
+    <p class="legal">Tes informations servent uniquement à organiser ce shooting et sont supprimées ensuite. Pour toute question ou pour retirer ton inscription : <a href="mailto:forkofficiel@gmail.com">forkofficiel@gmail.com</a>.</p>
+  </form>
+</main>
+<footer>FORK · La vibe de Toulon · <a href="https://www.instagram.com/fork__off/">@fork__off</a></footer>
+<script>
+(() => {
+  const URL_ = "https://jkauoxpsmtaowvlxnpgr.supabase.co/rest/v1/casting_signups";
+  const KEY = "sb_publishable_1-ErdV8r_E3WFDwdYTh3RA_lKKLX2eZ";
+  const f = document.getElementById("f"), msg = document.getElementById("msg"), btn = f.querySelector("button");
+  const v = (n) => f.elements[n].value.trim();
+  const err = (t) => { msg.textContent = t; msg.className = "msg err"; };
+  f.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (v("website")) return;
+    if (v("first_name").length < 2) return err("Indique ton prénom.");
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v("email"))) return err("Indique une adresse e-mail valide : c'est là qu'on t'envoie la réponse.");
+    if (v("phone").replace(/\D/g, "").length < 9) return err("Indique ton numéro de téléphone.");
+    if (!v("age_range") || !v("top_size")) return err("Choisis ton âge et ta taille.");
+    if (!v("availability")) return err("Dis-nous si tu es dispo.");
+    const minor = v("age_range") === "moins-18";
+    if (minor) {
+      if (!v("parent_name") || !v("parent_phone") || !f.elements.parent_ok.checked) return err("Pour les moins de 18 ans, un parent doit remplir et cocher l'autorisation.");
+    } else if (!f.elements.adult.checked) return err("Coche la case « J'ai 18 ans ou plus ».");
+    if (!f.elements.volunteer.checked || !f.elements.image_consent.checked) return err("Coche les cases pour valider ton inscription.");
+    btn.disabled = true; msg.className = "msg"; msg.textContent = "Envoi…";
+    try {
+      const res = await fetch(URL_, {
+        method: "POST",
+        headers: { apikey: KEY, Authorization: "Bearer " + KEY, "Content-Type": "application/json", Prefer: "return=minimal" },
+        body: JSON.stringify({
+          first_name: v("first_name"), email: v("email").toLowerCase(), phone: v("phone"), instagram: v("instagram") || null, age_range: v("age_range"), top_size: v("top_size"), parent_consent: minor, parent_name: minor ? v("parent_name") : null, parent_phone: minor ? v("parent_phone") : null, parent_email: minor ? (v("parent_email") || null) : null, parent_consent_at: minor ? new Date().toISOString() : null,
+          availability: v("availability") || null, message: v("message") || null,
+          adult: v("age_range") !== "moins-18", volunteer: true, image_consent: true
+        })
+      });
+      if (!res.ok) throw new Error();
+      f.innerHTML = '<div class="done"><h2>C\'est noté !</h2><p>Merci pour ton inscription. Tu recevras un e-mail pour savoir si tu es retenu(e). Si oui, on t\'ajoute au groupe WhatsApp du shooting avec l\'horaire et le lieu exact. À très vite 🔥</p><a href="https://www.instagram.com/fork__off/">Suivre FORK sur Instagram</a></div>';
+    } catch {
+      btn.disabled = false; err("Inscription impossible pour le moment. Réessaie dans un instant.");
+    }
+  });
+})();
+</script>
+<script>
+(function(){var ag=document.getElementById("ag");function t(){var m=ag.value==="moins-18";document.getElementById("parentbox").style.display=m?"block":"none";document.getElementById("adultbox").style.display=m?"none":"flex";}ag.addEventListener("change",t);t();})();
+</script>
+<p id="closed" hidden style="padding:16px;border-radius:12px;background:#111;color:#fff;font-weight:600">Les inscriptions au casting sont fermées. Merci à tous !</p>
+<script>
+fetch("https://jkauoxpsmtaowvlxnpgr.supabase.co/rest/v1/casting_settings?select=key,value",{headers:{apikey:"sb_publishable_1-ErdV8r_E3WFDwdYTh3RA_lKKLX2eZ"}})
+.then(r=>r.ok?r.json():[]).then(rows=>{const c={};rows.forEach(x=>c[x.key]=x.value);
+ const set=(id,v)=>{const e=document.getElementById(id);if(e&&v)e.textContent=v};
+ set("s_quand",c.quand);set("s_ou",c.ou);set("s_qui",c.qui);set("s_question_dispo",c.question_dispo);set("s_quand2",c.quand);set("s_ou2",c.ou);
+ const o=document.getElementById("s_option_oui");if(o&&c.option_oui){o.textContent=c.option_oui;o.value=c.option_oui}
+ if(c.inscriptions_ouvertes==="non"){const f=document.getElementById("f"),k=document.getElementById("closed");if(f)f.hidden=true;if(k){k.hidden=false;f&&f.parentNode.insertBefore(k,f)}}
+}).catch(()=>{});
+</script>
+</body>
+</html>
