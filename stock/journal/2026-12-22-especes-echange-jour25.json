@@ -1,0 +1,8 @@
+{ "note": "Jour 25 (21/12) : espèces sweat Kiss me XL (hors stock suivi, reste à 0) ; échange Lou Faron L contre M (−1 L, +1 M) ; remise à 0 Authentique L et Boutades XL (vendus carte alors que le stock affichait 0)",
+  "corrections": [
+    { "sku": "fork-lou-faron", "taille": "L", "delta": -1 },
+    { "sku": "fork-lou-faron", "taille": "M", "delta": 1 } ],
+  "inventaire": [
+    { "sku": "fork-authentique", "taille": "L", "quantite": 0 },
+    { "sku": "fork-les-boutades", "taille": "XL", "quantite": 0 },
+    { "sku": "fork-sweat-kiss-me", "taille": "XL", "quantite": 0 } ] }
