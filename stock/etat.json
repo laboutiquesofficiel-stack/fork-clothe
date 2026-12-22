@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-22T09:16:38.275Z",
+  "maj": "2026-12-22T09:17:16.991Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -17,7 +17,7 @@
       "tailles": {
         "S": 4,
         "M": 0,
-        "L": -1,
+        "L": 0,
         "XL": 0,
         "XXL": 4,
         "3XL": 5
@@ -28,8 +28,8 @@
       "tailles": {
         "XS": 2,
         "S": 4,
-        "M": 4,
-        "L": 7,
+        "M": 5,
+        "L": 6,
         "XL": 3,
         "XXL": 5,
         "3XL": 5
@@ -41,7 +41,7 @@
         "S": 0,
         "M": 0,
         "L": 0,
-        "XL": -1,
+        "XL": 0,
         "XXL": 5,
         "3XL": 6
       }
@@ -222,6 +222,46 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-les-boutades",
+      "size": "XL",
+      "delta": 1,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Jour 25 (21/12) : espèces sweat Kiss me XL (hors stock suivi, reste à 0) ; échange Lou Faron L contre M (−1 L, +1 M) ; remise à 0 Authentique L et Boutades XL (vendus carte alors que le stock affichai",
+      "createdAt": "2026-12-22T09:17:16.917Z"
+    },
+    {
+      "sku": "fork-authentique",
+      "size": "L",
+      "delta": 1,
+      "quantityAfter": 0,
+      "reason": "count",
+      "reference": null,
+      "note": "Jour 25 (21/12) : espèces sweat Kiss me XL (hors stock suivi, reste à 0) ; échange Lou Faron L contre M (−1 L, +1 M) ; remise à 0 Authentique L et Boutades XL (vendus carte alors que le stock affichai",
+      "createdAt": "2026-12-22T09:17:16.904Z"
+    },
+    {
+      "sku": "fork-lou-faron",
+      "size": "M",
+      "delta": 1,
+      "quantityAfter": 5,
+      "reason": "adjust",
+      "reference": null,
+      "note": "Jour 25 (21/12) : espèces sweat Kiss me XL (hors stock suivi, reste à 0) ; échange Lou Faron L contre M (−1 L, +1 M) ; remise à 0 Authentique L et Boutades XL (vendus carte alors que le stock affichai",
+      "createdAt": "2026-12-22T09:17:16.836Z"
+    },
+    {
+      "sku": "fork-lou-faron",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": 6,
+      "reason": "adjust",
+      "reference": null,
+      "note": "Jour 25 (21/12) : espèces sweat Kiss me XL (hors stock suivi, reste à 0) ; échange Lou Faron L contre M (−1 L, +1 M) ; remise à 0 Authentique L et Boutades XL (vendus carte alors que le stock affichai",
+      "createdAt": "2026-12-22T09:17:16.632Z"
+    },
     {
       "sku": "fork-sweat-fada-de-toi",
       "size": "XL",
@@ -481,46 +521,6 @@
       "reference": "sumup-vente:01a2933e-3db4-750c-8b61-0b2343a30b1c",
       "note": "Vente TPE SumUp (carte) : T-shirt Les Boutades S",
       "createdAt": "2026-12-20T11:40:29.215Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "M",
-      "delta": -1,
-      "quantityAfter": 2,
-      "reason": "count",
-      "reference": null,
-      "note": "Comptage stand 20/12 : Boutades M 2 (la vente espèces du Jour 23 était une M), L 0, XL 0",
-      "createdAt": "2026-12-20T10:20:13.203Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "M",
-      "delta": -1,
-      "quantityAfter": 2,
-      "reason": "market",
-      "reference": "marché 20/12/2026",
-      "note": "Espèces Jour 23 (19/12) : Authentique M (Boutades L en attente de vérification : déjà 0 en stock après les 2 ventes carte)",
-      "createdAt": "2026-12-20T10:18:08.934Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "L",
-      "delta": -1,
-      "quantityAfter": 0,
-      "reason": "market",
-      "reference": "sumup-vente:01a28fe5-7142-73ef-bbf6-8fc35bc8da35",
-      "note": "Vente TPE SumUp (carte) : T-shirt Les Boutades L",
-      "createdAt": "2026-12-19T20:10:28.899Z"
-    },
-    {
-      "sku": "fork-lou-faron",
-      "size": "XL",
-      "delta": -1,
-      "quantityAfter": 3,
-      "reason": "market",
-      "reference": "sumup-vente:01a28fcd-7f07-7570-b5b3-2e28b9945e64",
-      "note": "Vente TPE SumUp (carte) : T-shirt Lou Faron XL",
-      "createdAt": "2026-12-19T19:40:29.756Z"
     }
   ]
 }
