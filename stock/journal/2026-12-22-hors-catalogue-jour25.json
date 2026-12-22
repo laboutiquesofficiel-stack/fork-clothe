@@ -1,0 +1,8 @@
+{
+  "note": "Jour 25 (21/12) : paiements carte sans article (50 € copain = Lou Faron M + Boutades S ; 40 € prix famille = sweat Fada de toi XL)",
+  "ventes": [
+    {"sku": "fork-lou-faron", "taille": "M", "quantite": 1},
+    {"sku": "fork-les-boutades", "taille": "S", "quantite": 1},
+    {"sku": "fork-sweat-fada-de-toi", "taille": "XL", "quantite": 1}
+  ]
+}
