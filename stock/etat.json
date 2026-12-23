@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-23T12:42:32.337Z",
+  "maj": "2026-12-23T12:43:01.652Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -17,7 +17,7 @@
       "tailles": {
         "S": 4,
         "M": 0,
-        "L": 0,
+        "L": 1,
         "XL": 0,
         "XXL": 3,
         "3XL": 5
@@ -222,6 +222,16 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-authentique",
+      "size": "L",
+      "delta": 1,
+      "quantityAfter": 1,
+      "reason": "adjust",
+      "reference": null,
+      "note": "La vente Authentique L du 23/12 a été payée par carte : elle sera décomptée par la synchro TPE, on rend donc +1 pour éviter le double décompte.",
+      "createdAt": "2026-12-23T12:43:01.501Z"
+    },
     {
       "sku": "fork-authentique",
       "size": "L",
@@ -511,16 +521,6 @@
       "reference": "sumup-vente:01a29897-7826-703e-8415-2dec997a2871",
       "note": "Vente TPE SumUp (carte) : T-shirt Les Minots XL",
       "createdAt": "2026-12-21T12:40:32.117Z"
-    },
-    {
-      "sku": "fork-sweat-kiss-me",
-      "size": "XL",
-      "delta": 1,
-      "quantityAfter": 0,
-      "reason": "count",
-      "reference": null,
-      "note": "Espèces Jour 24 (20/12) : Minots M, sweat Fada de toi XL, 2 Boutades XXL (+ bonnet hors système). Kiss me XL remis à 0 (vendu hors stock suivi).",
-      "createdAt": "2026-12-21T09:38:11.677Z"
     }
   ]
 }
