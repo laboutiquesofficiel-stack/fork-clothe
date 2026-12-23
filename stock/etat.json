@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-23T12:10:55.744Z",
+  "maj": "2026-12-23T12:42:32.337Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -17,7 +17,7 @@
       "tailles": {
         "S": 4,
         "M": 0,
-        "L": -1,
+        "L": 0,
         "XL": 0,
         "XXL": 3,
         "3XL": 5
@@ -222,6 +222,26 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-authentique",
+      "size": "L",
+      "delta": 5,
+      "quantityAfter": 0,
+      "reason": "adjust",
+      "reference": null,
+      "note": "23/12 : arrivage 5 Authentique L (commande Matpro du 18/12). 1 vendue, 3 réservées (mises de côté), 1 gardée pour le shooting (reste en stock, pas à vendre).",
+      "createdAt": "2026-12-23T12:42:32.081Z"
+    },
+    {
+      "sku": "fork-authentique",
+      "size": "L",
+      "delta": -4,
+      "quantityAfter": -5,
+      "reason": "market",
+      "reference": "marché 23/12/2026",
+      "note": "23/12 : arrivage 5 Authentique L (commande Matpro du 18/12). 1 vendue, 3 réservées (mises de côté), 1 gardée pour le shooting (reste en stock, pas à vendre).",
+      "createdAt": "2026-12-23T12:42:31.935Z"
+    },
     {
       "sku": "fork-sweat-fada-de-toi",
       "size": "S",
@@ -501,26 +521,6 @@
       "reference": null,
       "note": "Espèces Jour 24 (20/12) : Minots M, sweat Fada de toi XL, 2 Boutades XXL (+ bonnet hors système). Kiss me XL remis à 0 (vendu hors stock suivi).",
       "createdAt": "2026-12-21T09:38:11.677Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "XXL",
-      "delta": -2,
-      "quantityAfter": 5,
-      "reason": "market",
-      "reference": "marché 21/12/2026",
-      "note": "Espèces Jour 24 (20/12) : Minots M, sweat Fada de toi XL, 2 Boutades XXL (+ bonnet hors système). Kiss me XL remis à 0 (vendu hors stock suivi).",
-      "createdAt": "2026-12-21T09:38:11.513Z"
-    },
-    {
-      "sku": "fork-sweat-fada-de-toi",
-      "size": "XL",
-      "delta": -1,
-      "quantityAfter": 3,
-      "reason": "market",
-      "reference": "marché 21/12/2026",
-      "note": "Espèces Jour 24 (20/12) : Minots M, sweat Fada de toi XL, 2 Boutades XXL (+ bonnet hors système). Kiss me XL remis à 0 (vendu hors stock suivi).",
-      "createdAt": "2026-12-21T09:38:11.476Z"
     }
   ]
 }
