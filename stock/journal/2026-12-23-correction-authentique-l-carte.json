@@ -1,0 +1,2 @@
+{ "note": "La vente Authentique L du 23/12 a été payée par carte : elle sera décomptée par la synchro TPE, on rend donc +1 pour éviter le double décompte.",
+  "corrections": [ { "sku": "fork-authentique", "taille": "L", "delta": 1 } ] }
