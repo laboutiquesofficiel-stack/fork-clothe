@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-23T12:43:01.652Z",
+  "maj": "2026-12-23T12:45:55.768Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -28,7 +28,7 @@
       "tailles": {
         "XS": 2,
         "S": 4,
-        "M": 4,
+        "M": 3,
         "L": 6,
         "XL": 2,
         "XXL": 5,
@@ -222,6 +222,16 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-lou-faron",
+      "size": "M",
+      "delta": -1,
+      "quantityAfter": 3,
+      "reason": "market",
+      "reference": "marché 23/12/2026",
+      "note": "23/12 matin : « 2 pour 50 » Minots S (TPE 30 €, synchro OK) + Lou Faron M passé en montant personnalisé 20 € au TPE, donc non décompté par la synchro.",
+      "createdAt": "2026-12-23T12:45:55.500Z"
+    },
     {
       "sku": "fork-authentique",
       "size": "L",
@@ -511,16 +521,6 @@
       "reference": "sumup-vente:01a29897-7826-703e-8415-2dec997a2871",
       "note": "Vente TPE SumUp (carte) : T-shirt L'Authentique M",
       "createdAt": "2026-12-21T12:40:32.134Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "XL",
-      "delta": -1,
-      "quantityAfter": 0,
-      "reason": "market",
-      "reference": "sumup-vente:01a29897-7826-703e-8415-2dec997a2871",
-      "note": "Vente TPE SumUp (carte) : T-shirt Les Minots XL",
-      "createdAt": "2026-12-21T12:40:32.117Z"
     }
   ]
 }
