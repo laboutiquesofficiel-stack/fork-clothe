@@ -1,10 +1,10 @@
 {
-  "maj": "2026-12-23T10:36:12.820Z",
+  "maj": "2026-12-23T12:10:55.744Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
       "tailles": {
-        "S": 4,
+        "S": 3,
         "M": 2,
         "L": 0,
         "XL": 0,
@@ -17,7 +17,7 @@
       "tailles": {
         "S": 4,
         "M": 0,
-        "L": 0,
+        "L": -1,
         "XL": 0,
         "XXL": 3,
         "3XL": 5
@@ -30,7 +30,7 @@
         "S": 4,
         "M": 4,
         "L": 6,
-        "XL": 3,
+        "XL": 2,
         "XXL": 5,
         "3XL": 5
       }
@@ -76,7 +76,7 @@
     "fork-sweat-fada-de-toi": {
       "nom": "Fada de toi",
       "tailles": {
-        "S": 3,
+        "S": 2,
         "M": 0,
         "L": 0,
         "XL": 2
@@ -222,6 +222,56 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-sweat-fada-de-toi",
+      "size": "S",
+      "delta": -1,
+      "quantityAfter": 2,
+      "reason": "market",
+      "reference": "marché 23/12/2026",
+      "note": "Commande site FORK-20261203-557380 (D. Dutilloys, payée 45 € le 03/12) : sweat Fada de toi passé de M à S, mis de côté, retrait au chalet.",
+      "createdAt": "2026-12-23T12:10:55.427Z"
+    },
+    {
+      "sku": "fork-authentique",
+      "size": "L",
+      "delta": -1,
+      "quantityAfter": -1,
+      "reason": "market",
+      "reference": "sumup-vente:01a2a2c4-47fb-70d8-96f9-c82c5cdd86dc",
+      "note": "Vente TPE SumUp (carte) : T-shirt L'Authentique L",
+      "createdAt": "2026-12-23T12:00:32.738Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "S",
+      "delta": -1,
+      "quantityAfter": 3,
+      "reason": "market",
+      "reference": "sumup-vente:01a2a29b-549f-706a-8540-36cc1c1f8fe9",
+      "note": "Vente TPE SumUp (carte) : T-shirt Les Minots S",
+      "createdAt": "2026-12-23T11:20:33.915Z"
+    },
+    {
+      "sku": "fork-lou-faron",
+      "size": "XL",
+      "delta": -1,
+      "quantityAfter": 2,
+      "reason": "market",
+      "reference": "sumup-vente:01a2a27c-fc41-7259-8198-623d8fb4318d",
+      "note": "Vente TPE SumUp (carte) : T-shirt Lou Faron XL",
+      "createdAt": "2026-12-23T10:50:27.541Z"
+    },
+    {
+      "sku": "_sumup_non_reconnu",
+      "size": "",
+      "delta": -1,
+      "quantityAfter": null,
+      "reason": "market",
+      "reference": "sumup-vente:01a2a278-ae8a-71b2-b36b-3eadcd6af477",
+      "note": "Article SumUp non reconnu : Bonnet FORK",
+      "createdAt": "2026-12-23T10:40:27.794Z"
+    },
     {
       "sku": "fork-lou-faron",
       "size": "M",
@@ -471,56 +521,6 @@
       "reference": "marché 21/12/2026",
       "note": "Espèces Jour 24 (20/12) : Minots M, sweat Fada de toi XL, 2 Boutades XXL (+ bonnet hors système). Kiss me XL remis à 0 (vendu hors stock suivi).",
       "createdAt": "2026-12-21T09:38:11.476Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "M",
-      "delta": -1,
-      "quantityAfter": 3,
-      "reason": "market",
-      "reference": "marché 21/12/2026",
-      "note": "Espèces Jour 24 (20/12) : Minots M, sweat Fada de toi XL, 2 Boutades XXL (+ bonnet hors système). Kiss me XL remis à 0 (vendu hors stock suivi).",
-      "createdAt": "2026-12-21T09:38:11.429Z"
-    },
-    {
-      "sku": "fork-sweat-kiss-me",
-      "size": "XL",
-      "delta": -1,
-      "quantityAfter": -1,
-      "reason": "market",
-      "reference": "sumup-vente:01a2947d-d049-765e-88d1-fac845426c89",
-      "note": "Vente TPE SumUp (carte) : Sweat Kiss me by the sea XL",
-      "createdAt": "2026-12-20T17:30:29.851Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "3XL",
-      "delta": -1,
-      "quantityAfter": 6,
-      "reason": "market",
-      "reference": "sumup-vente:01a29451-0414-77c3-b08d-4370510b9456",
-      "note": "Vente TPE SumUp (carte) : T-shirt L'Authentique 3XL",
-      "createdAt": "2026-12-20T16:40:32.338Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "M",
-      "delta": -1,
-      "quantityAfter": 1,
-      "reason": "market",
-      "reference": "sumup-vente:01a293ee-4b45-765b-ab40-62f4608b3dbc",
-      "note": "Vente TPE SumUp (carte) : T-shirt L'Authentique M",
-      "createdAt": "2026-12-20T14:50:32.497Z"
-    },
-    {
-      "sku": "fork-authentique",
-      "size": "XL",
-      "delta": -1,
-      "quantityAfter": 2,
-      "reason": "market",
-      "reference": "sumup-vente:01a293d6-a263-77cd-9b69-0d2d08119d5d",
-      "note": "Vente TPE SumUp (carte) : T-shirt L'Authentique XL",
-      "createdAt": "2026-12-20T14:30:36.642Z"
     }
   ]
 }
