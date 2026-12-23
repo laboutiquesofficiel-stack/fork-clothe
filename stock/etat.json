@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-23T10:34:10.316Z",
+  "maj": "2026-12-23T10:36:12.820Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
@@ -28,7 +28,7 @@
       "tailles": {
         "XS": 2,
         "S": 4,
-        "M": 5,
+        "M": 4,
         "L": 6,
         "XL": 3,
         "XXL": 5,
@@ -222,6 +222,16 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-lou-faron",
+      "size": "M",
+      "delta": -1,
+      "quantityAfter": 4,
+      "reason": "market",
+      "reference": "marché 23/12/2026",
+      "note": "Espèces Jour 26 (22/12) : Lou Faron M (+ Boutades perso L, commande perso hors stock). Carte déjà synchro TPE : bonnet, Minots M, Authentique XXL.",
+      "createdAt": "2026-12-23T10:36:12.628Z"
+    },
     {
       "sku": "fork-authentique",
       "size": "XXL",
@@ -511,16 +521,6 @@
       "reference": "sumup-vente:01a293d6-a263-77cd-9b69-0d2d08119d5d",
       "note": "Vente TPE SumUp (carte) : T-shirt L'Authentique XL",
       "createdAt": "2026-12-20T14:30:36.642Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "M",
-      "delta": -2,
-      "quantityAfter": 0,
-      "reason": "market",
-      "reference": "sumup-vente:01a2935a-31d9-7356-82af-4ca4cac888dd",
-      "note": "Vente TPE SumUp (carte) : T-shirt Les Boutades M",
-      "createdAt": "2026-12-20T12:10:28.171Z"
     }
   ]
 }
