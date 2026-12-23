@@ -128,7 +128,8 @@ footer a{color:inherit}
         })
       });
       if (!res.ok) throw new Error();
-      f.innerHTML = '<div class="done"><h2>C\'est noté !</h2><p>Merci pour ton inscription. Tu recevras un e-mail pour savoir si tu es retenu(e). Si oui, on t\'ajoute au groupe WhatsApp du shooting avec l\'horaire et le lieu exact. À très vite 🔥</p><a href="https://www.instagram.com/fork__off/">Suivre FORK sur Instagram</a></div>';
+      const cs=window.__cs||{}; const esc=t=>String(t).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+      f.innerHTML = '<div class="done"><h2>Inscription confirmée ✅</h2><p>Merci, c\'est bien reçu ! Pas besoin d\'attendre de mail : tu fais partie du shooting.</p><p><strong>Rendez-vous : '+esc(cs.quand||'jeudi 24 décembre, 14h')+' — '+esc(cs.ou||'devant le Stade Mayol')+'</strong></p><p>Rejoins le groupe WhatsApp du shooting pour toutes les infos pratiques :</p><a href="https://chat.whatsapp.com/LX14HLLX8QlKCWohQHDLcj">Rejoindre le groupe WhatsApp</a><br><a href="https://www.instagram.com/fork__off/">Suivre FORK sur Instagram</a></div>';
     } catch {
       btn.disabled = false; err("Inscription impossible pour le moment. Réessaie dans un instant.");
     }
@@ -141,7 +142,7 @@ footer a{color:inherit}
 <p id="closed" hidden style="padding:16px;border-radius:12px;background:#111;color:#fff;font-weight:600">Les inscriptions au casting sont fermées. Merci à tous !</p>
 <script>
 fetch("https://jkauoxpsmtaowvlxnpgr.supabase.co/rest/v1/casting_settings?select=key,value",{headers:{apikey:"sb_publishable_1-ErdV8r_E3WFDwdYTh3RA_lKKLX2eZ"}})
-.then(r=>r.ok?r.json():[]).then(rows=>{const c={};rows.forEach(x=>c[x.key]=x.value);
+.then(r=>r.ok?r.json():[]).then(rows=>{const c={};rows.forEach(x=>c[x.key]=x.value);window.__cs=c;
  const set=(id,v)=>{const e=document.getElementById(id);if(e&&v)e.textContent=v};
  set("s_quand",c.quand);set("s_ou",c.ou);set("s_qui",c.qui);set("s_question_dispo",c.question_dispo);set("s_quand2",c.quand);set("s_ou2",c.ou);
  const o=document.getElementById("s_option_oui");if(o&&c.option_oui){o.textContent=c.option_oui;o.value=c.option_oui}
