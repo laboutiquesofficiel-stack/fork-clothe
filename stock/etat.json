@@ -1,11 +1,11 @@
 {
-  "maj": "2026-12-22T09:17:16.991Z",
+  "maj": "2026-12-23T10:34:10.316Z",
   "etat": {
     "fork-les-minots": {
       "nom": "Les Minots",
       "tailles": {
         "S": 4,
-        "M": 3,
+        "M": 2,
         "L": 0,
         "XL": 0,
         "XXL": 4,
@@ -19,7 +19,7 @@
         "M": 0,
         "L": 0,
         "XL": 0,
-        "XXL": 4,
+        "XXL": 3,
         "3XL": 5
       }
     },
@@ -222,6 +222,36 @@
     }
   },
   "derniers_mouvements": [
+    {
+      "sku": "fork-authentique",
+      "size": "XXL",
+      "delta": -1,
+      "quantityAfter": 3,
+      "reason": "market",
+      "reference": "sumup-vente:01a29f1f-1471-72a0-86b1-069b2b35914c",
+      "note": "Vente TPE SumUp (carte) : T-shirt L'Authentique XXL",
+      "createdAt": "2026-12-22T19:00:32.760Z"
+    },
+    {
+      "sku": "fork-les-minots",
+      "size": "M",
+      "delta": -1,
+      "quantityAfter": 2,
+      "reason": "market",
+      "reference": "sumup-vente:01a29ef4-d1b9-7108-a3d8-311a2ec93ef0",
+      "note": "Vente TPE SumUp (carte) : T-shirt Les Minots M",
+      "createdAt": "2026-12-22T18:20:27.949Z"
+    },
+    {
+      "sku": "_sumup_non_reconnu",
+      "size": "",
+      "delta": -1,
+      "quantityAfter": null,
+      "reason": "market",
+      "reference": "sumup-vente:01a29d9d-19e8-72b6-a878-24ceca8d8055",
+      "note": "Article SumUp non reconnu : Bonnet FORK",
+      "createdAt": "2026-12-22T12:00:40.275Z"
+    },
     {
       "sku": "fork-les-boutades",
       "size": "XL",
@@ -491,36 +521,6 @@
       "reference": "sumup-vente:01a2935a-31d9-7356-82af-4ca4cac888dd",
       "note": "Vente TPE SumUp (carte) : T-shirt Les Boutades M",
       "createdAt": "2026-12-20T12:10:28.171Z"
-    },
-    {
-      "sku": "fork-lou-faron",
-      "size": "L",
-      "delta": -1,
-      "quantityAfter": 7,
-      "reason": "market",
-      "reference": "sumup-vente:01a29359-f41e-74e2-b2e2-d2fb14d14b82",
-      "note": "Vente TPE SumUp (carte) : T-shirt Lou Faron L",
-      "createdAt": "2026-12-20T12:10:27.949Z"
-    },
-    {
-      "sku": "fork-les-minots",
-      "size": "L",
-      "delta": -1,
-      "quantityAfter": 0,
-      "reason": "market",
-      "reference": "sumup-vente:01a29359-f41e-74e2-b2e2-d2fb14d14b82",
-      "note": "Vente TPE SumUp (carte) : T-shirt Les Minots L",
-      "createdAt": "2026-12-20T12:10:27.934Z"
-    },
-    {
-      "sku": "fork-les-boutades",
-      "size": "S",
-      "delta": -1,
-      "quantityAfter": 1,
-      "reason": "market",
-      "reference": "sumup-vente:01a2933e-3db4-750c-8b61-0b2343a30b1c",
-      "note": "Vente TPE SumUp (carte) : T-shirt Les Boutades S",
-      "createdAt": "2026-12-20T11:40:29.215Z"
     }
   ]
 }
