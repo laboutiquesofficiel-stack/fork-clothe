@@ -1,0 +1,3 @@
+{ "note": "23/12 : arrivage 5 Authentique L (commande Matpro du 18/12). 1 vendue, 3 réservées (mises de côté), 1 gardée pour le shooting (reste en stock, pas à vendre).",
+  "entrees": [ { "sku": "fork-authentique", "taille": "L", "quantite": 5 } ],
+  "ventes": [ { "sku": "fork-authentique", "taille": "L", "quantite": 4 } ] }
