@@ -18,7 +18,7 @@ export const CATALOGUE: CatalogueItem[] = [
       "3XL"
     ],
     "available": true,
-    "image": "https://fork-clothe.com/assets/products/les-minots/les-minots-face-port.jpg",
+    "image": "https://fork-clothe.com/assets/products/les-minots/les-minots-dos-reel.jpg",
     "url": "https://fork-clothe.com/t-shirt/les-minots/"
   },
   {
@@ -93,7 +93,7 @@ export const CATALOGUE: CatalogueItem[] = [
       "XL"
     ],
     "available": true,
-    "image": "https://fork-clothe.com/assets/products/kiss-me-by-the-sea/kiss-me-dos-porte.jpg",
+    "image": "https://fork-clothe.com/assets/products/kiss-me-by-the-sea/kiss-me-by-the-sea-dos-reel.jpg",
     "url": "https://fork-clothe.com/sweat/kiss-me-by-the-sea/"
   },
   {
@@ -110,7 +110,7 @@ export const CATALOGUE: CatalogueItem[] = [
       "XL"
     ],
     "available": true,
-    "image": "https://fork-clothe.com/assets/products/so-spicy/so-spicy-dos.jpg",
+    "image": "https://fork-clothe.com/assets/products/so-spicy/so-spicy-dos-reel.jpg",
     "url": "https://fork-clothe.com/sweat/so-spicy/"
   },
   {
@@ -127,7 +127,7 @@ export const CATALOGUE: CatalogueItem[] = [
       "XL"
     ],
     "available": true,
-    "image": "https://fork-clothe.com/assets/products/peuchere/peuchere-dos.jpg",
+    "image": "https://fork-clothe.com/assets/products/peuchere/peuchere-dos-reel.jpg",
     "url": "https://fork-clothe.com/sweat/peuchere/"
   },
   {
@@ -144,7 +144,7 @@ export const CATALOGUE: CatalogueItem[] = [
       "XL"
     ],
     "available": true,
-    "image": "https://fork-clothe.com/assets/products/fada-de-toi/fada-de-toi-face.jpg",
+    "image": "https://fork-clothe.com/assets/products/fada-de-toi/fada-de-toi-dos-reel.jpg",
     "url": "https://fork-clothe.com/sweat/fada-de-toi/"
   },
   {
