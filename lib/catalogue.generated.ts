@@ -18,7 +18,7 @@ export const CATALOGUE: CatalogueItem[] = [
       "3XL"
     ],
     "available": true,
-    "image": "https://fork-clothe.com/assets/products/les-minots/les-minots-dos-reel.jpg",
+    "image": "https://fork-clothe.com/assets/products/les-minots/les-minots-portrait-reel.jpg",
     "url": "https://fork-clothe.com/t-shirt/les-minots/"
   },
   {

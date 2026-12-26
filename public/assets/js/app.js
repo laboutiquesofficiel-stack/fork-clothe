@@ -31,6 +31,7 @@
       keywords: ["minots", "rugby", "ballon", "pecheur", "marche", "telepherique", "faron", "port", "bateau", "plage", "petanque", "provence", "noir"],
       description: "Un concentré de Toulon et de Provence, signé FORK. Au dos, neuf vignettes racontent le Sud : le rugby, le pêcheur du port, les marchés, le téléphérique du Faron, la mer et les bateaux, la plage et la pétanque, réunis autour du logo FORK dans un visuel unique aux couleurs de chez nous. ☀",
       images: [
+        { src: "assets/products/les-minots/les-minots-portrait-reel.jpg", alt: "Les Minots noir porté de face au Stade Mayol, logo Fada's FORK sur le cœur" },
         { src: "assets/products/les-minots/les-minots-dos-reel.jpg", alt: "Dos des Minots noir porté au Stade Mayol : neuf vignettes du Sud autour du logo FORK" },
         { src: "assets/products/les-minots/les-minots-face-reel.jpg", alt: "Les Minots noir porté de face" },
         { src: "assets/products/les-minots/les-minots-detail-reel.jpg", alt: "Les vignettes des Minots de près" },
