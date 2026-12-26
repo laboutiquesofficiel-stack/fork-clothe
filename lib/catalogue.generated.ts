@@ -84,7 +84,7 @@ export const CATALOGUE: CatalogueItem[] = [
     "id": "kiss-me-by-the-sea",
     "type": "Sweat",
     "name": "Kiss me by the sea",
-    "color": "Écru",
+    "color": "Blanc glacier",
     "priceCents": 4500,
     "sizes": [
       "S",
@@ -101,7 +101,7 @@ export const CATALOGUE: CatalogueItem[] = [
     "id": "so-spicy",
     "type": "Sweat",
     "name": "So Spicy",
-    "color": "Vert sauge",
+    "color": "Vert d'eau",
     "priceCents": 4500,
     "sizes": [
       "S",
